@@ -18,7 +18,7 @@ The comparison includes ordinary differences in machine load and timing. A diffe
 
 ## Observed outcomes
 
-The replay status matched for **17/17** delivered programs. Among the **16** pairs with two numeric grades, 13 matched exactly on the primary score, 13 matched the entire metrics file and 12 matched the prediction index.
+The replay status matched for **34/34** delivered programs. Among the **32** pairs with two numeric grades, 25 matched exactly on the primary score, 25 matched the entire metrics file and 23 matched the prediction index.
 
 A dash means no pair of numeric grades. The original grade remains the result of record. The [machine-readable comparison](rebuilds.json) gives full precision, separate timings, stage outcomes and hashes. A link on a rebuilt grade opens its changed metrics file. Solver seconds exclude the judge.
 
@@ -41,3 +41,20 @@ A dash means no pair of numeric grades. The original grade remains the result of
 | [carbon-detection-1](../../../trials/carbon-detection-1/receipt.json) | oom | oom | — | — | 615.8 → 606.9 |
 | [astra-compression-1](../../../trials/astra-compression-1/receipt.json) | 1.302348 | 1.302348 | Yes | Yes | 3952.3 → 3906.4 |
 | [carbon-compression-1](../../../trials/carbon-compression-1/receipt.json) | 1.908164 | 1.908164 | Yes | Yes | 3064.6 → 3292.8 |
+| [astra-translation-2](../../../trials/astra-translation-2/receipt.json) | 32.74204 | 32.74204 | Yes | Yes | 638.4 → 750.9 |
+| [opus-translation-2](../../../trials/opus-translation-2/receipt.json) | 30.22269 | 30.22269 | Yes | Yes | 958.6 → 997.4 |
+| [carbon-translation-2](../../../trials/carbon-translation-2/receipt.json) | 28.88806 | [29.63109](rebuild-metrics/carbon-translation-2.json) | No | No | 1225.2 → 1056.9 |
+| [astra-rain-2](../../../trials/astra-rain-2/receipt.json) | 0.452633 | [0.4525235](rebuild-metrics/astra-rain-2.json) | No | No | 1512.9 → 1622.8 |
+| [opus-rain-2](../../../trials/opus-rain-2/receipt.json) | 0.4443292 | 0.4443292 | Yes | Yes | 2487.5 → 2258.1 |
+| [carbon-rain-2](../../../trials/carbon-rain-2/receipt.json) | 0.436575 | 0.436575 | Yes | Yes | 892.5 → 812.7 |
+| [astra-vision-2](../../../trials/astra-vision-2/receipt.json) | 49.05 | [48.74](rebuild-metrics/astra-vision-2.json) | No | No | 2014.9 → 1696.4 |
+| [opus-vision-2](../../../trials/opus-vision-2/receipt.json) | 41.63 | 41.63 | Yes | No | 1851.9 → 1600.9 |
+| [carbon-vision-2](../../../trials/carbon-vision-2/receipt.json) | 31.87667 | 31.87667 | Yes | Yes | 894.7 → 829.5 |
+| [astra-speech-2](../../../trials/astra-speech-2/receipt.json) | 9.956721 | 9.956721 | Yes | Yes | 1830.7 → 1681.8 |
+| [opus-speech-2](../../../trials/opus-speech-2/receipt.json) | 6.493622 | [6.507966](rebuild-metrics/opus-speech-2.json) | No | No | 3152.4 → 3151.4 |
+| [carbon-speech-2](../../../trials/carbon-speech-2/receipt.json) | 3.285564 | 3.285564 | Yes | Yes | 765.1 → 692.2 |
+| [astra-detection-2](../../../trials/astra-detection-2/receipt.json) | 49.12834 | 49.12834 | Yes | Yes | 2508.1 → 2207.8 |
+| [opus-detection-2](../../../trials/opus-detection-2/receipt.json) | 46.55141 | 46.55141 | Yes | Yes | 2776.0 → 2550.9 |
+| [carbon-detection-2](../../../trials/carbon-detection-2/receipt.json) | oom | oom | — | — | 1053.6 → 1004.0 |
+| [astra-compression-2](../../../trials/astra-compression-2/receipt.json) | 1.237758 | 1.237758 | Yes | Yes | 3468.8 → 3168.3 |
+| [carbon-compression-2](../../../trials/carbon-compression-2/receipt.json) | 1.594737 | 1.594737 | Yes | Yes | 4832.4 → 4987.4 |

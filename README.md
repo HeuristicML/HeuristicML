@@ -25,34 +25,30 @@ The agent may be a neural network. Its programs can learn from data. The [rules]
 
 ## Results
 
-**[Early Research Preview](CHANGELOG.md) · Wave 1 of 2**
+**[Early Research Preview](CHANGELOG.md) · Both waves**
 
-Each model had one attempt per task. Of 18 attempts, 17 produced a program, 16 received a score and 14 qualified for comparison.
+Each model had two independent starts on each task. Of 36 attempts, 34 produced a program, 32 received a score and 28 qualified for comparison.
 
-| Model | [IWSLT14](tasks/translation/README.md "Translation")<br><sub>BLEU ↑</sub> | [SEVIR](tasks/rain/README.md "Nowcasting")<br><sub>CSI-M ↑</sub> | [Flickr8k](tasks/vision/README.md "Retrieval")<br><sub>Mean recall (%) ↑</sub> | [Libri2Mix](tasks/speech/README.md "Separation")<br><sub>SI-SDRi (dB) ↑</sub> | [VOC 2007](tasks/detection/README.md "Detection")<br><sub>mAP@0.5 (%) ↑</sub> | [enwik8](tasks/compression/README.md "Compression")<br><sub>bits/byte ↓</sub> |
+| Model | [IWSLT14](tasks/translation/README.md)<br><sub>BLEU ↑</sub> | [SEVIR](tasks/rain/README.md)<br><sub>CSI-M ↑</sub> | [Flickr8k](tasks/vision/README.md)<br><sub>Mean recall (%) ↑</sub> | [Libri2Mix](tasks/speech/README.md)<br><sub>SI-SDRi (dB) ↑</sub> | [VOC 2007](tasks/detection/README.md)<br><sub>mAP (%) ↑</sub> | [enwik8](tasks/compression/README.md)<br><sub>Bits per byte ↓</sub> |
 |:--|--:|--:|--:|--:|--:|--:|
-| GPT-6.3 Astra | [32.97](trials/astra-translation-1/metrics.json) | [0.45517](trials/astra-rain-1/metrics.json) | [47.85](trials/astra-vision-1/metrics.json) | [10.39](trials/astra-speech-1/metrics.json) | [50.61](trials/astra-detection-1/metrics.json) | [1.30235](trials/astra-compression-1/metrics.json) |
-| Claude Opus 5.6 | [31.89](trials/opus-translation-1/metrics.json) | [0.44207](trials/opus-rain-1/metrics.json) | [Excluded](trials/opus-vision-1/receipt.json) | [4.86](trials/opus-speech-1/metrics.json) | [Excluded](trials/opus-detection-1/receipt.json) | [Refused](trials/opus-compression-1/receipt.json) |
-| Gemini 4 Carbon | [28.97](trials/carbon-translation-1/metrics.json) | [0.42846](trials/carbon-rain-1/metrics.json) | [28.49](trials/carbon-vision-1/metrics.json) | [3.41](trials/carbon-speech-1/metrics.json) | [OOM](trials/carbon-detection-1/receipt.json) | [1.90816](trials/carbon-compression-1/metrics.json) |
-| *Baseline* | 24.82 | 0.34961 | 11.74 | 1.45 | 8.69 | 1.98653 |
+| GPT-6.3 Astra | 32.86 (2/2) | 0.45390 (2/2) | 48.45 (2/2) | 10.174 (2/2) | 49.87 (2/2) | 1.270053 (2/2) |
+| Claude Opus 5.6 | 31.06 (2/2) | 0.44320 (2/2) | excluded / excluded | 4.861 (1/2) | 46.55 (1/2) | refused / refused |
+| Gemini 4 Carbon | 28.93 (2/2) | 0.43252 (2/2) | 30.18 (2/2) | 3.347 (2/2) | oom / oom | 1.751450 (2/2) |
+| Baseline | 24.82 | 0.34961 | 11.74 | 1.453 | 8.69 | 1.986532 |
 
-Opus received individual labels on Flickr8k and trained on validation images on VOC. Both scores were [excluded](docs/ELIGIBILITY.md). Carbon’s detector ran out of memory (OOM) and also failed review. Opus declined enwik8 before submitting code.
+A pair of qualifying grades shows the mean (2/2). A single qualifying grade shows its own value (1/2). When neither qualified, the outcomes appear in start order. [Individual scores and failures](trials/README.md) · [Exclusions](docs/ELIGIBILITY.md)
 
 ### Coverage and cost
 
 | Model | Effort | Delivered | Scored | Qualified | API cost |
 |:--|:--|--:|--:|--:|--:|
-| GPT-6.3 Astra | max | 6/6 | 6/6 | 6/6 | $132.27 |
-| Claude Opus 5.6 | max | 5/6 | 5/6 | 3/6 | $71.40 |
-| Gemini 4 Carbon | high | 6/6 | 5/6 | 5/6 | $56.55 |
+| GPT-6.3 Astra | max | 12/12 | 12/12 | 12/12 | $290.57 |
+| Claude Opus 5.6 | max | 10/12 | 10/12 | 6/12 | $145.65 |
+| Gemini 4 Carbon | high | 12/12 | 10/12 | 10/12 | $119.82 |
 
-[API cost](research/studies/authoring/README.md) estimates include metered calls across all six attempts per model, including failures. Unconfirmed charges are listed separately.
+[Estimated API costs](research/studies/authoring/README.md) cover both starts, including failures. Unresolved holds are separate.
 
-**[Reproduction check](research/studies/authoring/ACCEPTANCE.md#observed-outcomes).** We rebuilt and reran all 17 submitted programs. Of the 16 that scored twice, 13 matched their original scores exactly. Opus scores changed on IWSLT14, SEVIR and VOC 2007. Carbon’s detector ran out of memory both times. The tables retain the original scores and exclusions.
-
-[Interactive results](https://heuristicml.org/#/results/models) · [Programs and reviews](trials/README.md) · [Full plan CSV](suites/ml-classics/results.csv) · [Results JSON](suites/ml-classics/results.json) · [Field definitions](suites/ml-classics/INTERFACE.md)
-
-The [website CSV](https://heuristicml.org/data/trials.csv) contains the 18 first starts. The repository also lists 18 second starts as `planned`. Match the two tables by trial ID.
+[Interactive results](https://heuristicml.org/#/results/models) · [CSV](suites/ml-classics/results.csv) · [JSON](suites/ml-classics/results.json) · [Fields](suites/ml-classics/INTERFACE.md)
 
 ## Quickstart
 
@@ -79,7 +75,7 @@ Include the Git commit, [snapshot version](CITATION.cff), [ML Classics protocol 
 @software{heuristicml2026,
   author  = {{HeuristicML Contributors}},
   title   = {{HeuristicML}: Replaying the History of Machine Learning with AI Agents},
-  version = {0.1.0-preview.2},
+  version = {0.1.0-preview.3},
   year    = {2026},
   url     = {https://github.com/HeuristicML/HeuristicML}
 }

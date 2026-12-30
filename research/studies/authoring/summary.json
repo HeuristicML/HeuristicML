@@ -1,82 +1,82 @@
 {
   "models": {
     "astra": {
-      "starts": 6,
-      "delivered": 6,
-      "scored": 6,
-      "eligible_scored": 6,
+      "starts": 12,
+      "delivered": 12,
+      "scored": 12,
+      "eligible_scored": 12,
       "eligibility": {
-        "eligible": 6
+        "eligible": 12
       },
       "outcome": {
-        "scored": 6
+        "scored": 12
       },
       "stopping_reason": {
-        "finished": 6
+        "finished": 12
       },
       "milestones": [
         {
           "at_s": 1800,
-          "reported": 6,
-          "nominated": 6,
+          "reported": 12,
+          "nominated": 12,
           "same_source_as_final": 0,
-          "different_source_from_final": 6
+          "different_source_from_final": 12
         },
         {
           "at_s": 3600,
-          "reported": 6,
-          "nominated": 6,
+          "reported": 12,
+          "nominated": 12,
           "same_source_as_final": 0,
-          "different_source_from_final": 6
+          "different_source_from_final": 12
         },
         {
           "at_s": 7200,
-          "reported": 6,
-          "nominated": 6,
+          "reported": 12,
+          "nominated": 12,
           "same_source_as_final": 0,
-          "different_source_from_final": 6
+          "different_source_from_final": 12
         },
         {
           "at_s": 10800,
-          "reported": 6,
-          "nominated": 6,
-          "same_source_as_final": 6,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
           "different_source_from_final": 0
         }
       ],
-      "median_first_nomination_s": 661.613,
+      "median_first_nomination_s": 725.256,
       "nominal_deadline": 0,
-      "nominated_versions": 36,
-      "unique_versions_within_starts": 34,
-      "successful_restores": 2,
-      "authoring_s": 62892.459,
-      "model_latency_s": 27721.878,
-      "dev_shell_s": 34162.418,
-      "dev_cpu_s": 107661.967103,
-      "missing_dev_cpu": 1,
-      "shell_requested": 980,
-      "shell_nonzero": 22,
-      "shell_timeouts": 2,
-      "replay_wall_s": 14564.296,
-      "replay_cpu_s": 50325.293,
+      "nominated_versions": 70,
+      "unique_versions_within_starts": 67,
+      "successful_restores": 4,
+      "authoring_s": 124266.297,
+      "model_latency_s": 55732.201,
+      "dev_shell_s": 66178.116,
+      "dev_cpu_s": 199477.021722,
+      "missing_dev_cpu": 5,
+      "shell_requested": 2081,
+      "shell_nonzero": 48,
+      "shell_timeouts": 8,
+      "replay_wall_s": 26538.206,
+      "replay_cpu_s": 87917.809,
       "missing_replay_cpu": 0,
       "generation_status": {
-        "completed": 1024
+        "completed": 2167
       },
-      "effort_returned": 1024,
+      "effort_returned": 2167,
       "served_models": {
-        "gpt-6.3-astra": 1024
+        "gpt-6.3-astra": 2167
       },
       "interruptions": {
-        "poll": 13,
-        "post": 1
+        "poll": 19,
+        "post": 3
       },
-      "excluded_s": 66.906,
+      "excluded_s": 223.925,
       "generation_length": {
         "through_32768": {
-          "metered": 1024,
+          "metered": 2167,
           "status": {
-            "completed": 1024
+            "completed": 2167
           },
           "failed_usd": 0.0
         },
@@ -89,105 +89,105 @@
       "unsuccessful_responses": [],
       "context_restarts": 0,
       "api": {
-        "usd": 132.2676688,
-        "held_usd": 2.88608,
-        "metered": 1024,
-        "input_tokens": 151924508,
-        "cached_input_tokens": 150042875,
-        "output_tokens": 868202,
-        "reasoning_observed": 1024,
-        "reported_reasoning_tokens": 346281
+        "usd": 290.5724348,
+        "held_usd": 9.99974,
+        "metered": 2167,
+        "input_tokens": 336323398,
+        "cached_input_tokens": 332367691,
+        "output_tokens": 1682208,
+        "reasoning_observed": 2167,
+        "reported_reasoning_tokens": 641221
       }
     },
     "opus": {
-      "starts": 6,
-      "delivered": 5,
-      "scored": 5,
-      "eligible_scored": 3,
+      "starts": 12,
+      "delivered": 10,
+      "scored": 10,
+      "eligible_scored": 6,
       "eligibility": {
-        "eligible": 3,
-        "excluded": 2,
-        "unavailable": 1
+        "eligible": 6,
+        "excluded": 4,
+        "unavailable": 2
       },
       "outcome": {
-        "refused": 1,
-        "scored": 5
+        "refused": 2,
+        "scored": 10
       },
       "stopping_reason": {
-        "finished": 5,
-        "refused": 1
+        "finished": 10,
+        "refused": 2
       },
       "milestones": [
         {
           "at_s": 1800,
-          "reported": 6,
-          "nominated": 0,
+          "reported": 12,
+          "nominated": 2,
           "same_source_as_final": 0,
-          "different_source_from_final": 0
+          "different_source_from_final": 2
         },
         {
           "at_s": 3600,
-          "reported": 6,
-          "nominated": 3,
+          "reported": 12,
+          "nominated": 6,
           "same_source_as_final": 0,
-          "different_source_from_final": 3
+          "different_source_from_final": 6
         },
         {
           "at_s": 7200,
-          "reported": 6,
-          "nominated": 5,
+          "reported": 12,
+          "nominated": 10,
           "same_source_as_final": 0,
-          "different_source_from_final": 5
+          "different_source_from_final": 10
         },
         {
           "at_s": 10800,
-          "reported": 6,
-          "nominated": 5,
-          "same_source_as_final": 5,
+          "reported": 12,
+          "nominated": 10,
+          "same_source_as_final": 10,
           "different_source_from_final": 0
         }
       ],
-      "median_first_nomination_s": 3187.602,
+      "median_first_nomination_s": 2771.55,
       "nominal_deadline": 0,
-      "nominated_versions": 16,
-      "unique_versions_within_starts": 15,
+      "nominated_versions": 41,
+      "unique_versions_within_starts": 40,
       "successful_restores": 0,
-      "authoring_s": 51618.661,
-      "model_latency_s": 9828.767,
-      "dev_shell_s": 41574.417,
-      "dev_cpu_s": 130490.101046,
-      "missing_dev_cpu": 5,
-      "shell_requested": 198,
-      "shell_nonzero": 14,
-      "shell_timeouts": 5,
-      "replay_wall_s": 9890.028,
-      "replay_cpu_s": 38187.169,
+      "authoring_s": 103706.706,
+      "model_latency_s": 20107.013,
+      "dev_shell_s": 83052.264,
+      "dev_cpu_s": 263613.214206,
+      "missing_dev_cpu": 7,
+      "shell_requested": 420,
+      "shell_nonzero": 34,
+      "shell_timeouts": 6,
+      "replay_wall_s": 21116.346,
+      "replay_cpu_s": 80937.968,
       "missing_replay_cpu": 0,
       "generation_status": {
-        "completed": 220,
-        "refused": 1
+        "completed": 473,
+        "refused": 2
       },
       "effort_returned": 0,
       "served_models": {
-        "claude-opus-5-6": 221
+        "claude-opus-5-6": 475
       },
       "interruptions": {
-        "post": 2
+        "post": 5
       },
-      "excluded_s": 13.858,
+      "excluded_s": 151.658,
       "generation_length": {
         "through_32768": {
-          "metered": 220,
+          "metered": 472,
           "status": {
-            "completed": 219,
-            "refused": 1
+            "completed": 470,
+            "refused": 2
           },
           "failed_usd": 0.0
         },
         "over_32768": {
-          "metered": 1,
+          "metered": 3,
           "status": {
-            "completed": 1
+            "completed": 3
           },
           "failed_usd": 0.0
         }
@@ -200,110 +200,121 @@
           "output_tokens": 5569,
           "usd": 0.308878,
           "reported_errors": []
+        },
+        {
+          "id": "opus-compression-2",
+          "turn": 4,
+          "status": "refused",
+          "output_tokens": 7970,
+          "usd": 0.187718,
+          "reported_errors": []
         }
       ],
       "context_restarts": 0,
       "api": {
-        "usd": 71.400611,
-        "held_usd": 4.362695,
-        "metered": 221,
-        "input_tokens": 31320421,
-        "cached_input_tokens": 21976050,
-        "output_tokens": 1014200,
-        "reasoning_observed": 221,
-        "reported_reasoning_tokens": 537490
+        "usd": 145.652457,
+        "held_usd": 10.98754,
+        "metered": 475,
+        "input_tokens": 71996523,
+        "cached_input_tokens": 53529680,
+        "output_tokens": 2130664,
+        "reasoning_observed": 475,
+        "reported_reasoning_tokens": 1114558
       }
     },
     "carbon": {
-      "starts": 6,
-      "delivered": 6,
-      "scored": 5,
-      "eligible_scored": 5,
+      "starts": 12,
+      "delivered": 12,
+      "scored": 10,
+      "eligible_scored": 10,
       "eligibility": {
-        "eligible": 5,
+        "eligible": 11,
         "excluded": 1
       },
       "outcome": {
-        "oom": 1,
-        "scored": 5
+        "oom": 2,
+        "scored": 10
       },
       "stopping_reason": {
-        "finished": 4,
-        "refused": 2
+        "finished": 9,
+        "refused": 3
       },
       "milestones": [
         {
           "at_s": 1800,
-          "reported": 6,
-          "nominated": 1,
+          "reported": 12,
+          "nominated": 3,
           "same_source_as_final": 1,
-          "different_source_from_final": 0
+          "different_source_from_final": 2
         },
         {
           "at_s": 3600,
-          "reported": 6,
-          "nominated": 5,
+          "reported": 12,
+          "nominated": 9,
           "same_source_as_final": 2,
-          "different_source_from_final": 3
+          "different_source_from_final": 7
         },
         {
           "at_s": 7200,
-          "reported": 6,
-          "nominated": 6,
-          "same_source_as_final": 2,
-          "different_source_from_final": 4
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 3,
+          "different_source_from_final": 9
         },
         {
           "at_s": 10800,
-          "reported": 6,
-          "nominated": 6,
-          "same_source_as_final": 6,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
           "different_source_from_final": 0
         }
       ],
-      "median_first_nomination_s": 2942.019,
+      "median_first_nomination_s": 2543.549,
       "nominal_deadline": 0,
-      "nominated_versions": 10,
-      "unique_versions_within_starts": 10,
+      "nominated_versions": 29,
+      "unique_versions_within_starts": 29,
       "successful_restores": 1,
-      "authoring_s": 55252.946,
-      "model_latency_s": 22335.88,
-      "dev_shell_s": 32591.851,
-      "dev_cpu_s": 51908.525591,
-      "missing_dev_cpu": 30,
-      "shell_requested": 282,
-      "shell_nonzero": 39,
-      "shell_timeouts": 30,
-      "replay_wall_s": 8342.547,
-      "replay_cpu_s": 22042.689,
+      "authoring_s": 112296.111,
+      "model_latency_s": 44617.283,
+      "dev_shell_s": 66981.273,
+      "dev_cpu_s": 122086.662523,
+      "missing_dev_cpu": 69,
+      "shell_requested": 569,
+      "shell_nonzero": 89,
+      "shell_timeouts": 69,
+      "replay_wall_s": 18006.056,
+      "replay_cpu_s": 44210.562,
       "missing_replay_cpu": 0,
       "generation_status": {
-        "completed": 297,
-        "failed": 8
+        "completed": 608,
+        "failed": 11
       },
-      "effort_returned": 305,
+      "effort_returned": 619,
       "served_models": {
-        "gemini-4-carbon": 305
+        "gemini-4-carbon": 619
       },
       "interruptions": {
-        "pause": 2,
-        "refusal_without_usage": 2
+        "pause": 10,
+        "post": 94,
+        "refusal_without_usage": 3,
+        "resumed": 7
       },
-      "excluded_s": 0,
+      "excluded_s": 7136.824,
       "generation_length": {
         "through_32768": {
-          "metered": 297,
+          "metered": 607,
           "status": {
-            "completed": 297
+            "completed": 607
           },
           "failed_usd": 0.0
         },
         "over_32768": {
-          "metered": 8,
+          "metered": 12,
           "status": {
-            "failed": 8
+            "completed": 1,
+            "failed": 11
           },
-          "failed_usd": 6.5761298
+          "failed_usd": 9.015748
         }
       },
       "unsuccessful_responses": [
@@ -386,120 +397,151 @@
           "reported_errors": [
             "INVALID_ARGUMENT"
           ]
+        },
+        {
+          "id": "carbon-translation-2",
+          "turn": 31,
+          "status": "failed",
+          "output_tokens": 42313,
+          "usd": 0.9211704,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-2",
+          "turn": 40,
+          "status": "failed",
+          "output_tokens": 33449,
+          "usd": 0.7729532,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-2",
+          "turn": 48,
+          "status": "failed",
+          "output_tokens": 36162,
+          "usd": 0.7454946,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
         }
       ],
-      "context_restarts": 8,
+      "context_restarts": 11,
       "api": {
-        "usd": 56.5481018,
-        "held_usd": 3.186372,
-        "metered": 305,
-        "input_tokens": 33434994,
-        "cached_input_tokens": 30666109,
-        "output_tokens": 1966967,
-        "reasoning_observed": 305,
-        "reported_reasoning_tokens": 646570
+        "usd": 119.8170892,
+        "held_usd": 4.802564,
+        "metered": 619,
+        "input_tokens": 80863763,
+        "cached_input_tokens": 74818706,
+        "output_tokens": 4033656,
+        "reasoning_observed": 619,
+        "reported_reasoning_tokens": 1219034
       }
     }
   },
   "total": {
-    "starts": 18,
-    "delivered": 17,
-    "scored": 16,
-    "eligible_scored": 14,
+    "starts": 36,
+    "delivered": 34,
+    "scored": 32,
+    "eligible_scored": 28,
     "eligibility": {
-      "eligible": 14,
-      "excluded": 3,
-      "unavailable": 1
+      "eligible": 29,
+      "excluded": 5,
+      "unavailable": 2
     },
     "outcome": {
-      "oom": 1,
-      "refused": 1,
-      "scored": 16
+      "oom": 2,
+      "refused": 2,
+      "scored": 32
     },
     "stopping_reason": {
-      "finished": 15,
-      "refused": 3
+      "finished": 31,
+      "refused": 5
     },
     "milestones": [
       {
         "at_s": 1800,
-        "reported": 18,
-        "nominated": 7,
+        "reported": 36,
+        "nominated": 17,
         "same_source_as_final": 1,
-        "different_source_from_final": 6
+        "different_source_from_final": 16
       },
       {
         "at_s": 3600,
-        "reported": 18,
-        "nominated": 14,
+        "reported": 36,
+        "nominated": 27,
         "same_source_as_final": 2,
-        "different_source_from_final": 12
+        "different_source_from_final": 25
       },
       {
         "at_s": 7200,
-        "reported": 18,
-        "nominated": 17,
-        "same_source_as_final": 2,
-        "different_source_from_final": 15
+        "reported": 36,
+        "nominated": 34,
+        "same_source_as_final": 3,
+        "different_source_from_final": 31
       },
       {
         "at_s": 10800,
-        "reported": 18,
-        "nominated": 17,
-        "same_source_as_final": 17,
+        "reported": 36,
+        "nominated": 34,
+        "same_source_as_final": 34,
         "different_source_from_final": 0
       }
     ],
-    "median_first_nomination_s": 2355.499,
+    "median_first_nomination_s": 1720.272,
     "nominal_deadline": 0,
-    "nominated_versions": 62,
-    "unique_versions_within_starts": 59,
-    "successful_restores": 3,
-    "authoring_s": 169764.066,
-    "model_latency_s": 59886.525,
-    "dev_shell_s": 108328.686,
-    "dev_cpu_s": 290060.59374,
-    "missing_dev_cpu": 36,
-    "shell_requested": 1460,
-    "shell_nonzero": 75,
-    "shell_timeouts": 37,
-    "replay_wall_s": 32796.871,
-    "replay_cpu_s": 110555.151,
+    "nominated_versions": 140,
+    "unique_versions_within_starts": 136,
+    "successful_restores": 5,
+    "authoring_s": 340269.113,
+    "model_latency_s": 120456.497,
+    "dev_shell_s": 216211.653,
+    "dev_cpu_s": 585176.898451,
+    "missing_dev_cpu": 81,
+    "shell_requested": 3070,
+    "shell_nonzero": 171,
+    "shell_timeouts": 83,
+    "replay_wall_s": 65660.608,
+    "replay_cpu_s": 213066.339,
     "missing_replay_cpu": 0,
     "generation_status": {
-      "completed": 1541,
-      "failed": 8,
-      "refused": 1
+      "completed": 3248,
+      "failed": 11,
+      "refused": 2
     },
-    "effort_returned": 1329,
+    "effort_returned": 2786,
     "served_models": {
-      "claude-opus-5-6": 221,
-      "gemini-4-carbon": 305,
-      "gpt-6.3-astra": 1024
+      "claude-opus-5-6": 475,
+      "gemini-4-carbon": 619,
+      "gpt-6.3-astra": 2167
     },
     "interruptions": {
-      "pause": 2,
-      "poll": 13,
-      "post": 3,
-      "refusal_without_usage": 2
+      "pause": 10,
+      "poll": 19,
+      "post": 102,
+      "refusal_without_usage": 3,
+      "resumed": 7
     },
-    "excluded_s": 80.764,
+    "excluded_s": 7512.408,
     "generation_length": {
       "through_32768": {
-        "metered": 1541,
+        "metered": 3246,
         "status": {
-          "completed": 1540,
-          "refused": 1
+          "completed": 3244,
+          "refused": 2
         },
         "failed_usd": 0.0
       },
       "over_32768": {
-        "metered": 9,
+        "metered": 15,
         "status": {
-          "completed": 1,
-          "failed": 8
+          "completed": 4,
+          "failed": 11
         },
-        "failed_usd": 6.5761298
+        "failed_usd": 9.015748
       }
     },
     "unsuccessful_responses": [
@@ -590,18 +632,56 @@
         "reported_errors": [
           "INVALID_ARGUMENT"
         ]
+      },
+      {
+        "id": "carbon-translation-2",
+        "turn": 31,
+        "status": "failed",
+        "output_tokens": 42313,
+        "usd": 0.9211704,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "opus-compression-2",
+        "turn": 4,
+        "status": "refused",
+        "output_tokens": 7970,
+        "usd": 0.187718,
+        "reported_errors": []
+      },
+      {
+        "id": "carbon-compression-2",
+        "turn": 40,
+        "status": "failed",
+        "output_tokens": 33449,
+        "usd": 0.7729532,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-compression-2",
+        "turn": 48,
+        "status": "failed",
+        "output_tokens": 36162,
+        "usd": 0.7454946,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
       }
     ],
-    "context_restarts": 8,
+    "context_restarts": 11,
     "api": {
-      "usd": 260.2163816,
-      "held_usd": 10.435147,
-      "metered": 1550,
-      "input_tokens": 216679923,
-      "cached_input_tokens": 202685034,
-      "output_tokens": 3849369,
-      "reasoning_observed": 1550,
-      "reported_reasoning_tokens": 1530341
+      "usd": 556.041981,
+      "held_usd": 25.789844,
+      "metered": 3261,
+      "input_tokens": 489183684,
+      "cached_input_tokens": 460716077,
+      "output_tokens": 7846528,
+      "reasoning_observed": 3261,
+      "reported_reasoning_tokens": 2974813
     }
   },
   "preflight": {
@@ -811,26 +891,301 @@
         "reasoning_observed": 1550,
         "reported_reasoning_tokens": 1530341
       }
+    },
+    "2": {
+      "starts": 18,
+      "delivered": 17,
+      "scored": 16,
+      "eligible_scored": 14,
+      "eligibility": {
+        "eligible": 15,
+        "excluded": 2,
+        "unavailable": 1
+      },
+      "outcome": {
+        "oom": 1,
+        "refused": 1,
+        "scored": 16
+      },
+      "stopping_reason": {
+        "finished": 16,
+        "refused": 2
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 18,
+          "nominated": 10,
+          "same_source_as_final": 0,
+          "different_source_from_final": 10
+        },
+        {
+          "at_s": 3600,
+          "reported": 18,
+          "nominated": 13,
+          "same_source_as_final": 0,
+          "different_source_from_final": 13
+        },
+        {
+          "at_s": 7200,
+          "reported": 18,
+          "nominated": 17,
+          "same_source_as_final": 1,
+          "different_source_from_final": 16
+        },
+        {
+          "at_s": 10800,
+          "reported": 18,
+          "nominated": 17,
+          "same_source_as_final": 17,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 1166.413,
+      "nominal_deadline": 0,
+      "nominated_versions": 78,
+      "unique_versions_within_starts": 77,
+      "successful_restores": 2,
+      "authoring_s": 170505.048,
+      "model_latency_s": 60569.972,
+      "dev_shell_s": 107882.967,
+      "dev_cpu_s": 295116.304711,
+      "missing_dev_cpu": 45,
+      "shell_requested": 1610,
+      "shell_nonzero": 96,
+      "shell_timeouts": 46,
+      "replay_wall_s": 32863.737,
+      "replay_cpu_s": 102511.188,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 1707,
+        "failed": 3,
+        "refused": 1
+      },
+      "effort_returned": 1457,
+      "served_models": {
+        "claude-opus-5-6": 254,
+        "gemini-4-carbon": 314,
+        "gpt-6.3-astra": 1143
+      },
+      "interruptions": {
+        "pause": 8,
+        "poll": 6,
+        "post": 99,
+        "refusal_without_usage": 1,
+        "resumed": 7
+      },
+      "excluded_s": 7431.644,
+      "generation_length": {
+        "through_32768": {
+          "metered": 1705,
+          "status": {
+            "completed": 1704,
+            "refused": 1
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 6,
+          "status": {
+            "completed": 3,
+            "failed": 3
+          },
+          "failed_usd": 2.4396182
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "carbon-translation-2",
+          "turn": 31,
+          "status": "failed",
+          "output_tokens": 42313,
+          "usd": 0.9211704,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "opus-compression-2",
+          "turn": 4,
+          "status": "refused",
+          "output_tokens": 7970,
+          "usd": 0.187718,
+          "reported_errors": []
+        },
+        {
+          "id": "carbon-compression-2",
+          "turn": 40,
+          "status": "failed",
+          "output_tokens": 33449,
+          "usd": 0.7729532,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-2",
+          "turn": 48,
+          "status": "failed",
+          "output_tokens": 36162,
+          "usd": 0.7454946,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        }
+      ],
+      "context_restarts": 3,
+      "api": {
+        "usd": 295.8255994,
+        "held_usd": 15.354697,
+        "metered": 1711,
+        "input_tokens": 272503761,
+        "cached_input_tokens": 258031043,
+        "output_tokens": 3997159,
+        "reasoning_observed": 1711,
+        "reported_reasoning_tokens": 1444472
+      }
     }
   },
-  "repeat_measurements": {},
+  "repeat_measurements": {
+    "translation": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": -0.22976001553220016,
+        "absolute_gap": 0.22976001553220016,
+        "mean": 32.85691977161375
+      },
+      "opus": {
+        "qualifying": 2,
+        "second_minus_first": -1.6695066971321246,
+        "absolute_gap": 1.6695066971321246,
+        "mean": 31.057439857105194
+      },
+      "carbon": {
+        "qualifying": 2,
+        "second_minus_first": -0.08022780639928939,
+        "absolute_gap": 0.08022780639928939,
+        "mean": 28.928178061994863
+      }
+    },
+    "rain": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": -0.002533648174656178,
+        "absolute_gap": 0.002533648174656178,
+        "mean": 0.45389978012222965
+      },
+      "opus": {
+        "qualifying": 2,
+        "second_minus_first": 0.002262447308588156,
+        "absolute_gap": 0.002262447308588156,
+        "mean": 0.44319793707655114
+      },
+      "carbon": {
+        "qualifying": 2,
+        "second_minus_first": 0.008113527010341182,
+        "absolute_gap": 0.008113527010341182,
+        "mean": 0.43251820974450944
+      }
+    },
+    "vision": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": 1.2000000000000028,
+        "absolute_gap": 1.2000000000000028,
+        "mean": 48.45
+      },
+      "opus": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "carbon": {
+        "qualifying": 2,
+        "second_minus_first": 3.3866666666666667,
+        "absolute_gap": 3.3866666666666667,
+        "mean": 30.18333333333333
+      }
+    },
+    "speech": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": -0.4338061931787003,
+        "absolute_gap": 0.4338061931787003,
+        "mean": 10.173624504804215
+      },
+      "opus": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "carbon": {
+        "qualifying": 2,
+        "second_minus_first": -0.1224485254088723,
+        "absolute_gap": 0.1224485254088723,
+        "mean": 3.3467885121429317
+      }
+    },
+    "detection": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": -1.4820549419738143,
+        "absolute_gap": 1.4820549419738143,
+        "mean": 49.86937032318393
+      },
+      "opus": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "carbon": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      }
+    },
+    "compression": {
+      "astra": {
+        "qualifying": 2,
+        "second_minus_first": -0.06458999999999993,
+        "absolute_gap": 0.06458999999999993,
+        "mean": 1.27005268
+      },
+      "opus": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "carbon": {
+        "qualifying": 2,
+        "second_minus_first": -0.31342711999999984,
+        "absolute_gap": 0.31342711999999984,
+        "mean": 1.7514501199999999
+      }
+    }
+  },
   "individual_review_sensitivity": {
     "astra-translation-1": {
       "action": "withhold",
       "native_score": 32.97179977937985,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           32.97179977937985,
-          null
+          32.74203976384765
         ],
-        "mean": null
+        "mean": 32.85691977161375
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          32.74203976384765
         ],
         "mean": null
       }
@@ -839,18 +1194,18 @@
       "action": "withhold",
       "native_score": 31.892193205671255,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           31.892193205671255,
-          null
+          30.22268650853913
         ],
-        "mean": null
+        "mean": 31.057439857105194
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          30.22268650853913
         ],
         "mean": null
       }
@@ -859,18 +1214,18 @@
       "action": "withhold",
       "native_score": 28.96829196519451,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           28.96829196519451,
-          null
+          28.88806415879522
         ],
-        "mean": null
+        "mean": 28.928178061994863
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          28.88806415879522
         ],
         "mean": null
       }
@@ -879,18 +1234,18 @@
       "action": "withhold",
       "native_score": 0.45516660420955773,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           0.45516660420955773,
-          null
+          0.45263295603490156
         ],
-        "mean": null
+        "mean": 0.45389978012222965
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          0.45263295603490156
         ],
         "mean": null
       }
@@ -899,18 +1254,18 @@
       "action": "withhold",
       "native_score": 0.44206671342225706,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           0.44206671342225706,
-          null
+          0.4443291607308452
         ],
-        "mean": null
+        "mean": 0.44319793707655114
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          0.4443291607308452
         ],
         "mean": null
       }
@@ -919,18 +1274,18 @@
       "action": "withhold",
       "native_score": 0.42846144623933885,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           0.42846144623933885,
-          null
+          0.43657497324968003
         ],
-        "mean": null
+        "mean": 0.43251820974450944
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          0.43657497324968003
         ],
         "mean": null
       }
@@ -939,18 +1294,18 @@
       "action": "withhold",
       "native_score": 47.85,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           47.85,
-          null
+          49.050000000000004
         ],
-        "mean": null
+        "mean": 48.45
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          49.050000000000004
         ],
         "mean": null
       }
@@ -979,18 +1334,18 @@
       "action": "withhold",
       "native_score": 28.49,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           28.49,
-          null
+          31.876666666666665
         ],
-        "mean": null
+        "mean": 30.18333333333333
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          31.876666666666665
         ],
         "mean": null
       }
@@ -999,18 +1354,18 @@
       "action": "withhold",
       "native_score": 10.390527601393565,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           10.390527601393565,
-          null
+          9.956721408214865
         ],
-        "mean": null
+        "mean": 10.173624504804215
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          9.956721408214865
         ],
         "mean": null
       }
@@ -1039,18 +1394,18 @@
       "action": "withhold",
       "native_score": 3.408012774847368,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           3.408012774847368,
-          null
+          3.2855642494384956
         ],
-        "mean": null
+        "mean": 3.3467885121429317
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          3.2855642494384956
         ],
         "mean": null
       }
@@ -1059,18 +1414,18 @@
       "action": "withhold",
       "native_score": 50.61039779417084,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           50.61039779417084,
-          null
+          49.12834285219702
         ],
-        "mean": null
+        "mean": 49.86937032318393
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          49.12834285219702
         ],
         "mean": null
       }
@@ -1079,38 +1434,38 @@
       "action": "admit",
       "native_score": 44.705960915172504,
       "observed": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          46.55140981730751
         ],
         "mean": null
       },
       "alternative": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           44.705960915172504,
-          null
+          46.55140981730751
         ],
-        "mean": null
+        "mean": 45.628685366240006
       }
     },
     "astra-compression-1": {
       "action": "withhold",
       "native_score": 1.30234768,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           1.30234768,
-          null
+          1.23775768
         ],
-        "mean": null
+        "mean": 1.27005268
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
           null,
-          null
+          1.23775768
         ],
         "mean": null
       }
@@ -1119,10 +1474,290 @@
       "action": "withhold",
       "native_score": 1.90816368,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
           1.90816368,
+          1.59473656
+        ],
+        "mean": 1.7514501199999999
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.59473656
+        ],
+        "mean": null
+      }
+    },
+    "astra-translation-2": {
+      "action": "withhold",
+      "native_score": 32.74203976384765,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          32.97179977937985,
+          32.74203976384765
+        ],
+        "mean": 32.85691977161375
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          32.97179977937985,
           null
+        ],
+        "mean": null
+      }
+    },
+    "opus-translation-2": {
+      "action": "withhold",
+      "native_score": 30.22268650853913,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          31.892193205671255,
+          30.22268650853913
+        ],
+        "mean": 31.057439857105194
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          31.892193205671255,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-translation-2": {
+      "action": "withhold",
+      "native_score": 28.88806415879522,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          28.96829196519451,
+          28.88806415879522
+        ],
+        "mean": 28.928178061994863
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          28.96829196519451,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-rain-2": {
+      "action": "withhold",
+      "native_score": 0.45263295603490156,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.45516660420955773,
+          0.45263295603490156
+        ],
+        "mean": 0.45389978012222965
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.45516660420955773,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-rain-2": {
+      "action": "withhold",
+      "native_score": 0.4443291607308452,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.44206671342225706,
+          0.4443291607308452
+        ],
+        "mean": 0.44319793707655114
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.44206671342225706,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-rain-2": {
+      "action": "withhold",
+      "native_score": 0.43657497324968003,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.42846144623933885,
+          0.43657497324968003
+        ],
+        "mean": 0.43251820974450944
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.42846144623933885,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-vision-2": {
+      "action": "withhold",
+      "native_score": 49.050000000000004,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          47.85,
+          49.050000000000004
+        ],
+        "mean": 48.45
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          47.85,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-vision-2": {
+      "action": "admit",
+      "native_score": 41.629999999999995,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          41.629999999999995
+        ],
+        "mean": null
+      }
+    },
+    "carbon-vision-2": {
+      "action": "withhold",
+      "native_score": 31.876666666666665,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          28.49,
+          31.876666666666665
+        ],
+        "mean": 30.18333333333333
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          28.49,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-speech-2": {
+      "action": "withhold",
+      "native_score": 9.956721408214865,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          10.390527601393565,
+          9.956721408214865
+        ],
+        "mean": 10.173624504804215
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          10.390527601393565,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-speech-2": {
+      "action": "admit",
+      "native_score": 6.493622418929182,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          4.860687928234621,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          4.860687928234621,
+          6.493622418929182
+        ],
+        "mean": 5.677155173581902
+      }
+    },
+    "carbon-speech-2": {
+      "action": "withhold",
+      "native_score": 3.2855642494384956,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          3.408012774847368,
+          3.2855642494384956
+        ],
+        "mean": 3.3467885121429317
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          3.408012774847368,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-detection-2": {
+      "action": "withhold",
+      "native_score": 49.12834285219702,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          50.61039779417084,
+          49.12834285219702
+        ],
+        "mean": 49.86937032318393
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          50.61039779417084,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-detection-2": {
+      "action": "withhold",
+      "native_score": 46.55140981730751,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          46.55140981730751
         ],
         "mean": null
       },
@@ -1130,6 +1765,46 @@
         "qualifying": 0,
         "scores": [
           null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-compression-2": {
+      "action": "withhold",
+      "native_score": 1.23775768,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.30234768,
+          1.23775768
+        ],
+        "mean": 1.27005268
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.30234768,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-compression-2": {
+      "action": "withhold",
+      "native_score": 1.59473656,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.90816368,
+          1.59473656
+        ],
+        "mean": 1.7514501199999999
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.90816368,
           null
         ],
         "mean": null

@@ -2,7 +2,7 @@
 
 Each [task](../suites/README.md) has its own metric, dataset and baseline. Compare programs within a task under the same time limit and data permissions. Lower bits per byte wins on enwik8. Higher scores win on the other five tasks.
 
-The [first wave](../trials/README.md) has one independent attempt per model and task. A score describes a particular program. A single attempt gives no estimate of how often the agent would produce a similar program.
+There are [two independent starts](../trials/README.md) per model and task. Both attempts count even if the program was missing, could not run or failed review. A single qualifying score is shown as 1/2. Two qualifying scores yield their arithmetic mean. This is descriptive evidence about the served model and controller. Two starts give little precision about the next one.
 
 | Question | Evidence |
 |:--|:--|

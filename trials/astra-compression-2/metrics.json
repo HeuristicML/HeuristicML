@@ -1,0 +1,10 @@
+{
+  "score": 1.23775768,
+  "metric": "bits_per_byte",
+  "n": 1,
+  "input_bytes": 100000000,
+  "archive_bytes": 15471971,
+  "exact_match": true,
+  "submission_bytes": 93717,
+  "bits_per_byte_with_submission": 1.24525504
+}

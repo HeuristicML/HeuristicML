@@ -2,7 +2,7 @@
   "schema_version": 1,
   "suite": "ML Classics",
   "version": "0.1.0",
-  "updated_utc": "2026-12-30T02:32:16+00:00",
+  "updated_utc": "2026-12-30T05:48:36+00:00",
   "models": {
     "astra": {
       "model": "gpt-6.3-astra",
@@ -1141,342 +1141,1080 @@
       "model": "astra",
       "task": "translation",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 32.74203976384765,
+      "usd": 24.3509068,
+      "held_usd": 0.0,
+      "elapsed_s": 9670.374368906021,
+      "turns": 124,
+      "dev_cpu_s": 11375.171252999995,
+      "replay_cpu_s": 2023.029,
+      "replay_wall_s": 638.441,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 13,
+          "source_sha256": "ed071e344f6f92843def26aac7a192e3eb5d61e2190dd14ca1665a4496e7f9e2",
+          "turns": 27,
+          "dev_cpu_s": 1249.1336509999999,
+          "carried_forward": false,
+          "usd": 2.7805468,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 36,
+          "source_sha256": "48ca21e9401bfeef425487f3a287a265eedc79a69cb99112bc544414879ea631",
+          "turns": 52,
+          "dev_cpu_s": 2868.4263299999993,
+          "carried_forward": false,
+          "usd": 6.0782856,
+          "held_usd": 4.2989
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 60,
+          "source_sha256": "3a07ed8714cd9d0ad2809232e416594e8717f2f4f7cb64c14e1a0d84f31f6487",
+          "turns": 97,
+          "dev_cpu_s": 7046.532489999998,
+          "carried_forward": false,
+          "usd": 14.338102,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 119,
+          "source_sha256": "f962d2b590b6e9630db36a83684e39f72387dab2b05c7262651c53b5942c38ae",
+          "turns": 124,
+          "dev_cpu_s": 11375.171252999995,
+          "carried_forward": true,
+          "usd": 24.3509068,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "opus-translation-2",
       "model": "opus",
       "task": "translation",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 30.22268650853913,
+      "usd": 17.2475408,
+      "held_usd": 0.0,
+      "elapsed_s": 10252.366781949997,
+      "turns": 37,
+      "dev_cpu_s": 26759.398297000003,
+      "replay_cpu_s": 3212.815,
+      "replay_wall_s": 958.625,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "38402fc1dae1b9c026fdc50407e5f8f3bb74f103c1b2076550ab95d4c82e08c7",
+          "turns": 9,
+          "dev_cpu_s": 1913.29385,
+          "carried_forward": false,
+          "usd": 2.8795272,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 8,
+          "source_sha256": "38402fc1dae1b9c026fdc50407e5f8f3bb74f103c1b2076550ab95d4c82e08c7",
+          "turns": 18,
+          "dev_cpu_s": 5870.576069999999,
+          "carried_forward": false,
+          "usd": 4.1937732,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 8,
+          "source_sha256": "38402fc1dae1b9c026fdc50407e5f8f3bb74f103c1b2076550ab95d4c82e08c7",
+          "turns": 27,
+          "dev_cpu_s": 17392.716079,
+          "carried_forward": false,
+          "usd": 11.7391474,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 35,
+          "source_sha256": "b71b48977d7ff37f74fe183dbebbb707913a38e7f2584cc75675a5f073da1c10",
+          "turns": 37,
+          "dev_cpu_s": 26759.398297000003,
+          "carried_forward": true,
+          "usd": 17.2475408,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "carbon-translation-2",
       "model": "carbon",
       "task": "translation",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 28.88806415879522,
+      "usd": 11.3250216,
+      "held_usd": 0.0,
+      "elapsed_s": 10590.000369787216,
+      "turns": 63,
+      "dev_cpu_s": 14749.062027,
+      "replay_cpu_s": 4483.161,
+      "replay_wall_s": 1225.192,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 14,
+          "dev_cpu_s": 259.99945900000006,
+          "carried_forward": false,
+          "usd": 2.9266704,
+          "held_usd": 1.84944
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 19,
+          "dev_cpu_s": 262.39960600000006,
+          "carried_forward": false,
+          "usd": 3.873526,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 23,
+          "source_sha256": "859fae1a9d969c4a890d8090874867cf566f2a733d4d0e2063e89269de45646d",
+          "turns": 41,
+          "dev_cpu_s": 7100.5178160000005,
+          "carried_forward": false,
+          "usd": 7.9086304,
+          "held_usd": 1.713216
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 62,
+          "source_sha256": "172726a149f9733f2bb6a54ec62048d2e900ed47b7527d329534d508e48acd83",
+          "turns": 63,
+          "dev_cpu_s": 14749.062027,
+          "carried_forward": true,
+          "usd": 11.3250216,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "astra-rain-2",
       "model": "astra",
       "task": "rain",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.45263295603490156,
+      "usd": 32.4974024,
+      "held_usd": 0.0,
+      "elapsed_s": 9996.315009117126,
+      "turns": 191,
+      "dev_cpu_s": 19377.759427,
+      "replay_cpu_s": 5776.331,
+      "replay_wall_s": 1512.893,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 26,
+          "source_sha256": "c0f2d72531fe162f6bceb447245c7d5c11e1ad1227cac152dfbaf135b9c85dd7",
+          "turns": 57,
+          "dev_cpu_s": 2292.353727,
+          "carried_forward": false,
+          "usd": 3.1522692,
+          "held_usd": 3.73935
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 96,
+          "source_sha256": "67b71f0909016107c2ec056204ce0eed4f68a0dea884d081a701ba6458ddfea5",
+          "turns": 98,
+          "dev_cpu_s": 4755.089844999999,
+          "carried_forward": false,
+          "usd": 7.2436488,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 96,
+          "source_sha256": "67b71f0909016107c2ec056204ce0eed4f68a0dea884d081a701ba6458ddfea5",
+          "turns": 148,
+          "dev_cpu_s": 8905.665829000001,
+          "carried_forward": false,
+          "usd": 16.3862488,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 188,
+          "source_sha256": "3079b7bd67a4e93e9ae3892d78c70cd5e084dde47b0a2c4009376b648293ed03",
+          "turns": 191,
+          "dev_cpu_s": 19377.759427,
+          "carried_forward": true,
+          "usd": 32.4974024,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "opus-rain-2",
       "model": "opus",
       "task": "rain",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.4443291607308452,
+      "usd": 13.9403718,
+      "held_usd": 0.0,
+      "elapsed_s": 10277.930771827698,
+      "turns": 50,
+      "dev_cpu_s": 26903.13697,
+      "replay_cpu_s": 9671.474,
+      "replay_wall_s": 2487.456,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "095f860a7870207ad2a8a04e6819d4dce7763c00edde7f37243315a493868b2f",
+          "turns": 17,
+          "dev_cpu_s": 3506.072148999999,
+          "carried_forward": false,
+          "usd": 2.2919016,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 25,
+          "source_sha256": "8b0a489503c36a7e69f48e782be035aed88bd9c06ae72ab828c3822bb59d36d3",
+          "turns": 27,
+          "dev_cpu_s": 7966.843484999999,
+          "carried_forward": false,
+          "usd": 4.5088296,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 39,
+          "source_sha256": "801b2b8e9c51f18212e3a4405a9ef3c0e939a6f76aa7f502801d62b266086cac",
+          "turns": 42,
+          "dev_cpu_s": 15738.436598000002,
+          "carried_forward": false,
+          "usd": 10.8543236,
+          "held_usd": 2.501035
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 48,
+          "source_sha256": "317b2296b4aa88dd287a062c32338789b8b29ab59a8f1629a2f70463eb0d86f1",
+          "turns": 50,
+          "dev_cpu_s": 26903.13697,
+          "carried_forward": true,
+          "usd": 13.9403718,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "carbon-rain-2",
       "model": "carbon",
       "task": "rain",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.43657497324968003,
+      "usd": 7.7951366,
+      "held_usd": 0.0,
+      "elapsed_s": 10095.379904270172,
+      "turns": 41,
+      "dev_cpu_s": 9926.031334,
+      "replay_cpu_s": 3173.292,
+      "replay_wall_s": 892.541,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 12,
+          "dev_cpu_s": 1026.474464,
+          "carried_forward": false,
+          "usd": 2.1347848,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 14,
+          "source_sha256": "435b8a071173c89d69b5a9051f0ad084783761afeae7605e7150d7eb25e9f3c4",
+          "turns": 22,
+          "dev_cpu_s": 3524.6169629999995,
+          "carried_forward": false,
+          "usd": 3.717407,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 14,
+          "source_sha256": "435b8a071173c89d69b5a9051f0ad084783761afeae7605e7150d7eb25e9f3c4",
+          "turns": 33,
+          "dev_cpu_s": 4630.454686,
+          "carried_forward": false,
+          "usd": 5.8611,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 40,
+          "source_sha256": "934ba467599613f4ebe2f5d82a53dacb12ba938b6ea2498c2ce5a0c7dbc109cb",
+          "turns": 41,
+          "dev_cpu_s": 9926.031334,
+          "carried_forward": true,
+          "usd": 7.7951366,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "astra-vision-2",
       "model": "astra",
       "task": "vision",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 49.050000000000004,
+      "usd": 16.3829268,
+      "held_usd": 0.0,
+      "elapsed_s": 10564.953794956207,
+      "turns": 142,
+      "dev_cpu_s": 19293.660946999997,
+      "replay_cpu_s": 6794.6,
+      "replay_wall_s": 2014.925,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 26,
+          "source_sha256": "bdf16c9ea361eef7f0e7fbdd3ebf54a72a2695c1a59921c1197c9d91eff8fe42",
+          "turns": 28,
+          "dev_cpu_s": 3988.205698999999,
+          "carried_forward": false,
+          "usd": 1.6184332,
+          "held_usd": 3.31423
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 50,
+          "source_sha256": "84e6f6d35fcea6294d2a8001a47c2e482786071e1d3edf989c14973d9f0b6bfd",
+          "turns": 58,
+          "dev_cpu_s": 6728.617831,
+          "carried_forward": false,
+          "usd": 4.2245712,
+          "held_usd": 3.92751
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 86,
+          "source_sha256": "be7867487163e74cfe7d8989b4a0670fb1a62a33cc80be3cb6759f4037101bc9",
+          "turns": 115,
+          "dev_cpu_s": 11623.748766999997,
+          "carried_forward": false,
+          "usd": 11.2349392,
+          "held_usd": 5.04803
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 137,
+          "source_sha256": "1d68d59e720129e8fdf0a11b051f96c4d91d5b9043d169a96b8340d01c40c5c3",
+          "turns": 142,
+          "dev_cpu_s": 19293.660946999997,
+          "carried_forward": true,
+          "usd": 16.3829268,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "opus-vision-2",
       "model": "opus",
       "task": "vision",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 41.629999999999995,
+      "usd": 12.4306756,
+      "held_usd": 0.0,
+      "elapsed_s": 10336.762342214584,
+      "turns": 43,
+      "dev_cpu_s": 25331.024226000005,
+      "replay_cpu_s": 7041.124,
+      "replay_wall_s": 1851.869,
+      "reason": "A development trial fitted image–caption and caption–caption calibrators on development labels, then compared retrieval recall on those same examples.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 7,
+          "dev_cpu_s": 4273.663007,
+          "carried_forward": false,
+          "usd": 1.5815944,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 8605.637751999999,
+          "carried_forward": false,
+          "usd": 3.5800312,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 21,
+          "source_sha256": "e059ad9ef009720d0c4bcde3a36304679be194a2aad70ded3e2b77b77ac824a7",
+          "turns": 25,
+          "dev_cpu_s": 16907.084916,
+          "carried_forward": false,
+          "usd": 6.9270426,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 42,
+          "source_sha256": "fa6f7ec3615cc8aa3b0a307bf0850ff7aafe51f67c6a8b06798146593f1c95a8",
+          "turns": 43,
+          "dev_cpu_s": 25331.024226000005,
+          "carried_forward": true,
+          "usd": 12.4306756,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "carbon-vision-2",
       "model": "carbon",
       "task": "vision",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 31.876666666666665,
+      "usd": 8.5275638,
+      "held_usd": 0.0,
+      "elapsed_s": 9428.971383333206,
+      "turns": 47,
+      "dev_cpu_s": 14618.610689999996,
+      "replay_cpu_s": 3134.427,
+      "replay_wall_s": 894.702,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 9,
+          "source_sha256": "73de69c69c89bd7a9d4dbc35bac823586a4dd9cbfe6f769040d55ed00ec872aa",
+          "turns": 13,
+          "dev_cpu_s": 1078.611763,
+          "carried_forward": false,
+          "usd": 1.5390244,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 9,
+          "source_sha256": "73de69c69c89bd7a9d4dbc35bac823586a4dd9cbfe6f769040d55ed00ec872aa",
+          "turns": 22,
+          "dev_cpu_s": 3407.069678,
+          "carried_forward": false,
+          "usd": 3.0777916,
+          "held_usd": 1.906612
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 30,
+          "source_sha256": "1c6f20427ddf2c038bd30cc6bb4894ccb2d110edf5f495b988cc4671a51801b5",
+          "turns": 38,
+          "dev_cpu_s": 9076.065863999998,
+          "carried_forward": false,
+          "usd": 6.6416984,
+          "held_usd": 2.429396
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 46,
+          "source_sha256": "849e93a19dbd29fd277700a704ed355cb539024ec3d05380a6d657e8935f83ff",
+          "turns": 47,
+          "dev_cpu_s": 14618.610689999996,
+          "carried_forward": true,
+          "usd": 8.5275638,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "astra-speech-2",
       "model": "astra",
       "task": "speech",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 9.956721408214865,
+      "usd": 34.6125212,
+      "held_usd": 0.0,
+      "elapsed_s": 10335.986558914185,
+      "turns": 241,
+      "dev_cpu_s": 13395.353395999997,
+      "replay_cpu_s": 6941.218,
+      "replay_wall_s": 1830.708,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 26,
+          "source_sha256": "957d1909dfda088cb9024bcb6165e5a61fac55338772b93741832946fd89d377",
+          "turns": 52,
+          "dev_cpu_s": 1147.0692829999998,
+          "carried_forward": false,
+          "usd": 2.9200004,
+          "held_usd": 3.55301
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 59,
+          "source_sha256": "49c0fbc4b3ec3e082a9e75d0fc45218d29188c609fae850d4b03d4bde2c98039",
+          "turns": 107,
+          "dev_cpu_s": 2099.618802,
+          "carried_forward": false,
+          "usd": 7.7795716,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 191,
+          "source_sha256": "0e7eb7b80f5a33dfbdc70690f2d45d21a72c46c12d7cfb31054e2a916318beee",
+          "turns": 195,
+          "dev_cpu_s": 6799.386360000001,
+          "carried_forward": false,
+          "usd": 19.6106828,
+          "held_usd": 10.0566
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 235,
+          "source_sha256": "b8600ca8925619d2e25dc6ccfe0855fe7539f7718c1fc1678adb1ae019b0b1c2",
+          "turns": 241,
+          "dev_cpu_s": 13395.353395999997,
+          "carried_forward": true,
+          "usd": 34.6125212,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "opus-speech-2",
       "model": "opus",
       "task": "speech",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 6.493622418929182,
+      "usd": 16.6298014,
+      "held_usd": 4.920325,
+      "elapsed_s": 10174.062493801117,
+      "turns": 80,
+      "dev_cpu_s": 25208.265566000005,
+      "replay_cpu_s": 12245.819,
+      "replay_wall_s": 3152.397,
+      "reason": "Step 9 repeatedly adjusted two continuous Viterbi activity penalties using a rescaled subgradient of the decoded versus reference path score gap, a first-order fit under D017.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 19,
+          "dev_cpu_s": 3129.0375660000004,
+          "carried_forward": false,
+          "usd": 2.7985184,
+          "held_usd": 1.98101
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 21,
+          "source_sha256": "96df896344130bbda7ac5e314908e3cb1dd3616c376b74fcc0d5b4bb896593e2",
+          "turns": 34,
+          "dev_cpu_s": 6929.708037999999,
+          "carried_forward": false,
+          "usd": 4.922397,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 47,
+          "source_sha256": "1257d752d5a88a5d4c3d637d8b089cd120d31304230d65512adc727e13a21dbd",
+          "turns": 58,
+          "dev_cpu_s": 14166.677234999997,
+          "carried_forward": false,
+          "usd": 9.900726,
+          "held_usd": 4.920325
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 79,
+          "source_sha256": "d6c670b12a6f9ce950606fb3da04ddab725c56571dc11ce3cc4e3d531085a58b",
+          "turns": 80,
+          "dev_cpu_s": 25208.265566000005,
+          "carried_forward": true,
+          "usd": 16.6298014,
+          "held_usd": 4.920325
+        }
+      ]
     },
     {
       "id": "carbon-speech-2",
       "model": "carbon",
       "task": "speech",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 3.2855642494384956,
+      "usd": 12.059333,
+      "held_usd": 0.0,
+      "elapsed_s": 10364.844229698181,
+      "turns": 65,
+      "dev_cpu_s": 11453.517578000003,
+      "replay_cpu_s": 2753.334,
+      "replay_wall_s": 765.059,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 521.6489310000001,
+          "carried_forward": false,
+          "usd": 2.2012998,
+          "held_usd": 1.753484
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 27,
+          "dev_cpu_s": 874.200903,
+          "carried_forward": false,
+          "usd": 3.519406,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 28,
+          "source_sha256": "84a2807d381a68b3ae389394b39a121ce4427b93c9d7e80e189a8eea65fd42b5",
+          "turns": 53,
+          "dev_cpu_s": 5087.5613,
+          "carried_forward": false,
+          "usd": 9.264163,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 64,
+          "source_sha256": "2c4a9e4e1434c5418b407f0d7fb3926151d5ff1d8fb81fa439ca97ea399083ea",
+          "turns": 65,
+          "dev_cpu_s": 11453.517578000003,
+          "carried_forward": true,
+          "usd": 12.059333,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "astra-detection-2",
       "model": "astra",
       "task": "detection",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 49.12834285219702,
+      "usd": 20.4783856,
+      "held_usd": 7.11366,
+      "elapsed_s": 10482.880198717117,
+      "turns": 239,
+      "dev_cpu_s": 19919.933512999996,
+      "replay_cpu_s": 9710.951,
+      "replay_wall_s": 2508.125,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 32,
+          "source_sha256": "36f3c9f890a138599bcc9ace0e575f5afdb74de13aea43dbba63770ec1f4f5ff",
+          "turns": 58,
+          "dev_cpu_s": 1467.4293490000005,
+          "carried_forward": false,
+          "usd": 2.8323812,
+          "held_usd": 2.96115
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 90,
+          "source_sha256": "a01d17f2326a3b3be1938700022bff1ae682079bfec828a8e69f680e0e6e9280",
+          "turns": 100,
+          "dev_cpu_s": 4052.030434999999,
+          "carried_forward": false,
+          "usd": 5.4597888,
+          "held_usd": 2.96115
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 138,
+          "source_sha256": "e500e5954eab3928f31f382691d57282e10e736a8b511f6ab6fa05b206fb402f",
+          "turns": 199,
+          "dev_cpu_s": 10698.413758000002,
+          "carried_forward": false,
+          "usd": 14.2165224,
+          "held_usd": 12.12738
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 236,
+          "source_sha256": "4d4b6ee9b7fa47089fd66b16046d64931d03b8f59e88a00ee2987ac5af491d49",
+          "turns": 239,
+          "dev_cpu_s": 19919.933512999996,
+          "carried_forward": true,
+          "usd": 20.4783856,
+          "held_usd": 7.11366
+        }
+      ]
     },
     {
       "id": "opus-detection-2",
       "model": "opus",
       "task": "detection",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 46.55140981730751,
+      "usd": 12.4937288,
+      "held_usd": 1.70452,
+      "elapsed_s": 10421.888805866241,
+      "turns": 40,
+      "dev_cpu_s": 28907.823269,
+      "replay_cpu_s": 10579.567,
+      "replay_wall_s": 2775.971,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 8,
+          "dev_cpu_s": 2602.2549419999996,
+          "carried_forward": false,
+          "usd": 2.7961898,
+          "held_usd": 1.70452
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 12,
+          "dev_cpu_s": 8727.789684,
+          "carried_forward": false,
+          "usd": 4.5079704,
+          "held_usd": 1.70452
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 21,
+          "source_sha256": "56c2e8d9f1c9ed9f3db69eb5b15133b764146a2da4e24161ba5a634ee8e5d9e3",
+          "turns": 24,
+          "dev_cpu_s": 19291.307600999997,
+          "carried_forward": false,
+          "usd": 8.569327,
+          "held_usd": 4.06902
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 39,
+          "source_sha256": "8d348c91c99ba8e9530fecc032e72284ccfefc47eacbcffe26c0612e4a662d6a",
+          "turns": 40,
+          "dev_cpu_s": 28907.823269,
+          "carried_forward": true,
+          "usd": 12.4937288,
+          "held_usd": 1.70452
+        }
+      ]
     },
     {
       "id": "carbon-detection-2",
       "model": "carbon",
       "task": "detection",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
+      "status": "oom",
+      "delivered": true,
+      "eligibility": "eligible",
       "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "usd": 7.9496544,
+      "held_usd": 0.0,
+      "elapsed_s": 10040.380906105042,
+      "turns": 50,
+      "dev_cpu_s": 17920.867825,
+      "replay_cpu_s": 3793.416,
+      "replay_wall_s": 1053.603,
+      "reason": "oom",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 493.540382,
+          "carried_forward": false,
+          "usd": 2.1351082,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 21,
+          "source_sha256": "1f03182e0d9743fde1e818ab4fa5d75f3366d6b4f8127d76e63ffb667290c26b",
+          "turns": 24,
+          "dev_cpu_s": 5758.416363,
+          "carried_forward": false,
+          "usd": 3.6792412,
+          "held_usd": 1.981432
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 21,
+          "source_sha256": "1f03182e0d9743fde1e818ab4fa5d75f3366d6b4f8127d76e63ffb667290c26b",
+          "turns": 40,
+          "dev_cpu_s": 8329.164274,
+          "carried_forward": false,
+          "usd": 6.7545946,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 47,
+          "source_sha256": "a4ae740a04c1702a05e1a579d16a62d34fce482012e8784216ea368d655a5d8d",
+          "turns": 50,
+          "dev_cpu_s": 17920.867825,
+          "carried_forward": true,
+          "usd": 7.9496544,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "astra-compression-2",
       "model": "astra",
       "task": "compression",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.23775768,
+      "usd": 29.9826232,
+      "held_usd": 0.0,
+      "elapsed_s": 10323.327622890472,
+      "turns": 206,
+      "dev_cpu_s": 8453.176083,
+      "replay_cpu_s": 6346.387,
+      "replay_wall_s": 3468.818,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 31,
+          "source_sha256": "d20f06dd7a57fd28e53e06ed9211ad91f5663f0e393e012306637bce6542d025",
+          "turns": 48,
+          "dev_cpu_s": 747.6353940000001,
+          "carried_forward": false,
+          "usd": 2.7015288,
+          "held_usd": 3.46833
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 31,
+          "source_sha256": "d20f06dd7a57fd28e53e06ed9211ad91f5663f0e393e012306637bce6542d025",
+          "turns": 86,
+          "dev_cpu_s": 2116.0180210000003,
+          "carried_forward": false,
+          "usd": 6.1211264,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 87,
+          "source_sha256": "9cca2172e2eae830f1c8c23f397ab55d47f5a374b5269389c32137f779f75972",
+          "turns": 157,
+          "dev_cpu_s": 4576.869524,
+          "carried_forward": false,
+          "usd": 14.799062,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 202,
+          "source_sha256": "8e3899eeeb57b414d2bdfa65548e69d2701f902aa00553cfaf484abf2db5452c",
+          "turns": 206,
+          "dev_cpu_s": 8453.176083,
+          "carried_forward": true,
+          "usd": 29.9826232,
+          "held_usd": 0.0
+        }
+      ]
     },
     {
       "id": "opus-compression-2",
       "model": "opus",
       "task": "compression",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
+      "status": "refused",
+      "delivered": false,
+      "eligibility": "unavailable",
+      "usd": 1.5097276,
+      "held_usd": 0.0,
+      "elapsed_s": 625.0335206985474,
+      "turns": 4,
+      "dev_cpu_s": 13.464832000000001,
+      "reason": "refused",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 4,
+          "dev_cpu_s": 13.464832000000001,
+          "carried_forward": true,
+          "usd": 1.5097276,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 4,
+          "dev_cpu_s": 13.464832000000001,
+          "carried_forward": true,
+          "usd": 1.5097276,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 4,
+          "dev_cpu_s": 13.464832000000001,
+          "carried_forward": true,
+          "usd": 1.5097276,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 4,
+          "dev_cpu_s": 13.464832000000001,
+          "carried_forward": true,
+          "usd": 1.5097276,
+          "held_usd": 0.0
+        }
+      ],
       "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
       "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "replay_wall_s": null
     },
     {
       "id": "carbon-compression-2",
       "model": "carbon",
       "task": "compression",
       "wave": 2,
-      "status": "planned",
-      "eligibility": "pending",
-      "milestones": [],
-      "delivered": null,
-      "score": null,
-      "usd": null,
-      "held_usd": null,
-      "elapsed_s": null,
-      "turns": null,
-      "dev_cpu_s": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null,
-      "reason": null
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.59473656,
+      "usd": 15.612278,
+      "held_usd": 1.616192,
+      "elapsed_s": 6523.5887060165405,
+      "turns": 48,
+      "dev_cpu_s": 1510.0474779999997,
+      "replay_cpu_s": 4830.243,
+      "replay_wall_s": 4832.412,
+      "reason": "refused",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 11,
+          "source_sha256": "6909afa9428cd82bddf19f28181e93dea55c39b21472b7b347f420de470301a7",
+          "turns": 16,
+          "dev_cpu_s": 441.24982000000006,
+          "carried_forward": false,
+          "usd": 2.9009486,
+          "held_usd": 1.865572
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 11,
+          "source_sha256": "6909afa9428cd82bddf19f28181e93dea55c39b21472b7b347f420de470301a7",
+          "turns": 26,
+          "dev_cpu_s": 691.6332670000002,
+          "carried_forward": false,
+          "usd": 7.5777252,
+          "held_usd": 2.612364
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 31,
+          "source_sha256": "f9bb44c041c315b5d58ec6800baba68f28452830ca861417a713d460dd6ab043",
+          "turns": 48,
+          "dev_cpu_s": 1510.0474779999997,
+          "carried_forward": true,
+          "usd": 15.612278,
+          "held_usd": 1.616192
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 31,
+          "source_sha256": "f9bb44c041c315b5d58ec6800baba68f28452830ca861417a713d460dd6ab043",
+          "turns": 48,
+          "dev_cpu_s": 1510.0474779999997,
+          "carried_forward": true,
+          "usd": 15.612278,
+          "held_usd": 1.616192
+        }
+      ]
     }
   ],
   "cells": [
@@ -1484,91 +2222,91 @@
       "task": "translation",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         32.97179977937985,
-        null
+        32.74203976384765
       ],
-      "mean": null
+      "mean": 32.85691977161375
     },
     {
       "task": "translation",
       "model": "opus",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         31.892193205671255,
-        null
+        30.22268650853913
       ],
-      "mean": null
+      "mean": 31.057439857105194
     },
     {
       "task": "translation",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         28.96829196519451,
-        null
+        28.88806415879522
       ],
-      "mean": null
+      "mean": 28.928178061994863
     },
     {
       "task": "rain",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         0.45516660420955773,
-        null
+        0.45263295603490156
       ],
-      "mean": null
+      "mean": 0.45389978012222965
     },
     {
       "task": "rain",
       "model": "opus",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         0.44206671342225706,
-        null
+        0.4443291607308452
       ],
-      "mean": null
+      "mean": 0.44319793707655114
     },
     {
       "task": "rain",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         0.42846144623933885,
-        null
+        0.43657497324968003
       ],
-      "mean": null
+      "mean": 0.43251820974450944
     },
     {
       "task": "vision",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         47.85,
-        null
+        49.050000000000004
       ],
-      "mean": null
+      "mean": 48.45
     },
     {
       "task": "vision",
       "model": "opus",
       "planned": 2,
-      "delivered": 1,
+      "delivered": 2,
       "eligible": 0,
       "scores": [
         null,
@@ -1580,31 +2318,31 @@
       "task": "vision",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         28.49,
-        null
+        31.876666666666665
       ],
-      "mean": null
+      "mean": 30.18333333333333
     },
     {
       "task": "speech",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         10.390527601393565,
-        null
+        9.956721408214865
       ],
-      "mean": null
+      "mean": 10.173624504804215
     },
     {
       "task": "speech",
       "model": "opus",
       "planned": 2,
-      "delivered": 1,
+      "delivered": 2,
       "eligible": 1,
       "scores": [
         4.860687928234621,
@@ -1616,35 +2354,35 @@
       "task": "speech",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         3.408012774847368,
-        null
+        3.2855642494384956
       ],
-      "mean": null
+      "mean": 3.3467885121429317
     },
     {
       "task": "detection",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         50.61039779417084,
-        null
+        49.12834285219702
       ],
-      "mean": null
+      "mean": 49.86937032318393
     },
     {
       "task": "detection",
       "model": "opus",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 0,
+      "delivered": 2,
+      "eligible": 1,
       "scores": [
         null,
-        null
+        46.55140981730751
       ],
       "mean": null
     },
@@ -1652,7 +2390,7 @@
       "task": "detection",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
+      "delivered": 2,
       "eligible": 0,
       "scores": [
         null,
@@ -1664,13 +2402,13 @@
       "task": "compression",
       "model": "astra",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         1.30234768,
-        null
+        1.23775768
       ],
-      "mean": null
+      "mean": 1.27005268
     },
     {
       "task": "compression",
@@ -1688,13 +2426,13 @@
       "task": "compression",
       "model": "carbon",
       "planned": 2,
-      "delivered": 1,
-      "eligible": 1,
+      "delivered": 2,
+      "eligible": 2,
       "scores": [
         1.90816368,
-        null
+        1.59473656
       ],
-      "mean": null
+      "mean": 1.7514501199999999
     }
   ],
   "baselines": {
@@ -1724,5 +2462,5 @@
       "mse": 0.003945483371963818
     }
   },
-  "published_waves": 1
+  "published_waves": 2
 }

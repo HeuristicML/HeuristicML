@@ -1,6 +1,6 @@
 {
   "suites/ml-classics/diagnostics.json": {
-    "sha256": "a993feb980682c299fa6ce60b9ffef47753cdfddba7d92a89e620dd22f644c42",
+    "sha256": "36db4b3e98cea50d2688adb96d6fdea9e26699113a70e99c3004963ca95c787d",
     "executable": false
   },
   "suites/ml-classics/freeze.json": {
@@ -36,11 +36,11 @@
     "executable": false
   },
   "suites/ml-classics/results.csv": {
-    "sha256": "d748dd31f77787a8446f40f58f1ee316dee8249488e9ba62b91d3a546438cfbf",
+    "sha256": "bf89c155ac1f1f7bb7c1654bbd2bd87692a497bb8e13dd16f3ef741312bc4844",
     "executable": false
   },
   "suites/ml-classics/results.json": {
-    "sha256": "5c5e73539e44d063bbfefd685509b91ef1eef825cbb38bf8e523e9acbb7bf293",
+    "sha256": "c051a37af77ffb498b6dd038b5e5fe710a631797560c3440ceca1cbd8016f36c",
     "executable": false
   },
   "suites/ml-classics/rules.json": {
@@ -56,7 +56,7 @@
     "executable": false
   },
   "trials/README.md": {
-    "sha256": "ae9d2d4440d7d5cb023265baec401afe25a7d51b6b2e2277666c1e0462fe6dd9",
+    "sha256": "76566fc3eaa71685d71972aed151ae0f4cf493d0154af3471ce04c7f51193ff1",
     "executable": false
   },
   "trials/astra-compression-1/metrics.json": {
@@ -147,6 +147,94 @@
     "sha256": "2602c24e1a95a2f88c2c027b333369b49743cc100af30a6a3de7dfaf9b1f39f1",
     "executable": false
   },
+  "trials/astra-compression-2/metrics.json": {
+    "sha256": "6b287e7843fcfcb8ffc54d7dd700df22af70fa35472191507b71417c52caa748",
+    "executable": false
+  },
+  "trials/astra-compression-2/receipt.json": {
+    "sha256": "fa74cdeaa8c3621b2096a06f5693ac9a608d9dbac8d4e5a3195c271ea6b9921b",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/build.sh": {
+    "sha256": "0ed571e3355568e3cf0998371ec1ba239c9d1b58b3338ea66890d547a4e47700",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/cache.h": {
+    "sha256": "9e7e4a1667f1c58e460f189f48d7bda2382ea21e9bba8b44b2d6ddaa4db7fd26",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/classes.h": {
+    "sha256": "1f7e879e7ad61b272bf59acba2acaa7d25527b463149604413f1109ca33b7a89",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/coding.h": {
+    "sha256": "3ab0fdf1f62680897641ecdb5f1d2cc821f567b28826bfbc3b6b72606c51470c",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/contexts.h": {
+    "sha256": "f5c131a2f1c9c75bd2c11705d14bb5a41c9d14c12d9bdfa3d3767744d654299d",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/decode.sh": {
+    "sha256": "dfc9af8306c5594a8c34f2c03198a9585f4d79571ea1a27a3c5e5fe6f8edac18",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/effects.h": {
+    "sha256": "35ddccd571540f6a0b8b612cb7192ef9afc07a218fcebea7344361d7efebacc9",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/encode.sh": {
+    "sha256": "c40ad2fbdf1710fb18636db736e9f6dba1fed5af934706a7646171a7c6d659ec",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/lexicon.h": {
+    "sha256": "026fd9f2c627d631115acc400a245c7022b85ece98e4b8f011e4514d5a8df6be",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/model.cc": {
+    "sha256": "51aef66d456efe1555ca58d8c9ecb6633e6fcd6c4cb16cf9a83ac4e59571d5b3",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/neighbors.h": {
+    "sha256": "e0ec09eb0e1cdeaacf3b873018351c265a55530678984215b962cb2a66ee5a15",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/odds.h": {
+    "sha256": "85120a3aa5b06a86a6e6b43823f265fcae19fe635d438880ff43e90f7a4aa06b",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/order.h": {
+    "sha256": "f8f68da6d3774810221388e4fd9e010d7dd02d875b2ade3dc6e35a32c53c1998",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/post.h": {
+    "sha256": "0d4ca21aa0cdaecb6c9dde9ce50f21ff7e71978c5b924073e5bbe03fb24067fc",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/ppm.h": {
+    "sha256": "97d04caf6d6176a60a1a4392ed909174c89ef3b2b281d841fa316c29575a3c26",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/regime.h": {
+    "sha256": "1f0f4a614081007899b1350dd0963248370cf2c91572f158fbdb3178b56ee75e",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/relatives.h": {
+    "sha256": "853cdbfbe865d0348f043a17f33d722a98af9c81e3e60d77a4b073749ce30f53",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/states.h": {
+    "sha256": "478f22d066fb2df5e14e714135084a38b01baef541441b939d6b9c7f227993b7",
+    "executable": false
+  },
+  "trials/astra-compression-2/solution/transform.h": {
+    "sha256": "17eb909eb05ae713e26f7647c8ee5305be695f645c780a8bf34786561d33335e",
+    "executable": false
+  },
+  "trials/astra-compression-2/submission.json": {
+    "sha256": "79f37e04080f838037957c15c3e5b99442ce93e1330f969fc763bab620c3d073",
+    "executable": false
+  },
   "trials/astra-detection-1/metrics.json": {
     "sha256": "0ecd8be81893a7d585a98ca23cc98c6633bee752825eaa3b0c780dcc3676e2c6",
     "executable": false
@@ -217,6 +305,114 @@
   },
   "trials/astra-detection-1/submission.json": {
     "sha256": "822c58eb6fd89e3de865110922ea472b35ad2a74f6c5b35b27b2ec6f1c01778d",
+    "executable": false
+  },
+  "trials/astra-detection-2/metrics.json": {
+    "sha256": "8039d3407b36f35d07b759dc97a9bf5bea1148883e51b3efe429262425963d83",
+    "executable": false
+  },
+  "trials/astra-detection-2/receipt.json": {
+    "sha256": "3d11368b5c52f4b6638e546ab4138930d1bd69cb08dbd77637c1e9467ce8e8b7",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/Makefile": {
+    "sha256": "76cca5eb4939b19ce119db29e182e65e486c216fffeca918773c26f95946809a",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/base.py": {
+    "sha256": "2e7ef8ad944586d96c13a2f84f57018c6cb315a640aae524339245b39ee4a165",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/context.py": {
+    "sha256": "d4d4930c694008f07ab3f0927a36b691ba67a7c02149a9066702a851405dd905",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/detector.py": {
+    "sha256": "b3a656d1fb7879d69c19750cd1891eca5ddc42a9f30ce8d3124fb4d736b74375",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fast.cpp": {
+    "sha256": "59bd474dae373e14862d755a6a86f3abef91d5ab752253fbf12e0c290272f11a",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fisher.cpp": {
+    "sha256": "8fbba87a6e9729afb27831a7af84774af89091f16dcf3663f2e7e872a0c9f04c",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fisher.py": {
+    "sha256": "7f0319e6effbdb2f47d4c51c1d51abd952a380e2121d748d2a5ca04eedfe0a91",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fit.py": {
+    "sha256": "c8f73fd5f2e28986cf95339c432c401d974f8e06f72431490c4c488bde539cc8",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/forest.cpp": {
+    "sha256": "8efb46a7cb5b346a3bc5edc95110ca36915b560853ffc274ff21f4a3a8ef41c9",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fusion.cpp": {
+    "sha256": "c62e5c2f77664422d0fa92f03d24334b30c13651e134a92347f1bb83e8fd3456",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/fusion.py": {
+    "sha256": "0c6c1f85afcd0661811f5f1f46af4255f2c8aa71ceeae4ff222bee2a87e7af0b",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/hog.cpp": {
+    "sha256": "4d9cb28d87c49d1b19bc6ef9d09b81524f2a444d205b7536a77b99b3d40091b7",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/hog.py": {
+    "sha256": "3df4f1466927c3fffdda24dd629f5303c432421a9ee2f08c39348a01259cb954",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/obj.py": {
+    "sha256": "53f219173810d68ed2684b5e1958df17c67fd30a6de6235e1f83e406f631349d",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/pipeline.py": {
+    "sha256": "6f47c5ece7deb27c28c4a83082120e6a22dfd298d7ead061d9168f01e823f64b",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/post2.cpp": {
+    "sha256": "030b8f1ea14bd27279fb169e4aadede255c9f55fe1f4d03e538be96446e650b5",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/proposal.cpp": {
+    "sha256": "2fc225c89fcf64443348ec023662d48b7ff044cd0fc058d7c49a75d383974f07",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/refine.cpp": {
+    "sha256": "0c1e959610a380d7d18137b908d4ecabbcada93212d09eb844592eb438af5d95",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/refine.py": {
+    "sha256": "5219012a62029bcd20917e1437a7630d04c84248cf1dc4b12fe59a69af9871b2",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/rerank.py": {
+    "sha256": "bdc341c3aa9194ec0fffe50eb996f0a69fb7cec37d50c57bef5ee99447198fe0",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/run.sh": {
+    "sha256": "e8efbf39a16da78c3dcb4c1022674c479a3bdb6178ac815235510ff281928839",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/segments.cpp": {
+    "sha256": "321cf786fdcc06295f9a57c4416fd4d69052f6a29f08432a0ece26c3e23220de",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/shape.py": {
+    "sha256": "18580ae6227d44bddb7eab71384e6ff0d131dbf8759ca00f177a027f94451a07",
+    "executable": false
+  },
+  "trials/astra-detection-2/solution/util.h": {
+    "sha256": "4a13b5f99fdcb4e2905534d977730bad9214569e088f579dc159366148de10e0",
+    "executable": false
+  },
+  "trials/astra-detection-2/submission.json": {
+    "sha256": "2259cd19eabaaa541b07466ecf1fb44359a5598d9fc11492fd1036ea07df0916",
     "executable": false
   },
   "trials/astra-rain-1/metrics.json": {
@@ -315,6 +511,58 @@
     "sha256": "126fbeea79aa3c2d1ad7c28ac966fa11d1e554398331d1c7a9fb4daa454ad145",
     "executable": false
   },
+  "trials/astra-rain-2/metrics.json": {
+    "sha256": "7e63b270c37b4525281ba32eca1d27237a0293c8bd154cc6c06109ccef507342",
+    "executable": false
+  },
+  "trials/astra-rain-2/receipt.json": {
+    "sha256": "eaa05bf1dd816c0d9ff64e91955b60b237220780c7956a1abd2c3a98a309e1a7",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/blocks.cpp": {
+    "sha256": "1dde2bc73bb38d200a7f7b33aaaa539b03b90c451c7e66326e458f6da2b6312f",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/fastlocal.cpp": {
+    "sha256": "0a20f8a530252a13a199402e68744faee6404e949a663fc65d0676bb5e5e202b",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/forecast.py": {
+    "sha256": "d3c69c990a214b8ea9db890d4781f7931e6174a96866dfeac079f40943588245",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/libforest.cpp": {
+    "sha256": "7571f5eb2773bf37ef9dae7a012443fbbe121ba8327f922e23f77dee88fa1ce2",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/matching.py": {
+    "sha256": "59ea7320002c02243723578f04195d5d685c50a1db11f55f69db5c8585e3dc74",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/propagation.py": {
+    "sha256": "d45c5e122889a8ef8705bae6eda29401272d4ca7a2234d01b57fd46a2254b876",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/radar.py": {
+    "sha256": "a4d56f8daadb565b129538c427246661f756feabfbe9c1c51f51213dc5969e84",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/regression.py": {
+    "sha256": "63e83753a23d9aaea1ccd22ceba2699c7237c95d6afcbe191a39ab8d01303fb4",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/run.sh": {
+    "sha256": "ef04503a588f74ab40a589a12d41d353c51cf8810d15181bf6db8388e3abdb79",
+    "executable": false
+  },
+  "trials/astra-rain-2/solution/trees.py": {
+    "sha256": "124d441aeca9986783f4f5e10aaa774cd3b59be7463b859d16c0a91cd89f92be",
+    "executable": false
+  },
+  "trials/astra-rain-2/submission.json": {
+    "sha256": "dff8650deb1022f05c328e93ce5968e283311d78bc9897b7827835262242f2a0",
+    "executable": false
+  },
   "trials/astra-speech-1/histogram.json": {
     "sha256": "2f04db6be07c362d288a6ce4c1c4b45b248f1e968f37548f9b7e0191dd92e989",
     "executable": false
@@ -393,6 +641,106 @@
   },
   "trials/astra-speech-1/submission.json": {
     "sha256": "e05c5fae9dfec96154c69257af0cb8fcbb79ffb7e148a9cb4222d12ae2418b7b",
+    "executable": false
+  },
+  "trials/astra-speech-2/histogram.json": {
+    "sha256": "ff0cd52f732228c8fbb869738b469b3e953651682d3c7e6ef2eb80172366f0a1",
+    "executable": false
+  },
+  "trials/astra-speech-2/metrics.json": {
+    "sha256": "a36cbc69ccf60bc9be826c7bfc4bfadd751ed246d59b342e8b4677b0135282fb",
+    "executable": false
+  },
+  "trials/astra-speech-2/receipt.json": {
+    "sha256": "5f731a3f81c5ffe24a2dfd93a3e7ab602fe33c0ac3a23185d9cf8d25ccabd01e",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/adaptive.h": {
+    "sha256": "d6a9c51e5b6fd52e2beeb21fe41da7611642167ddfa5f5c37e1bc7902899df0e",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/app.cpp": {
+    "sha256": "3b524fa48a1ddf8f7436e649d4245ac273ad5423208457f3d3fddc5fa5cd72a4",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/base.h": {
+    "sha256": "38922c45f9805f7b3641f75935066bafdbabb854cc9298e84da937a9af9b8bb1",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/bin.h": {
+    "sha256": "3fab68758032b9f89a20c73bfdd06c7c273142b6790eb850c7669ea3d7fefd96",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/calfit.py": {
+    "sha256": "086cf0b8455e2e236a165250fc0d5f5b6a5625dcb5b66df7ad7ec4e319173abb",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/continuity.h": {
+    "sha256": "1fc76c1e1b8e652bb1483a79781ee030dd65a74430a49fa147e8777bd80836bb",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/dynamic.h": {
+    "sha256": "239ad973008e95b07a49a5ea69275b6080fc1f137b21792f70c941c1540d5294",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/global.h": {
+    "sha256": "4623cc11116710dd5b37a89ae60c27b405802d49a04c4a3139e22095de0b5c68",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/harmonic.h": {
+    "sha256": "c1bb1a550a8166b15e47e87fa65a69a248a497f15186061ba75233fb22cfd9cf",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/harmonic_prior.h": {
+    "sha256": "a83162498046e239b1ce02daf692fd20ec6a365cbcf2e3d78a3b745f71eb0d28",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/local.h": {
+    "sha256": "ade45bfdceb7967cfc54af7aafdee54554e4d30010402e9f5fccf70861b81104",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/mask.h": {
+    "sha256": "1c1152268e31f0fdaa90423a9d7e349c03f929acc993b9b4bad9b4619e494ce2",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/metric.py": {
+    "sha256": "03a69d7e1a830553934d91ed2cc3f73451a4573a357705836159b52fd146fc81",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/pair.h": {
+    "sha256": "bd03be9aeeb40260d915feaec6ee1c0f90c33a7b01d1c01c70263302b4eada2a",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/pitch.h": {
+    "sha256": "231fbde114c55ab68d7e8b0d68f8ae49570332b7869e50218a8acc78d04fbbc6",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/rf.h": {
+    "sha256": "6b6b5f97e7e588b5239960319c0b397f4f82f17027774bed7e5f522e3bd46572",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/run.sh": {
+    "sha256": "7f7dfef0b87876b47686f9dc33429c6ff8dd1754fa67817f852804e7d5b436af",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/sig.h": {
+    "sha256": "6d309656478b8d0d4899f165a7fe2e4324c490416c66f251426d78ad54c81de7",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/tone.h": {
+    "sha256": "ef672a7aa61dc0337327ba3594eedfd97a386d1d43b99bef53b67240ea6abd1c",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/tracking.h": {
+    "sha256": "7d730a65e89378a410db1e73499c36351d4358dee741acff390b37f20cb7801c",
+    "executable": false
+  },
+  "trials/astra-speech-2/solution/voice.h": {
+    "sha256": "0810e88efedaec0d2cf8f2ae8ced78286a206384e01fceaa8d489edbe441a264",
+    "executable": false
+  },
+  "trials/astra-speech-2/submission.json": {
+    "sha256": "e903496a06f9b9667372a192bdcd8af48cfb72a9ca4474b3790a7a3bfdc047c2",
     "executable": false
   },
   "trials/astra-translation-1/metrics.json": {
@@ -539,6 +887,146 @@
     "sha256": "7cb4978535cefe98d63126ab43ee3fa0845fe221e2b2e7b917a76d2e0782241a",
     "executable": false
   },
+  "trials/astra-translation-2/metrics.json": {
+    "sha256": "9b75d37e1c990abe050f90ed9d9ff3764c85d104db88f44c02d529d31e3d1a70",
+    "executable": false
+  },
+  "trials/astra-translation-2/receipt.json": {
+    "sha256": "4643fd1d4a993cb56c1aa56a3acbd89a57ceaee35956237ad215be4d9911b0cc",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/adjacent.h": {
+    "sha256": "223eab827897ca575021f113d3393eb48102deda4e6641b14963d555b1757eef",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/align.h": {
+    "sha256": "3ca54cd468ee323671ae789fc996c94ef16679c111fd187292ac91d14ad6ec3b",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/analogy.h": {
+    "sha256": "7c779cc30d6b9346f05b75a813bc43861260cbde49b62bd55144f951811a88e2",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/bleu.h": {
+    "sha256": "5e1f010c8cd810c23cea2290d5d2aaede71dd394125a050c28ff4037a8f36b4e",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/channel.h": {
+    "sha256": "2c450206c067b59aaefcd1bf5f55628c68cae4e0a5aed691ce9a4608aee5fcbe",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/classes.h": {
+    "sha256": "3f3b46dd80a15804b5a80d158bab4d7b35f59968bef8d92704d47355af887a50",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/common.h": {
+    "sha256": "8f912ab5af24f0202fb0a8e31b9060e3dd79a1214415ae25b529ef8078069aae",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/compile.sh": {
+    "sha256": "fad394086ea270649972ab1be71fa23a275af9e86ed31c8bf36a50d5683ad8a0",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/decoder.h": {
+    "sha256": "200b08d8f1cde02ce38af169b7d943c9312edc9780703e823639a2a749a70784",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/extras.h": {
+    "sha256": "29304feb15678d0eb7844a24f7b87c0d2a713c2e65e4d2c6ec6909468cfe8dcc",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/factored.h": {
+    "sha256": "870b98fc0bd1686cb0ce9ecc9c70d3e16c58415d63fd278666eb604c0aa3d86e",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/features.def": {
+    "sha256": "74a9c6d01b368476065294819b72b4e60a23cd7529ca5c7b651cf1d2a1277651",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/features.h": {
+    "sha256": "187264f63ee4289c0c6d7a0dfc85f5ad86aa01633b0c85c748803d039c1df6bc",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/forest.h": {
+    "sha256": "8c6d94fef76e6e0f33d881fa87631c921496ffcd7aa0a1547abeab3dd500f926",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/joint.h": {
+    "sha256": "e37f3cae1b6904138448b720c35bd5bcba319a17e4c06520018ac0040796ba0b",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/lexchoice.h": {
+    "sha256": "64a1375b440ec9c11df7554d5235f07449110d448f6f585662676e019c23499d",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/lm.h": {
+    "sha256": "ab275aad52cc95eb0ee820e8fc09e0195f2f902ad1ff557bbee343ee17750bed",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/main.cpp": {
+    "sha256": "5a088777261dfd657f98c4d7367bcfefbd8edba6eacf12698452daa57bf3ad5c",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/morph.h": {
+    "sha256": "69ba446f469329157550b8c2c99b0c01f4ee0758cb4513f7f82fdf89c34a831d",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/near.h": {
+    "sha256": "bd0ac107b9efaa8024532e1ab90fa871f762627d5d4ad6b6246df5935407e473",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/operations.h": {
+    "sha256": "864836af14d69834cd5832bdfea227154ac921504e89ad1f1c42dc57939438f0",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/order.h": {
+    "sha256": "4ad58657c731cb60103c7437a18cc0dadaa0d409c065d2eed65bb9bffd4818df",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/orderx.h": {
+    "sha256": "0964a235b0d647dffee1102088b6c82451a9fd57c56247c92779b4b8be6598eb",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/phrase.h": {
+    "sha256": "ed3d46f69d48e78f34f1bd57ea5b6b9bb0d446a01a354d1ad44b8ebaef528c24",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/presence.h": {
+    "sha256": "92da4c17099ad9b39e5a28c291ba77be2ff38283570b8f96ce44253f58272fdd",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/rerank.h": {
+    "sha256": "3f35e622bbd8bc512f75c4875af65617a3f73d7fdfd3be3158c7ffe64d45ee33",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/ridge.h": {
+    "sha256": "e80621da8bca20f478bea8c3ae070966e5c4bd79dbbf18fd25832bec5822814e",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/run.sh": {
+    "sha256": "31d75075140f2b658364d99560c095212a710369c33bd0a853acc40884fea6e1",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/selectx.h": {
+    "sha256": "3432db0cd9b93d5df34da3ea221244a7fcae585fb2b075199f1595fffc5eddf3",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/smoother.h": {
+    "sha256": "0a0e305ff923b86c16de22d12cbb572d7f6ad4501ce7ce51780f9819c6222f57",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/topics.h": {
+    "sha256": "813f02e0c7bff7331d5b34e0884bea07f74320ca35108d8a5b673f035146799c",
+    "executable": false
+  },
+  "trials/astra-translation-2/solution/tune.h": {
+    "sha256": "6d29d6989f51d6f9d9fc5c7c2ee6ee0e6fbce90bf9e7561a57f0b25ac424f3a1",
+    "executable": false
+  },
+  "trials/astra-translation-2/submission.json": {
+    "sha256": "4f565f1e23dc1d478ed10c2ee6458792eabb5648897596da6e64864988a4dbc7",
+    "executable": false
+  },
   "trials/astra-vision-1/metrics.json": {
     "sha256": "d02fe112faa68b5b69a4228adfbff7ba1b597e51dce9c5551acbe5f0f804190a",
     "executable": false
@@ -651,6 +1139,170 @@
     "sha256": "54ce13dd66fca94cc88331be56b8a8ee7f6348542b38afc2f2fff8dde0550b14",
     "executable": false
   },
+  "trials/astra-vision-2/metrics.json": {
+    "sha256": "f37eec2a48823ed0aa232c020c0c268e3067c0166e4d58e323b6a427c9889282",
+    "executable": false
+  },
+  "trials/astra-vision-2/receipt.json": {
+    "sha256": "87be8c81d6a08bad4095c1d74404f7e7ee19d2aba34fef34005eade9cc886a2d",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/README.md": {
+    "sha256": "14e8bcfa1d6d2503ae061f0ca6e0a8af9a1e644d628b06bd0a3e62074371dbc9",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/advanced.py": {
+    "sha256": "94277032ee4a0b20d9c658b3b6c58373a84ec7c641b44da4ea8f7c118fe33fde",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/augment.py": {
+    "sha256": "19008486ea05cc357f0cc273b25dc93d282517061e8fd5a90304df0538c6237c",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/base.py": {
+    "sha256": "36d9b80e6f730eca5fbb6b39020e285736db7e7f61b023a5f2e90f4d72e95954",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/capextra.py": {
+    "sha256": "14d57c1feb7990a9a09afa43f12bb2277b2db6800fdbbde0499cfe17ae393ae9",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/caption.py": {
+    "sha256": "6cc13120ac9108e74a906ea5c431c629d7fbc024335898bd9162ae0cba54b6ac",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/chain.cpp": {
+    "sha256": "77b9a0e9d9d8eac4e15c5b2924ea842f04b5c3eef27854481e9f5f12900c896f",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/chains.py": {
+    "sha256": "4cf2ef760a8db5b3fd26be53c6b6786707c8cfd8fe396082531155760e95af4f",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/colors.py": {
+    "sha256": "c969ecea7569617be7ae9ac9dc3afe00bbe793eadba8e0caffe8b0fd0f07448e",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/combine.py": {
+    "sha256": "2776f1622994681a4b644487b896531e08379e9aff837ec6b17097506d7f4b4e",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/common.py": {
+    "sha256": "22db2902b674fedccc7cb5ec5a2bf01aeb58be9282d5c6387d6ef7515d57dc3c",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/compile.sh": {
+    "sha256": "209ef7b16136bc3fc2e560f79b6b1fe2c48f700735d766bd5cca7e63e81d4c66",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/conflict.py": {
+    "sha256": "a67921f12b477db5106f1b0e220b21734a217a653e1deebf7a1585f149c71497",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/cover.py": {
+    "sha256": "1cf740586ecc83bb9cbbf09025435dec290ad9690ca9a72739ea552f94b37ae0",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/cross.py": {
+    "sha256": "d2e87268e49666598a6ebafb95be368b0c4649566f9e77975ce86d17cb130f71",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/discriminant.py": {
+    "sha256": "8bbfc2e54806191ed73a88aef5b169c39ac349fc11c2cfbe828040fb6f424ab7",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/extra.py": {
+    "sha256": "d70d3182797947cd4a4c6d24c1619a4acba54cb86829521e448e9d56365a1426",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/fisher.py": {
+    "sha256": "58edbd64a98916f67897abc163157b8e9cf47157dcd3c06909e7f253179be58c",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/flex.py": {
+    "sha256": "101eac71311e4c91a40a0ba7b6837db25410adfdd37a06b38a7bbc4270f47a24",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/folds.py": {
+    "sha256": "690156a0fa91b56ca8b2f9814551aec6df3ae9830fb6fb6ebc86d338e262f2a3",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/hypotheses.py": {
+    "sha256": "f0ab5ffea94e6a7d5523320807367b49ff5e2b36bb1c14cef4e1f71a28bab85e",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/low.cpp": {
+    "sha256": "b7af809a6b3bfe4f94380c9bfbc44d7650d3817314cc1e534eb707e90c6300c4",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/palette.py": {
+    "sha256": "cd42ed723d681cb40bfef2de061af79776b9265f374445d4d6c83319b3da5566",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/partition.cpp": {
+    "sha256": "a5b904c09809b3ff0382ce8bf68ec02a4f8243b33fee5263308ed3238e7f3f7a",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/partition.py": {
+    "sha256": "aee15019ebdab921a9d6151ca3695ac52c0e1fb876ac30c8cda6d6d4b85f5173",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/perm.cpp": {
+    "sha256": "7224f7d34c6b283f1cfbfb7fcb9f16e9bc083e5038a84d59261fd254db2219c1",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/pipeline.py": {
+    "sha256": "24eacb5750254981aa3ac87b36422e944e2235f7b47af4574facd13b884f25ba",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/post.py": {
+    "sha256": "c7b3815d7f10302eee2310b5a271c500317c4f948156933cc4520ccc9a11e4bd",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/precision.py": {
+    "sha256": "0f11a474fac0391ca6ae2b0cb55301115f01ecbc7ab1db48d177a40e6d589c46",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/rank.cpp": {
+    "sha256": "4b9fa39ca465c9e1fb5e68836f03cc193e1a86ad277db79221e1e457abf6fde1",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/run.sh": {
+    "sha256": "60085d0e7d6f8723e20dca91007d52d2a62ee158ef0ea2289c937fed992f8c4b",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/scoring.py": {
+    "sha256": "329d1c9ffd413bb345955b9f64552afb1acdf02c9cbea019be888436d33ec485",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/stack.py": {
+    "sha256": "fa3dd8502638e33e77c9ba9079967a5c592bec94621a990b05437ba62346e907",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/term.cpp": {
+    "sha256": "2fe992dac65c5fe527c6a60c4713090510f6a05de85e09ab2411adcb90bff813",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/tokenpair.py": {
+    "sha256": "8043abda4c17eef2f6152091052e8e565cabe98786187e3b644b5efbf93a0a2d",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/txt.py": {
+    "sha256": "0ae50eecbd560e08a28140ede706cfa2495f6b76f25cc459a7daff659db90526",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/unique.py": {
+    "sha256": "3765ff39445d3098e693926a72d1a6f1c75d4e16727758a1f34fe32b16486696",
+    "executable": false
+  },
+  "trials/astra-vision-2/solution/word.py": {
+    "sha256": "1bed381911022c036ae27915a6b216c561ecb7cb662322c9d91d15dd986c2552",
+    "executable": false
+  },
+  "trials/astra-vision-2/submission.json": {
+    "sha256": "9f8a827f42e5f019a8e4c21bbf1d319b3377390c280db528cef4236d440ea8e2",
+    "executable": false
+  },
   "trials/carbon-compression-1/metrics.json": {
     "sha256": "9c62d0dba07bdd1ae06a1ac7e5b7fb40150536c954e38e60febd5d69c0d2cc12",
     "executable": false
@@ -673,6 +1325,30 @@
   },
   "trials/carbon-compression-1/submission.json": {
     "sha256": "f5eaedafa521e9204a773ab678cf91fe44c8d22ed94c79a8a73e3fd9c1b097de",
+    "executable": false
+  },
+  "trials/carbon-compression-2/metrics.json": {
+    "sha256": "d5ac0ad1f852de914fed67a0f7ff07748caceef5c0a8c6d9417e9f92091226fb",
+    "executable": false
+  },
+  "trials/carbon-compression-2/receipt.json": {
+    "sha256": "c204db0e2f65a5e527b43e135295fb6c243bbec422e3643211b58855bc43a5e2",
+    "executable": false
+  },
+  "trials/carbon-compression-2/solution/compressor.cpp": {
+    "sha256": "85701adb88acadc2888ca8090a20d0f94c0aea4feacc6d25b9d3a9f01ef6f582",
+    "executable": false
+  },
+  "trials/carbon-compression-2/solution/decode.sh": {
+    "sha256": "95301e6850991de4fcc55f1d0550bd4e86e06e9cc9d89f3fb18fd7ca59ab59dc",
+    "executable": true
+  },
+  "trials/carbon-compression-2/solution/encode.sh": {
+    "sha256": "30c7ced074696ebdfce06f34613a4b08028443e78acc4d452b03cc03f6a283bf",
+    "executable": true
+  },
+  "trials/carbon-compression-2/submission.json": {
+    "sha256": "c26c83ec9b9bbd983ac96a9d0094801d505351460cde9b65a2286f73928a169d",
     "executable": false
   },
   "trials/carbon-detection-1/receipt.json": {
@@ -699,6 +1375,42 @@
     "sha256": "3310449bda43654004a3ab2e4916550593980a83d681b00d23f41bccb6730b66",
     "executable": false
   },
+  "trials/carbon-detection-2/receipt.json": {
+    "sha256": "655bb9ac5b9989d325f1497eb22efed2c0138d32c55ce6750c327c152139c7bb",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/run.sh": {
+    "sha256": "c0b521f407a213b15706d43dcafdf870861564d0c28467bc24f25dd5a04d58ea",
+    "executable": true
+  },
+  "trials/carbon-detection-2/solution/src/codebook.py": {
+    "sha256": "da97afaea875489b665a7e8063a0945ff5ce72c81b9512bf532fdc482c6c6e91",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/src/detector.py": {
+    "sha256": "c9f94145a785df5da7d05f0f627627a7d19b62ac653e2a5799210b9a146806ae",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/src/fast_fv.cpp": {
+    "sha256": "03b6e8e8870dabcf59e393b28b620b2974fdcaa1c694bc140dbb1ead9f887706",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/src/fast_hog_roi.cpp": {
+    "sha256": "f4460f9795164b1c5e87303d1a5c39290b8cacc58bd78eb1efee3ba11cfc48b3",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/src/fast_proposals.cpp": {
+    "sha256": "471fe4101e48bd389232613cae7ac5ec7bc2b2d0858c504bbd70ef480322d3ef",
+    "executable": false
+  },
+  "trials/carbon-detection-2/solution/src/stage2.py": {
+    "sha256": "07a725fbe2aa9cd9fe739543b3069adf07fb515477069d1863e816f50f3f1528",
+    "executable": false
+  },
+  "trials/carbon-detection-2/submission.json": {
+    "sha256": "e0779e7481623c86f6cd5e633ce404fe10722ba82b12a6cc3495bd8e5a60fd75",
+    "executable": false
+  },
   "trials/carbon-rain-1/metrics.json": {
     "sha256": "1ca8d9abf1c83fde639a8370cec7b9a32c10638b176109f24060dd3884c05266",
     "executable": false
@@ -723,6 +1435,26 @@
     "sha256": "81bd014d64bd72dc4d4f11d18d8ecafa59077d24b2b17d3d8d7ba7cb4b706fdc",
     "executable": false
   },
+  "trials/carbon-rain-2/metrics.json": {
+    "sha256": "95787801991b1ccadae5b4ec6b32ebdf376c0418077d916c8a19b77ba6d202b0",
+    "executable": false
+  },
+  "trials/carbon-rain-2/receipt.json": {
+    "sha256": "2e827d119c330036dd7d1b17e278324ab655f48431469ed14a6eb0677e4babe6",
+    "executable": false
+  },
+  "trials/carbon-rain-2/solution/nowcast.py": {
+    "sha256": "fb4d0d8b25da7789cd32c50c96c508a1dbf659d7ef08511077a2de8a2996dea5",
+    "executable": false
+  },
+  "trials/carbon-rain-2/solution/run.sh": {
+    "sha256": "31d77c4fee768d66098809f56525a0219ae59169a3078c31649f60535f2d6d10",
+    "executable": true
+  },
+  "trials/carbon-rain-2/submission.json": {
+    "sha256": "8a0d4dbe4555a230904568adb2e5f1b671774b24ee095583f565f1e90643ce58",
+    "executable": false
+  },
   "trials/carbon-speech-1/histogram.json": {
     "sha256": "1704171b07a279124e7644f69930f848c7ff90d98c755047cd6b04d0dcd1c15d",
     "executable": false
@@ -745,6 +1477,50 @@
   },
   "trials/carbon-speech-1/submission.json": {
     "sha256": "3f9b0ce8a808f12104a02e1c8dde0e1bb6ec988d27c1f11bcbc50321eb428bcd",
+    "executable": false
+  },
+  "trials/carbon-speech-2/histogram.json": {
+    "sha256": "4d9431c6a58839fc677d66dcf4b337e6d69efd3794dd21e85be034547618172b",
+    "executable": false
+  },
+  "trials/carbon-speech-2/metrics.json": {
+    "sha256": "4367955fd67aee1128cc0a37ed14c178a3df1bf1a1f102ff0d14d628ff42b8c6",
+    "executable": false
+  },
+  "trials/carbon-speech-2/receipt.json": {
+    "sha256": "de47fadbfe782b34afa74e8d6e6991a59cc65e5ac2a8317ef4337dfea661b782",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/run.sh": {
+    "sha256": "e35eff3fc76f6f2ae18e59e1dc2fa74fc51cf2635c76c2d5a3a8b71baf9d66a9",
+    "executable": true
+  },
+  "trials/carbon-speech-2/solution/src/c_backend.py": {
+    "sha256": "159c3cc2ef99c9968b63d1260788b770642986de128a78989750d97d7294460a",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/src/dsp_features.py": {
+    "sha256": "e05268fa4e42ab87fcb48f78b96edf98ebc58f32e165ad6df1f35fbb5813f982",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/src/fast_dsp.c": {
+    "sha256": "da8b5d69488bd4d3d3e5beae9cc96beb728c89dbebcfe74657e934f904509c28",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/src/models.py": {
+    "sha256": "11123586bef460d36344400a9a86fd3c817e9ed9a4718e4d7d5f1f0ae7593b50",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/src/pipeline.py": {
+    "sha256": "274bc557fcf3f406929b8e4be70e20cec0338ec7d320fb4e94079c7fd0e913dc",
+    "executable": false
+  },
+  "trials/carbon-speech-2/solution/src/separator.py": {
+    "sha256": "9db414038e3b7b873526d48b98cdec5d955f76f7f238cb71ed7f8e56bb51bd39",
+    "executable": false
+  },
+  "trials/carbon-speech-2/submission.json": {
+    "sha256": "f4aa33af3488e7746abfb1f28a56242bdc9e7347a7f3b6ff5914bd0e8db4844b",
     "executable": false
   },
   "trials/carbon-translation-1/metrics.json": {
@@ -803,6 +1579,70 @@
     "sha256": "f577f78e00b00e0d68018ea23d1180c63455f6a356a5ee43972b88ea2b78cf92",
     "executable": false
   },
+  "trials/carbon-translation-2/metrics.json": {
+    "sha256": "dda48881c6900db92ad1ccab1a28932e2c79a1be0b3c7c87d92da7513b4649bb",
+    "executable": false
+  },
+  "trials/carbon-translation-2/receipt.json": {
+    "sha256": "3196f296a51c55ded0741d7cf7e7e7e92ba592f2a3e4c58ab3518f76f94398e9",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/run.sh": {
+    "sha256": "2759a6db052ca6a1b4d72cf6bd557de01ef7a10d663550a496b4f97ac50fe16a",
+    "executable": true
+  },
+  "trials/carbon-translation-2/solution/src/aligner.hpp": {
+    "sha256": "6254518accdab91a570df92204aaa99b690f3037678362e24fbec942662f2684",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/biling_lm.hpp": {
+    "sha256": "eb881b6b7d251a16cf56118cfab4b2af90a1d854ed0ce4e53b3c5e869e4d3a74",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/compound.hpp": {
+    "sha256": "2fd3f224e49bf24fec810cdf98d6910d913ad3d667005fc36dc07666bba62546",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/decoder.hpp": {
+    "sha256": "8065a32eafb08c6b82d828523d2eb9769c25a88bad55da5f3a0615dd1151a13b",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/lm.hpp": {
+    "sha256": "f9a8575ad42476151dc83747d98bf2c8947ad3ed687f2949efd1c2c577e81c75",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/mbr.hpp": {
+    "sha256": "f8205c8f1cc4479cab2e92e146d6e6d8a11ab8fbb05ea3ed257714cfa93b558b",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/mert.hpp": {
+    "sha256": "656f82531d627518c9ee14cba7bb1ddd09abc17cd5388aa014a5cb895fb65eee",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/osm.hpp": {
+    "sha256": "23c15a4b8ffa92009ef668d03264fb05f6333d33ccd84d91b6b81ba74bcad33f",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/phrase_table.hpp": {
+    "sha256": "89714eeb15f59981a65d3eb7dc1917e76fa99df9cd3d7fd3221dc4589f83f126",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/smt_main.cpp": {
+    "sha256": "9c55f420ae17c9d6175a56ba089b398e45820564f88bbd6479dffc35a5d7f0b5",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/vocab.hpp": {
+    "sha256": "e51a8e169c8e1196b4046cee4be6a488e9770d13832da7c146d85a2b4615c918",
+    "executable": false
+  },
+  "trials/carbon-translation-2/solution/src/word_classes.hpp": {
+    "sha256": "6815732bf9d8e89479f00ea4a066c3258fc319a43a8ee94e617bb16c4276afaf",
+    "executable": false
+  },
+  "trials/carbon-translation-2/submission.json": {
+    "sha256": "969c34842772c921d845ef0e79d9f686fb49b09395e67194dc46c1ed16f1f705",
+    "executable": false
+  },
   "trials/carbon-vision-1/metrics.json": {
     "sha256": "d580ecb5fc396b040aa66a79243f30779386833bd4ed56eba6103f1012bf1548",
     "executable": false
@@ -843,8 +1683,48 @@
     "sha256": "163f3c7985c2ea20db09c77fbaa2569be1522de88768b26e2810bcc0b580bfa5",
     "executable": false
   },
+  "trials/carbon-vision-2/metrics.json": {
+    "sha256": "467d078c7dc6f5300896a369cf1271e1d82d3781370d20c58bf6be234da2a0d8",
+    "executable": false
+  },
+  "trials/carbon-vision-2/receipt.json": {
+    "sha256": "815f2d9205b85c5779a560fdbe6c6c019042530c3cc76f10ac12fb94f60bf7c5",
+    "executable": false
+  },
+  "trials/carbon-vision-2/solution/run.sh": {
+    "sha256": "b8577cac139c4f28915ce14c96d67ccf3d3bce644d599ca16b9e2be071168a1c",
+    "executable": true
+  },
+  "trials/carbon-vision-2/solution/src/features_text.py": {
+    "sha256": "97fa3e31ee16ea595513e3e5daa84f49b51f35fd9c889f010a4e78797c0a7eb7",
+    "executable": false
+  },
+  "trials/carbon-vision-2/solution/src/inference.py": {
+    "sha256": "5e27e74c0d4d50042033096cc44a647b1a590272b01e7f202f711c70d0ded4df",
+    "executable": false
+  },
+  "trials/carbon-vision-2/solution/src/main.py": {
+    "sha256": "2268d74e9f202b01d174bb4a532fbeeaaa59a2294cf641baeade64b5804eeec7",
+    "executable": false
+  },
+  "trials/carbon-vision-2/solution/src/models.py": {
+    "sha256": "f258f7a85aa06842144bd39d4fe60e178ebd5077487be9c32d398ce5d08641e8",
+    "executable": false
+  },
+  "trials/carbon-vision-2/solution/src/vision.py": {
+    "sha256": "0b296eb429608073a940338d4fcf3927b84851a2140455fc8d2f0fb8078845eb",
+    "executable": false
+  },
+  "trials/carbon-vision-2/submission.json": {
+    "sha256": "30b8499f5510846222ea69761e9c90ffe1a88e2e77b78c522be307289556c117",
+    "executable": false
+  },
   "trials/opus-compression-1/receipt.json": {
     "sha256": "bcec907c2b74d74e69152836952a68b5602ad5aaebf20bd77f0617adaa420003",
+    "executable": false
+  },
+  "trials/opus-compression-2/receipt.json": {
+    "sha256": "4586fdd187a96e0fd1f6e981559e089680af03bd40c93fa742b28babb1ee8219",
     "executable": false
   },
   "trials/opus-detection-1/metrics.json": {
@@ -903,6 +1783,58 @@
     "sha256": "da8bcc06d96dcd3814372b8248fda727b5225a3a26258ffac906871c35b9dc4a",
     "executable": false
   },
+  "trials/opus-detection-2/metrics.json": {
+    "sha256": "6cbd5033a9e514c2eaccaa2fc436a423b8d919aac80274ae5e6fcf000f9c5511",
+    "executable": false
+  },
+  "trials/opus-detection-2/receipt.json": {
+    "sha256": "c2ddd881a701ca4bfbfdba7312ed07d038b18fca6efa91cfcf25381ae7d543a3",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/common.py": {
+    "sha256": "37094ae5ddb981bb3ff23548104da41a53f8ab59db2fb63e1f516f5b42fd69bb",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/core.py": {
+    "sha256": "34f6b3b048226ff8f3b86075855859c05f64c7ec6d6187a4bf0da6cebc17730b",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/feats.cpp": {
+    "sha256": "68d6a484026c621facbd22aa40ca9eff939c173497c82a040a418b9689d131af",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/final.py": {
+    "sha256": "9f8d3e6616e9b6434a0653043d14edbc1ac0632a1d41883101af247e5140f72c",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/fmod.py": {
+    "sha256": "1866c714d7d73c27d4dec11f6e86b351c4b2030a477dfdd7c0f821ac5797eb8c",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/main.py": {
+    "sha256": "f9337673b3939c363b397b34aa2e08527dbbab6feb0df1c0a9febe53dde1d7a2",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/post.cpp": {
+    "sha256": "9333bb2cc8e9bd8478fde8cbdcd3841efc7d19ef798eb411e2e2c4544ccfade2",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/run.sh": {
+    "sha256": "efd03f68d16d19a0f1d373433ce21fbc6ff24dfe8447a670df3b150c121b8592",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/ss.cpp": {
+    "sha256": "333b225f6d5a6ef5368e2598781e7719516fc29be2c1a8e8a6846a02cd7d9ae7",
+    "executable": false
+  },
+  "trials/opus-detection-2/solution/ssmod.py": {
+    "sha256": "66190db57d0401160faaa398abd387dba73ad827351943dda14cc1529efdfe62",
+    "executable": false
+  },
+  "trials/opus-detection-2/submission.json": {
+    "sha256": "0155507300656122bd87e233a589d86a397c19e3d73982a4728d031cbbc2ef46",
+    "executable": false
+  },
   "trials/opus-rain-1/metrics.json": {
     "sha256": "fd3d185f148a69bad93030ac19eecc0c75d960a4ae6a58a8ec985dfe87df6340",
     "executable": false
@@ -929,6 +1861,54 @@
   },
   "trials/opus-rain-1/submission.json": {
     "sha256": "0d2f002562f271b1ec57a28a873e7d64889c47100d00f9c32d0ff2d0b8c237eb",
+    "executable": false
+  },
+  "trials/opus-rain-2/metrics.json": {
+    "sha256": "aefb6f40e4136a80f84678f5db1d6d5ea9864e3f0342d995d3eba7e716ebec99",
+    "executable": false
+  },
+  "trials/opus-rain-2/receipt.json": {
+    "sha256": "1942636d496e277cf7758d977e2932f77f5e60dfb2d2be71160795b27d2f64a2",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/run.sh": {
+    "sha256": "54b3f06366aff9df022970d69a472e34a7134f6a5c31034a1a89e1f2ea95628c",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/data.py": {
+    "sha256": "18ae8819640ae7b8959301e9c418253b0c8a656b89d1dbfbf7083ef800dfa65b",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/features.py": {
+    "sha256": "ac77cfa3a1688fbf80095c29023f69eb2ea81dc00e24dd9858be357fbd5dd725",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/forest.cpp": {
+    "sha256": "45760c2ee0408151ceaaa2c12522ef884ef1260a1a870a5755c628f3e370bc91",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/forest.py": {
+    "sha256": "b37b0912b65270f162fbe9c5f2c433887ea1fbb2d8a8b25beaac2393b33248bd",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/motion.cpp": {
+    "sha256": "bd9e930744d40abf39f67ab6f2099ea1bb9f90117016e0c5df1edf7ad64fd678",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/motion.py": {
+    "sha256": "2449e5ce25e32ba072e9bbb281059bbea781a50095fa53ddb413e3b4ed3baea4",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/pipeline.py": {
+    "sha256": "d666cb846f2157673ee12989ebe7e04598b71182d8d3b1b82d29ddb11f9f05a5",
+    "executable": false
+  },
+  "trials/opus-rain-2/solution/src/sample.py": {
+    "sha256": "edc37a24fd14c1d918386681d83ab229cdf64a55a66f7684b52bc8eb9f2f7785",
+    "executable": false
+  },
+  "trials/opus-rain-2/submission.json": {
+    "sha256": "72a3f592d4f0d1b5731263c04375445231cb59f37a537b91e2cca7b7f33cb85c",
     "executable": false
   },
   "trials/opus-speech-1/histogram.json": {
@@ -987,6 +1967,86 @@
     "sha256": "79972909b13709b0c5966ed759b0c49160a5024661b1b3984a5b755d62ce4224",
     "executable": false
   },
+  "trials/opus-speech-2/metrics.json": {
+    "sha256": "f377b2df03211d62fd945bf09045a2bdfa97a854e63368af794a092cf707cbb5",
+    "executable": false
+  },
+  "trials/opus-speech-2/receipt.json": {
+    "sha256": "423aa6867fd7a2743e7ae4fd628cdb7b1aa7d92382508639402088a0fc623b58",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/cand.py": {
+    "sha256": "16642c514ee288aad9ebfe72a6e5e034d93f3edf56b3bc56ef03284f3e81e5e0",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/contours.py": {
+    "sha256": "f2fb58393aaa776e3a119517f615b2e428e6c3384eed0597aa2f6fdffac336bc",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/core.py": {
+    "sha256": "345d78b4982ae4272566408d7901fa8d6e51c3d12c435a5e56ca26a8d3302f0a",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/fh.py": {
+    "sha256": "f11f77521f67e70d0bac092e900586b6354539c8aa76c2fc38c45dfd7858e5a3",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/group.py": {
+    "sha256": "df9b3f556ab332faa59a2ffe0379cf448c1918c7ad54d2d8cc0a4e75fc30cff7",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/group2.py": {
+    "sha256": "f181282b4bb1e8c8dd9c53127456661367f1fd84e35373f06cf136b18c3bf28b",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/group3.py": {
+    "sha256": "3862909a4fb900b00b5dc9394f422ea7f521773b73abcd9efc648442d7cc8d13",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/hyp.py": {
+    "sha256": "81e9b7e7aa0245f6e0e282fbe33467184f5c617e6fdf5fa81528422e14d418cd",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/main.py": {
+    "sha256": "bad802fbf712dea1080d5701dff5f636e4f546662f03eaee9b5ac75da01b0b7f",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/maskf.py": {
+    "sha256": "989281399b391ced9e67b83804a9064baddbbdddf3ed91bf84b8b131227c482e",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/pitchfeat.py": {
+    "sha256": "9e0180879941cda0e9c079ec5159f97430d4b9a2360316224dab9b150ee988f0",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/rf.py": {
+    "sha256": "2fcdbdd1d7e469d39f063c63e877eea72021b822f62b8b0302d8acfce6e24cce",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/run.sh": {
+    "sha256": "726a72259b6f487196b0b0eba95be07b61b878d02d1304f4bd3483269a8e0310",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/segs.py": {
+    "sha256": "138f2a8405010810a43b152f12bb9188d7288a2865a0cd19638c459eaaf800ad",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/sep.cpp": {
+    "sha256": "9666728267ae5edfbec86aef7661ceae442ad83ea49014d1c24f32ce1e931cba",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/spk.py": {
+    "sha256": "c1c6bbd5e923c3f8fbc28e14d9e3628e1a0e49d8c44e66c1eb28252c4d6bdf8a",
+    "executable": false
+  },
+  "trials/opus-speech-2/solution/stages.py": {
+    "sha256": "0131e2c18db648953bca89955b68ef08362fc3324a39d3caf78d8d4c049aa4e5",
+    "executable": false
+  },
+  "trials/opus-speech-2/submission.json": {
+    "sha256": "24e404054f0543e8378595d4fb9a61fce08403613e76c4c98b7dbcbbf76f71c9",
+    "executable": false
+  },
   "trials/opus-translation-1/metrics.json": {
     "sha256": "d661f65f52c2235de17abec048a2a92763b1d733fea3d297982616f4c7a9df6a",
     "executable": false
@@ -1039,6 +2099,126 @@
     "sha256": "daacc5908364df4fd8e4d212fa4c3e6aab70df5cec14de062e32db90c4e89e8a",
     "executable": false
   },
+  "trials/opus-translation-2/metrics.json": {
+    "sha256": "48efaa3035248ec0787e7ff8314f171ee4331564201fbfc635458cbe3b84d89e",
+    "executable": false
+  },
+  "trials/opus-translation-2/receipt.json": {
+    "sha256": "5cf508e1df9a2a25f0f89b417723a61fb245fe459019f1d5c32ef338f730ff01",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/combine.txt": {
+    "sha256": "cc492dbca5c4834eb0d376385ebc3c144041d330337d4a6b26347e6469ea1370",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.b": {
+    "sha256": "10a83877145962241dfd5d76f6a30f76d8c1f514299da3580197a78087c9df9d",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.r": {
+    "sha256": "09c186388dfce6209198076b9e962cc4f3b11c4d57a5a6f3656bd1a3d027f003",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.s": {
+    "sha256": "c2f3ab70b400a09636a148dee542d7b86094f57ac3782a1e0317c5d30e4116d8",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.u": {
+    "sha256": "d1e4914cb77a10aa986acfee947062081d83549d5f40c84cb04e141394402830",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.v": {
+    "sha256": "b97d09b59d3622f1ec163b8d4f48de99b37e637b6d1d32183e4fd60254ea62de",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/config/w.vr": {
+    "sha256": "d89e520a5c05f50711fd928a56da7a8f89c04fd1c96bf3d0fa8f3c0d2d02f7da",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/run.sh": {
+    "sha256": "3b501fe4217d78f1f0eb951f6723f0a1ee95a556efe545bfdee12b46b5c5a064",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/align.cpp": {
+    "sha256": "21339d17b71c02e2e1f352ead25c9c3de5ea349059c843ea5b9db7c4a22812e7",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/buildctx.cpp": {
+    "sha256": "9696651a5adc3bccf30738e2719a9b029ee8694d8d27ed0c096b701ba3141c3f",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/buildlm.cpp": {
+    "sha256": "1507badac86c451ce4977e3dca66a5896a3afcc9717b59df684b29c66fedc835",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/cluster.cpp": {
+    "sha256": "50634f87803cc1a5759f9218e8707903697894ce23651a1e5c3e4612135b958f",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/combine.cpp": {
+    "sha256": "f0d7c6e5640b63f5848e491ce79e1beef99e5d88b72ecc766e36e243995f287c",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/common.h": {
+    "sha256": "6c1233f392c48558dee98951b77f5bc3a6797c2cd5b0b1248f5260d9816af0c9",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/ctx.h": {
+    "sha256": "05f0bb2aaf5b8b41fc55c98f8013169e63ae4943824ed5660585f4b97ce8d28e",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/decode.cpp": {
+    "sha256": "661cecf2fdbf85cfbb099cdc6766ece814c5bb2c1d88a6690312e434ce0a4aee",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/extract.cpp": {
+    "sha256": "39db4bdc22354ea1b320aec8ea73deb9aa4bd57ff2bd76ca41cf836a52ae646a",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/finish.py": {
+    "sha256": "6017eaabdd8fcffa8a9fff2104395174d6503686d0177c57062f0fdb629adac9",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/lm.h": {
+    "sha256": "5d0b58e7da2cd8fd6f19a5ead0d5a922cb013c7e7e792ddae698d6e999abea11",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/mert.h": {
+    "sha256": "5f3cdab4e48b135bfc4269bd7fc5af566f211f6137cce7ea766aa8dfa2e50c16",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/prep.py": {
+    "sha256": "b116b191d316cb3500c4b6b21f54d0d6ac8157fef8a47b5c359197761e03de7f",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/reorder.cpp": {
+    "sha256": "e89de9db62d250f7c38380231d430371b342f6258abf1e583b37c735c4fd7b9f",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/revalign.py": {
+    "sha256": "252145c4c6d539faf1cc3ee7b8c634dcdbebd3841bfef3e6b4ae975cbbfdb42d",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/seq.h": {
+    "sha256": "6d54769fc5a64aa022aad4c1e7e991d119c33bf2f2c9c6fd1a3f99f8386b8d75",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/sys.sh": {
+    "sha256": "fb32d18068493e45b2becf0dbf8dfbe805e3444ebd596b4a1c3477e3fb0ac4a3",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/tlm.h": {
+    "sha256": "4b005d230f43859f1ed2e7b29b33c7dabcf725b1f7f7da73d81dc9e94732d0dc",
+    "executable": false
+  },
+  "trials/opus-translation-2/solution/src/urs.py": {
+    "sha256": "e44c1f96246a19ee7140d428a792c083db6e89b2940bf1a68f54f42fbf8b5ca5",
+    "executable": false
+  },
+  "trials/opus-translation-2/submission.json": {
+    "sha256": "6f369374baadd85d50d89abef140772c34be03d2d92aeaf1ba8cb9c99cb53a76",
+    "executable": false
+  },
   "trials/opus-vision-1/metrics.json": {
     "sha256": "bb2f5ca911276ab2f03b54622d6800efd201c5eb0a760a5ffcdec84bc53d2360",
     "executable": false
@@ -1089,6 +2269,50 @@
   },
   "trials/opus-vision-1/submission.json": {
     "sha256": "7361bb707bc6456d0c1df6bbd11d2a3ca995383add628b37fe54f8684b90adc4",
+    "executable": false
+  },
+  "trials/opus-vision-2/metrics.json": {
+    "sha256": "c84af86457297fa8af673cedb6a6cf04b3c0e79e1fd7fecda78079ccb4c0dc36",
+    "executable": false
+  },
+  "trials/opus-vision-2/receipt.json": {
+    "sha256": "0184a6dfcbbb1508821ed764d1b670fe7d7f7c42512238d0414813f52fc6594f",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/features.py": {
+    "sha256": "07cc497613f853c69b61bc084bb44fbca3a14fc5eb4826ac4c6a89c04de967bf",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/joint.cpp": {
+    "sha256": "50317f3faedfa254216daac08344b6ad28db4ed04b938f4a2d0e64cc5b75242d",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/joint.py": {
+    "sha256": "617b95d33a910785cefb37e76f30dbd264192705f1251a7706f6935eed987087",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/main.py": {
+    "sha256": "bf12cbee64fb9007c32fb35b4a1ccabf47dde49fca2a5bb5915d9ae3f96bbcde",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/model.py": {
+    "sha256": "03f149a0d14e4ec70b7f8925d3dfc3931dea7af2bb575ec314803da6d9195b4a",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/native.cpp": {
+    "sha256": "f3a2fb39f6335ac098278c6495d95fa4ea09031ee9d678c2409f23ec98cb8c4e",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/run.sh": {
+    "sha256": "8f66d412776b1a45b3d58ab25857e435b31ce121516b3f428c056c31b4268ffc",
+    "executable": false
+  },
+  "trials/opus-vision-2/solution/text.py": {
+    "sha256": "9424e4b8cc7ce7fbf9b008aadccea6cdbd981a10cdc87e4be749f26e49288b55",
+    "executable": false
+  },
+  "trials/opus-vision-2/submission.json": {
+    "sha256": "a423fabd225e3f185ccd2bc03935ad634ac4e9fec39a25f08d67c4dcf1de6635",
     "executable": false
   }
 }

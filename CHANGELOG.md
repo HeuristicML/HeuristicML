@@ -1,18 +1,16 @@
 # Release history
 
-## HeuristicML v0.1.0-preview.2
+## HeuristicML v0.1.0-preview.3
 
 > **Early Research Preview**
 >
 > HeuristicML is an ongoing research project. We are sharing it early to invite experimentation and feedback. Tasks, evaluation protocols, and results are preliminary and subject to change.
 
-The snapshot identifier is `v0.1.0-preview.2`. The [ML Classics protocol](suites/ml-classics/rules.json) and its frozen trial records use `0.1.0`. Report both identifiers when citing a score.
+The snapshot identifier is `v0.1.0-preview.3`. The [ML Classics protocol](suites/ml-classics/rules.json) and its frozen trial records use `0.1.0`. Report both identifiers when citing a score.
 
-The [website](https://heuristicml.org/) and [first preview](https://github.com/HeuristicML/HeuristicML/tree/2dd5d3d4224fac2438aa50d4ca1b16554ae711ef) published all 18 model–task pairs on 30 December 2026. The [dataset update](https://github.com/HeuristicML/HeuristicML/tree/12def398e4b672c9ae50d4c8961018619fb6e462) added citations. In this update, we rebuilt all 17 programs and reproduced 13 of 16 scores exactly. The same program ran out of memory twice.
+The [website](https://heuristicml.org/) first reported 18 starts on 30 December 2026. This repository snapshot preserves those records and adds the second independent start for every model and task. The [36 starts](trials/README.md) produced 34 programs, 32 numeric grades and 28 qualifying grades.
 
-The [program catalogue](trials/README.md) retains the original 16 blind grades, of which 14 qualified. Two scored submissions failed method review. The program that ran out of memory also failed review. One attempt ended in a refusal before submission.
-
-The website downloads contain the 18 published attempts. The [repository CSV](suites/ml-classics/results.csv) retains the 36 planned positions. The 18 second starts are outside this snapshot. Rows marked `planned` have no grade, usage or receipt. See [the field definitions](suites/ml-classics/INTERFACE.md#published-waves) and [offline checks](docs/VERIFY.md#1-verify-published-records-offline).
+The [CSV](suites/ml-classics/results.csv) includes every attempt. Each model–task pair has a mean only when both grades qualify. The [release checks](research/studies/authoring/ACCEPTANCE.md) compare a separate rebuild with each delivery's original gate.
 
 The [independent replay report](research/studies/authoring/ACCEPTANCE.md) covers all delivered programs. The original blind grades remain authoritative.
 

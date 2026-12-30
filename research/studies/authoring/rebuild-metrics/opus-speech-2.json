@@ -1,0 +1,17 @@
+{
+  "metric": "SI-SDRi (dB)",
+  "score": 6.507965786305437,
+  "n": 3000,
+  "input_si_sdr": 0.0005143136309089789,
+  "output_si_sdr": 6.508480099936346,
+  "median_si_sdri": 7.0523468705522285,
+  "improved_mixtures": 2820,
+  "same_recorded_sex": {
+    "n": 1486,
+    "si_sdri": 4.753960087288696
+  },
+  "different_recorded_sex": {
+    "n": 1514,
+    "si_sdri": 8.229532806608525
+  }
+}
