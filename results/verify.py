@@ -849,7 +849,7 @@ def verified(repo: Path) -> tuple[dict, str, dict]:
     # Preserve the two native reviews above. Replay only the reviewed public
     # inclusion decisions against their original dispositions and grades.
     changes = payload.get("changes")
-    require(digest(changes) == "bc5c1d75399167bf45d9aaf1f26b697efb0a2ddf350d640b69c52fd889a5015c",
+    require(digest(changes) == "de55adb03b3a36b927d6ed78e2610f1e76e9d9912f9bc03583c08ba60737c8bd",
             "Unexpected public review record")
     rows = {r["id"]: r for r in data["trials"]}
     for change in changes:

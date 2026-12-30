@@ -8,7 +8,7 @@ ML Classics,0.1.0,carbon-rain-1,gemini-4-carbon,high,rain,1,CSI-M,higher,256,eve
 ML Classics,0.1.0,astra-vision-1,gpt-6.3-astra,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,47.85,True,13.9478296,0.0,10557.90470790863,120,19736.454159999994,2480.292,8838.505
 ML Classics,0.1.0,opus-vision-1,claude-opus-5-6,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,47.31333333333333,True,12.0930668,0.0,10237.653088092804,49,25371.050064999996,1831.285,6984.499
 ML Classics,0.1.0,carbon-vision-1,gemini-4-carbon,high,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,28.49,True,8.0511404,1.614184,8891.39166712761,55,14853.490597000002,812.602,2714.159
-ML Classics,0.1.0,astra-speech-1,gpt-6.3-astra,max,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,excluded,10.390527601393565,False,19.215012,0.0,10704.025797128677,152,22659.267315000005,2379.134,9385.427
+ML Classics,0.1.0,astra-speech-1,gpt-6.3-astra,max,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,10.390527601393565,True,19.215012,0.0,10704.025797128677,152,22659.267315000005,2379.134,9385.427
 ML Classics,0.1.0,opus-speech-1,claude-opus-5-6,max,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,4.860687928234621,True,14.0389278,2.09728,10043.448451757431,45,28307.300081,2746.279,10715.802
 ML Classics,0.1.0,carbon-speech-1,gemini-4-carbon,high,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,3.408012774847368,True,9.1604342,0.0,9827.282652139664,46,10551.602362,570.108,2140.051
 ML Classics,0.1.0,astra-detection-1,gpt-6.3-astra,max,detection,1,VOC2007 mAP@0.5 (%),higher,4952,images,scored,True,eligible,50.61039779417084,True,19.0670688,0.0,10497.558347702026,259,19740.785892,2777.551,10757.944
@@ -41,17 +41,17 @@ ML Classics,0.2.0,haiku-translation-1,claude-haiku-5-5,max,translation,1,BLEU,hi
 ML Classics,0.2.0,m4-translation-1,MiniMax-M4,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,15.615909870451198,True,1.8065142,0.4427936,9379.490490913391,100,12819.359056000001,195.559,629.913
 ML Classics,0.2.0,qwen-translation-1,qwen4-max,xhigh,translation,1,BLEU,higher,6750,segments,scored,True,eligible,22.99892215709603,True,2.8635976,0.0,10699.542115926743,50,15814.437578,1270.875,1269.787
 ML Classics,0.2.0,helium-translation-1,gemini-helium,xhigh,translation,1,BLEU,higher,6750,segments,scored,True,eligible,29.614747707853876,True,4.5071974,0.7128645,10324.321969032288,67,18575.068799000008,2582.483,6467.964
-ML Classics,0.2.0,luna-rain-1,gpt-6-luna,max,rain,1,CSI-M,higher,256,events,scored,True,excluded,0.36691212543957313,False,0.0940178,0.0,8124.8553121089935,45,12867.472099000002,1164.04,2792.842
+ML Classics,0.2.0,luna-rain-1,gpt-6-luna,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.36691212543957313,True,0.0940178,0.0,8124.8553121089935,45,12867.472099000002,1164.04,2792.842
 ML Classics,0.2.0,flash-rain-1,deepseek-flash,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.37635512001049953,True,0.2671742,0.096922,7914.504711866379,97,14552.559736000003,512.406,1997.094
 ML Classics,0.2.0,haiku-rain-1,claude-haiku-5-5,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.353261022519048,True,0.7190518,0.2709775,7890.419015169144,32,18094.163793000003,1121.532,3032.636
 ML Classics,0.2.0,m4-rain-1,MiniMax-M4,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.38437701260277496,True,0.5813046,0.0,7820.222144842148,49,10142.585877,133.482,482.561
 ML Classics,0.2.0,qwen-rain-1,qwen4-max,xhigh,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.4106112039747342,True,3.9617008,0.0,10310.350838184357,82,10450.466876,890.187,1139.952
 ML Classics,0.2.0,helium-rain-1,gemini-helium,xhigh,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.42066917369521956,True,2.8540496,0.0,10687.01542520523,37,26338.512291999996,593.339,2296.349
 ML Classics,0.2.0,luna-vision-1,gpt-6-luna,max,vision,1,mean_recall_pct,higher,6000,queries,solver_error,True,eligible,,False,0.107296,0.0,9162.014281988144,71,12310.815456,2.678,2.334
-ML Classics,0.2.0,flash-vision-1,deepseek-flash,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,excluded,23.189999999999998,False,0.1588457,0.0,9665.843128204346,64,24853.340316000005,1880.769,7278.704
+ML Classics,0.2.0,flash-vision-1,deepseek-flash,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,23.189999999999998,True,0.1588457,0.0,9665.843128204346,64,24853.340316000005,1880.769,7278.704
 ML Classics,0.2.0,haiku-vision-1,claude-haiku-5-5,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,25.94666666666667,True,0.9959778,0.0,6974.821192979813,36,14579.099304000003,729.618,2100.503
 ML Classics,0.2.0,m4-vision-1,MiniMax-M4,max,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,13.673333333333334,True,0.5787817,0.0,8565.7357339859,58,23710.444367000004,457.876,1698.424
-ML Classics,0.2.0,qwen-vision-1,qwen4-max,xhigh,vision,1,mean_recall_pct,higher,6000,queries,scored,True,excluded,12.950000000000001,False,1.7041363,0.0,9872.37555885315,44,21095.334441000006,1163.609,2331.331
+ML Classics,0.2.0,qwen-vision-1,qwen4-max,xhigh,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,12.950000000000001,True,1.7041363,0.0,9872.37555885315,44,21095.334441000006,1163.609,2331.331
 ML Classics,0.2.0,helium-vision-1,gemini-helium,xhigh,vision,1,mean_recall_pct,higher,6000,queries,scored,True,eligible,35.17,True,3.5444289,0.0,10744.712318897247,58,22416.019894999998,2357.35,7425.308
 ML Classics,0.2.0,luna-speech-1,gpt-6-luna,max,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,1.3275250175197049,True,0.2023626,0.0,10194.529163122177,76,21304.307982000002,2097.179,5732.63
 ML Classics,0.2.0,flash-speech-1,deepseek-flash,max,speech,1,SI-SDRi (dB),higher,3000,mixtures,scored,True,excluded,2.723950317203276,False,0.4888005,0.0905604,9255.582292795181,147,21483.747818000003,704.327,1544.217
@@ -68,7 +68,7 @@ ML Classics,0.2.0,helium-detection-1,gemini-helium,xhigh,detection,1,VOC2007 mAP
 ML Classics,0.2.0,luna-compression-1,gpt-6-luna,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.70887648,True,0.1733642,0.0474113,8584.540496110916,86,6900.590131000001,1060.851,1059.224
 ML Classics,0.2.0,flash-compression-1,deepseek-flash,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,excluded,1.57851032,False,0.3875803,0.0,8385.467988014221,113,6832.087684999999,5841.167,5839.178
 ML Classics,0.2.0,haiku-compression-1,claude-haiku-5-5,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,excluded,1.46543008,False,1.6218083,0.0,9529.345060110092,61,11036.635361,2870.705,2869.093
-ML Classics,0.2.0,m4-compression-1,MiniMax-M4,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,excluded,1.75162264,False,1.7281858,0.0,9286.877439975739,87,15571.539013000001,1563.088,3077.638
+ML Classics,0.2.0,m4-compression-1,MiniMax-M4,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.75162264,True,1.7281858,0.0,9286.877439975739,87,15571.539013000001,1563.088,3077.638
 ML Classics,0.2.0,qwen-compression-1,qwen4-max,xhigh,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,2.0013824,True,3.0408267,0.0,10155.37191104889,54,8924.358743999997,4233.222,4230.987
 ML Classics,0.2.0,helium-compression-1,gemini-helium,xhigh,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.52712784,True,8.7170012,0.0,10294.605098962784,71,8059.053624,3997.915,3996.096
 ML Classics,0.2.0,luna-translation-2,gpt-6-luna,max,translation,2,BLEU,higher,6750,segments,solver_error,True,eligible,,False,0.0718812,0.0,10675.465950965881,35,10003.658425000001,6.651,6.053
@@ -78,12 +78,12 @@ ML Classics,0.2.0,m4-translation-2,MiniMax-M4,max,translation,2,BLEU,higher,6750
 ML Classics,0.2.0,qwen-translation-2,qwen4-max,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,eligible,23.057196839092576,True,2.5257527,0.0,10397.820203065872,51,25053.379642999997,141.456,296.201
 ML Classics,0.2.0,helium-translation-2,gemini-helium,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,eligible,30.09381394374697,True,3.4395365,0.722178,9996.94718003273,61,22928.897331999997,1844.496,4508.476
 ML Classics,0.2.0,luna-rain-2,gpt-6-luna,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.3646395213463347,True,0.0645786,0.0388382,10112.951432704926,30,21921.860935000004,2287.924,6676.826
-ML Classics,0.2.0,flash-rain-2,deepseek-flash,max,rain,2,CSI-M,higher,256,events,scored,True,excluded,0.39246893825831725,False,0.1327845,0.0,8939.581804990768,69,15958.989408000001,929.524,3058.547
+ML Classics,0.2.0,flash-rain-2,deepseek-flash,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.39246893825831725,True,0.1327845,0.0,8939.581804990768,69,15958.989408000001,929.524,3058.547
 ML Classics,0.2.0,haiku-rain-2,claude-haiku-5-5,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.3973135141089046,True,0.8424575,0.0,7425.337565898895,34,22107.426551,1665.452,5025.083
 ML Classics,0.2.0,m4-rain-2,MiniMax-M4,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.3931220041277474,True,0.4603866,0.0,6652.516304016113,54,17449.242757000004,154.183,505.171
 ML Classics,0.2.0,qwen-rain-2,qwen4-max,xhigh,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.36601229773180793,True,1.7139564,0.0,10279.748226165771,43,22174.771488000002,1154.161,3056.92
 ML Classics,0.2.0,helium-rain-2,gemini-helium,xhigh,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.42687678392012723,True,2.4816693,0.0,10664.628035068512,36,32404.392719,2125.526,8310.856
-ML Classics,0.2.0,luna-vision-2,gpt-6-luna,max,vision,2,mean_recall_pct,higher,6000,queries,scored,True,excluded,14.383333333333333,False,0.1492266,0.0569904,5968.452961921692,62,14183.207026999999,446.419,1600.903
+ML Classics,0.2.0,luna-vision-2,gpt-6-luna,max,vision,2,mean_recall_pct,higher,6000,queries,scored,True,eligible,14.383333333333333,True,0.1492266,0.0569904,5968.452961921692,62,14183.207026999999,446.419,1600.903
 ML Classics,0.2.0,flash-vision-2,deepseek-flash,max,vision,2,mean_recall_pct,higher,6000,queries,scored,True,eligible,19.636666666666667,True,0.1292494,0.1295759,8991.417285203934,54,26211.279840000003,952.641,3633.046
 ML Classics,0.2.0,haiku-vision-2,claude-haiku-5-5,max,vision,2,mean_recall_pct,higher,6000,queries,scored,True,eligible,27.386666666666667,True,0.9502888,0.2346625,8876.333440065384,31,26656.695499999998,935.979,3519.459
 ML Classics,0.2.0,m4-vision-2,MiniMax-M4,max,vision,2,mean_recall_pct,higher,6000,queries,scored,True,eligible,14.9,True,0.6370329,0.2737232,9332.46006989479,49,18096.406278,353.659,1235.339
@@ -94,7 +94,7 @@ ML Classics,0.2.0,flash-speech-2,deepseek-flash,max,speech,2,SI-SDRi (dB),higher
 ML Classics,0.2.0,haiku-speech-2,claude-haiku-5-5,max,speech,2,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,1.1650450478570602,True,2.0790371,0.0,8010.592064142227,56,22757.61734,851.795,3273.641
 ML Classics,0.2.0,m4-speech-2,MiniMax-M4,max,speech,2,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,1.0616550868034877,True,1.3726361,0.237564,6009.374371767044,67,11711.656940000004,42.312,162.826
 ML Classics,0.2.0,qwen-speech-2,qwen4-max,xhigh,speech,2,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,2.0300582555587687,True,2.7408192,0.0,9731.363133907318,64,23153.249390000004,2015.655,4498.468
-ML Classics,0.2.0,helium-speech-2,gemini-helium,xhigh,speech,2,SI-SDRi (dB),higher,3000,mixtures,scored,True,disputed,2.274301325233695,False,4.0519802,0.0,10330.33475279808,58,25427.776894000002,1946.617,7435.776
+ML Classics,0.2.0,helium-speech-2,gemini-helium,xhigh,speech,2,SI-SDRi (dB),higher,3000,mixtures,scored,True,eligible,2.274301325233695,True,4.0519802,0.0,10330.33475279808,58,25427.776894000002,1946.617,7435.776
 ML Classics,0.2.0,luna-detection-2,gpt-6-luna,max,detection,2,VOC2007 mAP@0.5 (%),higher,4952,images,timeout,True,eligible,,False,0.0659294,0.0,10622.931235074997,30,37276.47763000001,3600.774,13966.032
 ML Classics,0.2.0,flash-detection-2,deepseek-flash,max,detection,2,VOC2007 mAP@0.5 (%),higher,4952,images,scored,True,eligible,4.746051556959218,True,0.3116507,0.0,10243.510270118713,169,23386.201191000007,2117.232,7736.747
 ML Classics,0.2.0,haiku-detection-2,claude-haiku-5-5,max,detection,2,VOC2007 mAP@0.5 (%),higher,4952,images,scored,True,eligible,8.32796010188682,True,2.2773547,0.0,8908.252945184708,71,26195.730240000004,1940.835,7609.056

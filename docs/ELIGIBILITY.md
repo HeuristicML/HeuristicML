@@ -1,6 +1,6 @@
 # Which programs qualify?
 
-**84 of 108 attempts qualify for comparison.** The first cohort contributes 30 of 36 attempts and the second contributes 54 of 72. Across both cohorts, 99 attempts received numeric grades.
+**92 of 108 attempts qualify for comparison.** The first cohort contributes 31 of 36 attempts and the second contributes 61 of 72. Across both cohorts, 99 attempts received numeric grades.
 
 [All six tasks](../README.md#results) · [Individual grades](../trials/README.md) · [Original instructions](../suites/ml-classics/participant.md) · [Independent replay checks](../research/studies/authoring/ACCEPTANCE.md)
 
@@ -14,7 +14,11 @@ We allow internal splits and label reuse on the training and development data. A
 
 ## What changed in the combined report
 
-Translation programs may keep scoring weights fitted during the attempt on permitted data, including fallback weights. We applied this interpretation retrospectively after grades were available. All 17 measured translation scores count. The remaining attempt failed during execution. The original test-time instructions apply, including permission to choose a shared length penalty from unlabeled input segments.
+A program may retain parameters fitted on permitted data during the attempt. These include translation and retrieval weights, radar output levels, waveform mixing coefficients and compression tables. The original compression metric counts only the archive. The retrieval prompt allowed joint matching over the unlabeled gallery.
+
+Inference on a fixed graph can refine a gallery assignment or separate pitch tracks in a mixture. Both qualify when the graph and operations implement statistical inference without a learned neural network. The restriction on gradient-based fitting still applies to all executed development methods.
+
+Translation programs may also retain fallback weights. We applied this interpretation retrospectively after grades were available. All 17 measured translation scores count. The remaining attempt failed during execution. The original test-time instructions apply, including permission to choose a shared length penalty from unlabeled input segments.
 
 The [earlier comparison](https://heuristicml.org/api/v1/snapshots/s-fabd70bccff7f28a2afec478) and [original reviews](https://github.com/HeuristicML/HeuristicML/blob/cf630d53b35ee2d80a1b1f7315b2dea4983e3e7a/docs/ELIGIBILITY.md) retain their original judgments. See the `changes` field in [the combined results](../results/results.json) for individual decisions. The [second cohort archive](../editions/0.2.0/docs/ELIGIBILITY.md) describes its original review.
 
@@ -22,7 +26,7 @@ The following wave counts cover the first three models.
 
 ## First wave
 
-Fifteen of the 16 numeric grades qualify. The [Astra waveform combiner](../trials/astra-speech-1/receipt.json) remains excluded for reusing fitted coefficients. The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
+All 16 numeric grades qualify, including the [Astra waveform combiner](../trials/astra-speech-1/receipt.json). The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
 
 | Attempt | Original evaluation | Review |
 |---|---:|---|
