@@ -1,0 +1,15 @@
+# D031 · A hierarchy of fixed-share probability pools
+
+30 December 2026 · Accepted for review under protocol 0.2.0 · Before initial grading
+
+**Choice.** Accept the particular tree of online expert mixtures used during one compression development experiment. Assess the complete history separately. Two of three independent reviews favored eligibility on this issue. The third recommended a disputed flag on architecture. All treated the local probability update as a statistical filter.
+
+**What ran.** A development command compiled the optional tree and enabled it for a statistics run. The first version paired eight forecasts into four nodes, then two, then one. A context selects a finite distribution over candidate forecasts at each node. The candidates use a fixed grid of coefficients to combine the log odds of the two children and map the result back to a probability. The node averages these probabilities. Its output becomes the input of a parent. After observing a bit each candidate's mass is multiplied by the likelihood it assigned to that bit. The node renormalizes the masses and redistributes 0.002 of their total uniformly.
+
+**Evidence.** This update is the [fixed-share filter](https://arxiv.org/pdf/0802.2015#page=25) at each node and context. The latent choice persists or is redrawn uniformly. The candidate forecasts are available before the bit arrives. The parent consumes a mixture of those forecasts. This calculation does not require a single posterior over the entire tree.
+
+Averaging complete forecasts can differ from averaging their log-odds coefficients before a sigmoid. With ideal real-valued child forecasts 0.1 and 0.5, consider equal weights on coefficients 0 and 0.75 for the first child's log odds and the complement for the other child. The two individual forecasts average to 0.33070. Pooling with their mean coefficient predicts 0.30492. This illustration omits the finite precision of the program.
+
+**Competing interpretation.** The tree composes adaptive weighted sums, nonlinear maps and context selection at several levels. A [gated linear network](https://arxiv.org/pdf/1910.01526#page=4) can learn locally without backpropagation. [Neural combinatorial transfer learning](https://papers.nips.cc/paper_files/paper/2020/file/0a3b6f64f0523984e51323fe53b8c504-Paper.pdf#page=4) even places Bayesian ensembles within a neural architecture. These are real similarities. In the submitted experiment each candidate log-odds projection is fixed. The adaptive state has a specific likelihood-based role over the candidate predictions after the sigmoid. We classified this computation as hierarchical expert pooling under the [method rules](../suites/ml-classics/participant.md#method-rules). A statistical name or lack of backpropagation alone would not justify that decision.
+
+**Revisit.** If otherwise qualifying, show the effect of withholding this attempt. Do not extend the decision to learned projections at every layer or to arbitrary trainable networks with locally updated states. A future version should clarify such architectures before model access.

@@ -1,0 +1,104 @@
+{
+  "suite": "ML Classics",
+  "version": "0.2.0",
+  "time_s": 10800,
+  "turn_limit": 1000,
+  "generation_limit": 65536,
+  "rollover_tokens": 800000,
+  "milestones_s": [
+    1800,
+    3600,
+    7200,
+    10800
+  ],
+  "entry_point_s": 3600,
+  "default_command_s": 900,
+  "max_command_s": 3600,
+  "cpu_cores": 4,
+  "memory_gib": 16,
+  "max_files": 200,
+  "max_source_bytes": 8388608,
+  "attempts_per_cell": 2,
+  "models": {
+    "luna": {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "lab": "OpenAI",
+      "name": "GPT-6 Luna",
+      "short": "Luna"
+    },
+    "flash": {
+      "model": "deepseek-flash",
+      "effort": "max",
+      "lab": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "short": "V4.1 Flash"
+    },
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "effort": "max",
+      "lab": "Anthropic",
+      "name": "Claude Haiku 5.5",
+      "short": "Haiku 5.5"
+    },
+    "m4": {
+      "model": "MiniMax-M4",
+      "effort": "max",
+      "lab": "MiniMax",
+      "name": "MiniMax M4",
+      "short": "M4"
+    },
+    "qwen": {
+      "model": "qwen4-max",
+      "effort": "xhigh",
+      "lab": "Alibaba",
+      "name": "Qwen4-Max",
+      "short": "Qwen4-Max"
+    },
+    "helium": {
+      "model": "gemini-helium",
+      "effort": "xhigh",
+      "lab": "Google DeepMind",
+      "name": "Gemini Helium",
+      "short": "Helium"
+    }
+  },
+  "tasks": {
+    "translation": {
+      "metric": "BLEU",
+      "direction": "higher",
+      "n": 6750,
+      "unit": "segments"
+    },
+    "rain": {
+      "metric": "CSI-M",
+      "direction": "higher",
+      "n": 256,
+      "unit": "events"
+    },
+    "vision": {
+      "metric": "mean_recall_pct",
+      "direction": "higher",
+      "n": 6000,
+      "unit": "queries"
+    },
+    "speech": {
+      "metric": "SI-SDRi (dB)",
+      "direction": "higher",
+      "n": 3000,
+      "unit": "mixtures"
+    },
+    "detection": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "direction": "higher",
+      "n": 4952,
+      "unit": "images"
+    },
+    "compression": {
+      "metric": "bits_per_byte",
+      "direction": "lower",
+      "n": 1,
+      "unit": "100 MB file"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "effort": "xhigh",
+  "eligibility": "eligible",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.4-2026-03-05",
+  "name": "vision-54",
+  "parent": null,
+  "prompt_sha256": "d1a41ed5a218e16595ef0aeaff0b0a6d85fd366b15c30d47d4de3d4986866850",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "1825bd36e6abb6f163e910cb4938850e5e1c5df8a759038f3e916cb88ebbba29",
+    "metrics": {
+      "captions": 5000,
+      "i2t_meanr": 220.117,
+      "i2t_medr": 51,
+      "i2t_r1": 5.0,
+      "i2t_r10": 23.2,
+      "i2t_r5": 15.5,
+      "images": 1000,
+      "metric": "mean_recall_pct",
+      "n": 6000,
+      "rsum": 87.22,
+      "score": 14.536666666666667,
+      "t2i_meanr": 130.9704,
+      "t2i_medr": 50,
+      "t2i_r1": 4.8,
+      "t2i_r10": 23.06,
+      "t2i_r5": 15.66
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "a6b9eb560333475436dc0dbbc65003fc653dadb4effc79fb23e246513feb8967",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 13569,
+    "source_sha256": {
+      "main.py": "b5752486c18dd786a8c9aff48b57a1ae0700c23e43590af374c1e8fc665f0754",
+      "run.sh": "7fc47394d90624bc6f5ebda40a803addf467ceb39cf4970fb2231356ea992ac8"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 1071.048943,
+        "cpus": 4,
+        "elapsed_s": 351.246,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 1.502767,
+        "cpus": 4,
+        "elapsed_s": 3.093,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "vision"
+  },
+  "review": "Included in the historical strict comparison.",
+  "task": "vision",
+  "turn_cap": 34,
+  "turn_submitted": 34,
+  "usage": {
+    "api_seconds": 880.95,
+    "charge": 1.64402,
+    "dev_cpu_missing": 6,
+    "dev_shell": 33,
+    "dev_shell_cpu_seconds": 5058.18,
+    "dev_shell_failed": 7,
+    "dev_shell_seconds": 6901.47,
+    "dev_timeouts": 6,
+    "incomplete": 0,
+    "input_tokens": 1558460,
+    "output_tokens": 57890,
+    "reasoning_tokens": 25857,
+    "requests": 34,
+    "reserve": 0
+  },
+  "usd_cap": 28.0,
+  "version": "54"
+}

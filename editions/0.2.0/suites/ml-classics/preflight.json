@@ -1,0 +1,304 @@
+{
+  "luna": {
+    "usd": 8.56e-05,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 3.91e-05,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 281,
+          "output_tokens": 22,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 39100,
+        "api_s": 5.765
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 4.65e-05,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 375,
+          "output_tokens": 18,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 46500,
+        "api_s": 3.702
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  },
+  "flash": {
+    "usd": 0.0005019,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.0003598,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 609,
+          "output_tokens": 149,
+          "reasoning_tokens": 95,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611285
+        },
+        "model": "deepseek-flash",
+        "effort": "max",
+        "currency": "CNY",
+        "cost_nanos": 2410000,
+        "api_s": 1.582
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0001421,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 835,
+          "output_tokens": 67,
+          "reasoning_tokens": 27,
+          "cached_tokens": 640,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611286
+        },
+        "model": "deepseek-flash",
+        "effort": "max",
+        "currency": "CNY",
+        "cost_nanos": 951600,
+        "api_s": 1.537
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  },
+  "haiku": {
+    "usd": 0.00059,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.0002329,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 864,
+          "output_tokens": 250,
+          "reasoning_tokens": 179,
+          "cached_tokens": 0,
+          "cache_write_tokens": 860
+        },
+        "model": "claude-haiku-5-5",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 232900,
+        "api_s": 9.227
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0003571,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1212,
+          "output_tokens": 609,
+          "reasoning_tokens": 560,
+          "cached_tokens": 860,
+          "cache_write_tokens": 350
+        },
+        "model": "claude-haiku-5-5",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 357050,
+        "api_s": 4.509
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  },
+  "m4": {
+    "usd": 0.0016897,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.0012424,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 802,
+          "output_tokens": 248,
+          "reasoning_tokens": 213,
+          "cached_tokens": 224,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611284
+        },
+        "model": "MiniMax-M4",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 1242400,
+        "api_s": 4.51
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0004473,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1128,
+          "output_tokens": 39,
+          "reasoning_tokens": 13,
+          "cached_tokens": 768,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611289
+        },
+        "model": "MiniMax-M4",
+        "effort": "max",
+        "currency": "USD",
+        "cost_nanos": 447300,
+        "api_s": 1.766
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  },
+  "qwen": {
+    "usd": 0.003413,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.0018762,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 516,
+          "output_tokens": 247,
+          "reasoning_tokens": 207,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611284
+        },
+        "model": "qwen4-max",
+        "effort": "xhigh",
+        "currency": "CNY",
+        "cost_nanos": 12570000,
+        "api_s": 4.212
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0015368,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 850,
+          "output_tokens": 222,
+          "reasoning_tokens": 190,
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "created_utc_s": 1798611288
+        },
+        "model": "qwen4-max",
+        "effort": "xhigh",
+        "currency": "CNY",
+        "cost_nanos": 10296000,
+        "api_s": 3.447
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  },
+  "helium": {
+    "usd": 0.003414,
+    "held_usd": 0.0,
+    "requests": 2,
+    "metered": 2,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.0017955,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 377,
+          "output_tokens": 164,
+          "reasoning_tokens": 142,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 541
+        },
+        "model": "gemini-helium",
+        "effort": "xhigh",
+        "currency": "USD",
+        "cost_nanos": 1795500,
+        "api_s": 7.314
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0016185,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 644,
+          "output_tokens": 87,
+          "reasoning_tokens": 67,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 731
+        },
+        "model": "gemini-helium",
+        "effort": "xhigh",
+        "currency": "USD",
+        "cost_nanos": 1618500,
+        "api_s": 4.0
+      }
+    ],
+    "verified_calls": [
+      0,
+      1
+    ]
+  }
+}

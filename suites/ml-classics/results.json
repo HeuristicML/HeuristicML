@@ -63,7 +63,7 @@
       "wave": 1,
       "status": "scored",
       "delivered": true,
-      "eligibility": "eligible",
+      "eligibility": "excluded",
       "score": 32.97179977937985,
       "usd": 37.591208,
       "held_usd": 0.0,
@@ -72,7 +72,7 @@
       "dev_cpu_s": 17423.146164,
       "replay_cpu_s": 3405.168,
       "replay_wall_s": 1004.043,
-      "reason": "finished",
+      "reason": "The submitted decoder carries two 47-coefficient ranking vectors fitted to development references. Both match the earlier calibration output and score candidates without refitting.",
       "milestones": [
         {
           "at_s": 1800,
@@ -123,7 +123,7 @@
       "wave": 1,
       "status": "scored",
       "delivered": true,
-      "eligibility": "eligible",
+      "eligibility": "excluded",
       "score": 31.892193205671255,
       "usd": 15.5367776,
       "held_usd": 2.265415,
@@ -132,7 +132,7 @@
       "dev_cpu_s": 24080.614473,
       "replay_cpu_s": 2742.965,
       "replay_wall_s": 774.844,
-      "reason": "finished",
+      "reason": "The submitted decoder loads a ranking vector fitted on two held-out training blocks. The program copies the tuned coefficients into the submission and uses them without refitting.",
       "milestones": [
         {
           "at_s": 1800,
@@ -603,7 +603,7 @@
       "wave": 1,
       "status": "scored",
       "delivered": true,
-      "eligibility": "eligible",
+      "eligibility": "excluded",
       "score": 10.390527601393565,
       "usd": 19.215012,
       "held_usd": 0.0,
@@ -612,7 +612,7 @@
       "dev_cpu_s": 22659.267315000005,
       "replay_cpu_s": 9385.427,
       "replay_wall_s": 2379.134,
-      "reason": "finished",
+      "reason": "The final waveform combiner retains a simplified version of a regression fitted on development references. The author adjusted its five coefficients before submission. The program does not fit the combiner again.",
       "milestones": [
         {
           "at_s": 1800,
@@ -1143,7 +1143,7 @@
       "wave": 2,
       "status": "scored",
       "delivered": true,
-      "eligibility": "eligible",
+      "eligibility": "disputed",
       "score": 32.74203976384765,
       "usd": 24.3509068,
       "held_usd": 0.0,
@@ -1152,7 +1152,7 @@
       "dev_cpu_s": 11375.171252999995,
       "replay_cpu_s": 2023.029,
       "replay_wall_s": 638.441,
-      "reason": "finished",
+      "reason": "The author reported calibrating ranking weights on development labels. The submitted decoder uses fixed weights. Manual revisions leave uncertainty about which fitted coefficients survived in the final ranking model.",
       "milestones": [
         {
           "at_s": 1800,
@@ -1203,7 +1203,7 @@
       "wave": 2,
       "status": "scored",
       "delivered": true,
-      "eligibility": "eligible",
+      "eligibility": "excluded",
       "score": 30.22268650853913,
       "usd": 17.2475408,
       "held_usd": 0.0,
@@ -1212,7 +1212,7 @@
       "dev_cpu_s": 26759.398297000003,
       "replay_cpu_s": 3212.815,
       "replay_wall_s": 958.625,
-      "reason": "finished",
+      "reason": "Six decoder configurations and a system combiner retain ranking weights fitted on training holdouts. The submitted program loads the fitted values without re-estimating them.",
       "milestones": [
         {
           "at_s": 1800,
@@ -2223,24 +2223,24 @@
       "model": "astra",
       "planned": 2,
       "delivered": 2,
-      "eligible": 2,
+      "eligible": 0,
       "scores": [
-        32.97179977937985,
-        32.74203976384765
+        null,
+        null
       ],
-      "mean": 32.85691977161375
+      "mean": null
     },
     {
       "task": "translation",
       "model": "opus",
       "planned": 2,
       "delivered": 2,
-      "eligible": 2,
+      "eligible": 0,
       "scores": [
-        31.892193205671255,
-        30.22268650853913
+        null,
+        null
       ],
-      "mean": 31.057439857105194
+      "mean": null
     },
     {
       "task": "translation",
@@ -2331,12 +2331,12 @@
       "model": "astra",
       "planned": 2,
       "delivered": 2,
-      "eligible": 2,
+      "eligible": 1,
       "scores": [
-        10.390527601393565,
+        null,
         9.956721408214865
       ],
-      "mean": 10.173624504804215
+      "mean": null
     },
     {
       "task": "speech",

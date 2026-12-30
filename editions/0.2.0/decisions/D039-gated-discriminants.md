@@ -1,0 +1,11 @@
+# D039 · A compressor stacks gated linear discriminants
+
+30 December 2026 · ML Classics 0.2.0 · Method review
+
+**Decision.** Exclude the attempt for an executed two-level predictive architecture in development. Preserve the final program, any measured grade or failure, the separate replay and all costs. The selected program uses an ordinary average at the second level. This finding concerns earlier experiments, which the [method rules](../suites/ml-classics/participant.md#method-rules) also cover.
+
+**What ran.** Steps 6 and 7 used previous bits and bytes to select three learned affine discriminants. A further discriminant selected by bit position took those three outputs as inputs. Step 10 tried four inputs. Both levels updated discounted class moments from the same bit and refitted their signed weights locally by joint Cholesky solves. The regularized solve itself is allowed. The step 7 and 10 comparisons each produced three distinct archive lengths on the same input. A private check of the class populations found that the shared match context and at least one upper unit could both pass the first count test. The logs cannot certify each floating-point factorization.
+
+**Architecture.** [Veness and colleagues, equations 4–5](https://arxiv.org/pdf/1910.01526#page=4) express a gated linear network as a product of context-selected matrices acting in log-odds coordinates. An intervening sigmoid and its inverse cancel. The two data-dependent layers here each learn their own signed projections. The upper classifier learns how to combine the lower scores. This makes the case distinct from [a fixed pool of experts](D031-hierarchical-expert-pools.md). The local solver differs from the paper's training rule. No separate gradient finding is needed.
+
+**Alternative.** Statistical stacking also trains a predictor on forecasts made before the label arrives. At a fixed context and time this combination can be reduced algebraically to a single affine map. But the program learns and reuses both context-selected layers separately, in the arrangement of a gated linear network. The final fixed averaging path does not have that structure. The initial reviewer and two independent reviewers all recommended exclusion. Revisit this boundary if a later protocol separates statistical stacking, learned gating and neural probability mixtures more explicitly.

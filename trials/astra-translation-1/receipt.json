@@ -7047,8 +7047,8 @@
     ]
   },
   "review": {
-    "eligibility": "eligible",
-    "reason": null,
+    "eligibility": "excluded",
+    "reason": "The submitted decoder carries two 47-coefficient ranking vectors fitted to development references. Both match the earlier calibration output and score candidates without refitting.",
     "method": "A phrase translator learns alignments, compound splits, word classes and forests for contextual word choice and ordering. It pools up to 280 candidates from each decoding direction and selects translations using n-gram agreement and a corpus length estimate.",
     "evidence": [
       "engine/base.h:54–72 and engine/main.cc:78–94. The official dev path omits dev pairs from runtime training. The default fit appends all 7,283 dev pairs to 160,239 training pairs and reads only source text from the query directory. Step 154 discloses both fit populations and dev calibration.",

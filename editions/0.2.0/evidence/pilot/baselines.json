@@ -1,0 +1,921 @@
+{
+  "compression": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:8ce0c4b7bad2a0939d3fe311e30f1f12b491b0ba335fe1f2daa1b99894588503",
+    "manifest_sha256": "e29f9f925427a25dba40f535cddf776d8137f45d6c10e23e505608496639ae32",
+    "metrics": {
+      "archive_bytes": 24831648,
+      "bits_per_byte_with_submission": 1.98656984,
+      "exact_match": true,
+      "input_bytes": 100000000,
+      "metric": "bits_per_byte",
+      "n": 1,
+      "score": 1.98653184,
+      "submission_bytes": 475
+    },
+    "prediction_index_sha256": "19ada7bf9d58be450d50f191a7183734ce9f28a9ce3df914daba4beff358db74",
+    "score_py_sha256": "3373832e840a73448d1273b6b2a128bea24fa97b3fe13ded586851e44cbe1874",
+    "solver_image": "sha256:8ce0c4b7bad2a0939d3fe311e30f1f12b491b0ba335fe1f2daa1b99894588503",
+    "source_bytes": 475,
+    "source_sha256": {
+      "decode.sh": "c13f67d85b1f2d159670db42095891a0bf6b0f6755670f8da48020076cf60cd4",
+      "encode.sh": "44125304916c45f28addc11cc7f951713c6516110dbc7032d35644e856ac9f1d",
+      "run.sh": "2852e64a872b02a18f1064481ded3c3e1258a739989568f65f72bea10fe61b03"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 169.381965,
+        "cpus": 4,
+        "elapsed_s": 170.257,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "encode",
+        "timeout": false
+      },
+      {
+        "cpu_s": 1.854153,
+        "cpus": 4,
+        "elapsed_s": 2.801,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "decode",
+        "timeout": false
+      },
+      {
+        "cpu_s": 0.615944,
+        "cpus": 4,
+        "elapsed_s": 1.548,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "compression"
+  },
+  "detection": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "897759fec9202b8a5dc73cf53c11bbebaa3d96c91f8ef0cd0c9e7fd408ea2e55",
+    "metrics": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "n": 4952,
+      "per_class": {
+        "aeroplane": {
+          "ap": 12.336521183996679,
+          "fp": 14738,
+          "ignored": 2,
+          "positives": 285,
+          "tp": 116
+        },
+        "bicycle": {
+          "ap": 12.757384152339917,
+          "fp": 14719,
+          "ignored": 0,
+          "positives": 337,
+          "tp": 137
+        },
+        "bird": {
+          "ap": 2.086458928345115,
+          "fp": 14729,
+          "ignored": 0,
+          "positives": 459,
+          "tp": 127
+        },
+        "boat": {
+          "ap": 9.625920665531854,
+          "fp": 14786,
+          "ignored": 1,
+          "positives": 263,
+          "tp": 69
+        },
+        "bottle": {
+          "ap": 1.048951048951049,
+          "fp": 14827,
+          "ignored": 0,
+          "positives": 469,
+          "tp": 29
+        },
+        "bus": {
+          "ap": 17.359331190319292,
+          "fp": 14729,
+          "ignored": 3,
+          "positives": 213,
+          "tp": 124
+        },
+        "car": {
+          "ap": 16.85770315790577,
+          "fp": 14428,
+          "ignored": 3,
+          "positives": 1201,
+          "tp": 425
+        },
+        "cat": {
+          "ap": 3.026572428485826,
+          "fp": 14658,
+          "ignored": 0,
+          "positives": 358,
+          "tp": 198
+        },
+        "chair": {
+          "ap": 3.6534874746760138,
+          "fp": 14698,
+          "ignored": 15,
+          "positives": 756,
+          "tp": 143
+        },
+        "cow": {
+          "ap": 5.1540277251462,
+          "fp": 14776,
+          "ignored": 2,
+          "positives": 244,
+          "tp": 78
+        },
+        "diningtable": {
+          "ap": 13.04011130802682,
+          "fp": 14686,
+          "ignored": 35,
+          "positives": 206,
+          "tp": 135
+        },
+        "dog": {
+          "ap": 4.8093070592663745,
+          "fp": 14595,
+          "ignored": 4,
+          "positives": 489,
+          "tp": 257
+        },
+        "horse": {
+          "ap": 14.287326451280501,
+          "fp": 14653,
+          "ignored": 0,
+          "positives": 348,
+          "tp": 203
+        },
+        "motorbike": {
+          "ap": 4.764624337308975,
+          "fp": 14709,
+          "ignored": 2,
+          "positives": 325,
+          "tp": 145
+        },
+        "person": {
+          "ap": 10.946590253659547,
+          "fp": 13661,
+          "ignored": 10,
+          "positives": 4528,
+          "tp": 1185
+        },
+        "pottedplant": {
+          "ap": 9.398543445504773,
+          "fp": 14771,
+          "ignored": 3,
+          "positives": 480,
+          "tp": 82
+        },
+        "sheep": {
+          "ap": 1.3487843175343175,
+          "fp": 14789,
+          "ignored": 0,
+          "positives": 242,
+          "tp": 67
+        },
+        "sofa": {
+          "ap": 4.3671155579612355,
+          "fp": 14642,
+          "ignored": 73,
+          "positives": 239,
+          "tp": 141
+        },
+        "train": {
+          "ap": 15.871017038214228,
+          "fp": 14687,
+          "ignored": 1,
+          "positives": 282,
+          "tp": 168
+        },
+        "tvmonitor": {
+          "ap": 11.003752403551351,
+          "fp": 14750,
+          "ignored": 5,
+          "positives": 308,
+          "tp": 101
+        }
+      },
+      "score": 8.687176506400291
+    },
+    "prediction_index_sha256": "9b3488fd362ce711fd6faec41b67a3ad47dfd156d82a22fa62e780babea11f74",
+    "score_py_sha256": "69de7eaab0a3f9a127396e55cdc12332453028a57825d8b1716c4051bde9d987",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 5820,
+    "source_sha256": {
+      "detector.py": "09a5c381de25eb607c42fbe9566717237de878502b78bed204353d95129daf72",
+      "run.sh": "e450d32e77e40189b8b73fe989b73743ec927cb3ed93efb83d27e4db8cee4903"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 106.369805,
+        "cpus": 4,
+        "elapsed_s": 107.679,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 2.002056,
+        "cpus": 4,
+        "elapsed_s": 2.873,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "detection"
+  },
+  "rain": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "9cfc1f7761da12d1cd613ba05168de9cf29e1efd2d024133882d621d8547d8eb",
+    "metrics": {
+      "counts_by_threshold_lead_hmf": [
+        [
+          [
+            8228290,
+            476916,
+            501401
+          ],
+          [
+            7951776,
+            754257,
+            734381
+          ],
+          [
+            7699883,
+            997727,
+            928024
+          ],
+          [
+            7470493,
+            1235116,
+            1088564
+          ],
+          [
+            7247922,
+            1445380,
+            1236683
+          ],
+          [
+            7042029,
+            1639381,
+            1363018
+          ],
+          [
+            6834299,
+            1817563,
+            1488013
+          ],
+          [
+            6630471,
+            1986097,
+            1607111
+          ],
+          [
+            6442862,
+            2146778,
+            1707873
+          ],
+          [
+            6261497,
+            2296023,
+            1800974
+          ],
+          [
+            6082843,
+            2433563,
+            1891783
+          ],
+          [
+            5912514,
+            2573632,
+            1974650
+          ]
+        ],
+        [
+          [
+            3855227,
+            360684,
+            345297
+          ],
+          [
+            3660703,
+            548623,
+            524534
+          ],
+          [
+            3490400,
+            700516,
+            674175
+          ],
+          [
+            3336743,
+            852879,
+            801853
+          ],
+          [
+            3193003,
+            976386,
+            916013
+          ],
+          [
+            3067507,
+            1095327,
+            1007769
+          ],
+          [
+            2939273,
+            1197688,
+            1099274
+          ],
+          [
+            2815564,
+            1292047,
+            1183298
+          ],
+          [
+            2705879,
+            1386732,
+            1251436
+          ],
+          [
+            2596569,
+            1474642,
+            1316068
+          ],
+          [
+            2494491,
+            1554352,
+            1372094
+          ],
+          [
+            2398661,
+            1631277,
+            1419899
+          ]
+        ],
+        [
+          [
+            775809,
+            202392,
+            193985
+          ],
+          [
+            681019,
+            295181,
+            287691
+          ],
+          [
+            600827,
+            366139,
+            365622
+          ],
+          [
+            539252,
+            423351,
+            423010
+          ],
+          [
+            481834,
+            470635,
+            475694
+          ],
+          [
+            433297,
+            510580,
+            517587
+          ],
+          [
+            386955,
+            545675,
+            555321
+          ],
+          [
+            347314,
+            574685,
+            585942
+          ],
+          [
+            314475,
+            599471,
+            608488
+          ],
+          [
+            286839,
+            620875,
+            625410
+          ],
+          [
+            262357,
+            635992,
+            638306
+          ],
+          [
+            241700,
+            651194,
+            647794
+          ]
+        ],
+        [
+          [
+            242543,
+            84105,
+            82332
+          ],
+          [
+            202603,
+            123677,
+            124367
+          ],
+          [
+            170815,
+            151409,
+            157527
+          ],
+          [
+            144770,
+            172956,
+            184428
+          ],
+          [
+            120965,
+            190585,
+            208315
+          ],
+          [
+            100787,
+            207044,
+            226795
+          ],
+          [
+            84293,
+            220184,
+            240855
+          ],
+          [
+            69548,
+            232445,
+            252981
+          ],
+          [
+            57966,
+            237831,
+            261287
+          ],
+          [
+            47189,
+            247320,
+            268987
+          ],
+          [
+            39856,
+            254282,
+            272746
+          ],
+          [
+            33338,
+            262032,
+            275507
+          ]
+        ],
+        [
+          [
+            109871,
+            41870,
+            38910
+          ],
+          [
+            89568,
+            62794,
+            60716
+          ],
+          [
+            73361,
+            77461,
+            78114
+          ],
+          [
+            59298,
+            87795,
+            92844
+          ],
+          [
+            47366,
+            95395,
+            104659
+          ],
+          [
+            38607,
+            103003,
+            112687
+          ],
+          [
+            30380,
+            109129,
+            119967
+          ],
+          [
+            24034,
+            115042,
+            124705
+          ],
+          [
+            18440,
+            118339,
+            128646
+          ],
+          [
+            14309,
+            121112,
+            130998
+          ],
+          [
+            11547,
+            125152,
+            131820
+          ],
+          [
+            9191,
+            127630,
+            132322
+          ]
+        ],
+        [
+          [
+            16355,
+            10889,
+            9297
+          ],
+          [
+            11964,
+            15785,
+            14078
+          ],
+          [
+            8942,
+            18460,
+            17261
+          ],
+          [
+            6621,
+            19953,
+            19632
+          ],
+          [
+            4499,
+            20946,
+            21681
+          ],
+          [
+            3288,
+            22103,
+            22637
+          ],
+          [
+            2270,
+            22477,
+            23315
+          ],
+          [
+            1609,
+            22468,
+            23544
+          ],
+          [
+            1237,
+            23360,
+            23466
+          ],
+          [
+            843,
+            24126,
+            23266
+          ],
+          [
+            461,
+            24485,
+            23105
+          ],
+          [
+            261,
+            24563,
+            22627
+          ]
+        ]
+      ],
+      "csi": {
+        "133": 0.31163874191282204,
+        "16": 0.698782855337933,
+        "160": 0.21019062556121762,
+        "181": 0.177269114902208,
+        "219": 0.10573065589142983,
+        "74": 0.5940180623048554
+      },
+      "csi_m_by_lead_minutes": {
+        "10": 0.5517353967489415,
+        "15": 0.47415803639174237,
+        "20": 0.4165245732741396,
+        "25": 0.36912527148597674,
+        "30": 0.33327098915258163,
+        "35": 0.30237986991772714,
+        "40": 0.276872313769071,
+        "45": 0.2563050972278164,
+        "5": 0.6696205177283486,
+        "50": 0.23808071757885493,
+        "55": 0.22303723520155538,
+        "60": 0.21004445313240402
+      },
+      "events_sha256": "99981d56ba9d6bced56e8ca1689c507ec1fcb7d752523c21fd87ffdae3413439",
+      "fold": 0,
+      "metric": "CSI-M",
+      "mse": 0.007164739706261405,
+      "n": 256,
+      "scale": "pilot",
+      "score": 0.34960500931841104,
+      "split": "test",
+      "sse_vil": 211039834751.0
+    },
+    "prediction_index_sha256": "e0858a57c79d9c26d92ead8183584bc291b31fbd70169828ce857584b4837646",
+    "score_py_sha256": "afd8af1fd70a6826907b9806eec43ed1681f314f8d15fb9e9a8cbee58af569fc",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 1476,
+    "source_sha256": {
+      "forecast.py": "cd13b9b1ef4b843a73bfc599b418ccd685898c5d5fc944a3fb135b0b0a22944f",
+      "run.sh": "810a0c2044c4365790b9801c0b867f327cf6779cbe1f0aa803e2bd2161633d9d"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 52.550405,
+        "cpus": 4,
+        "elapsed_s": 53.133,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 12.147248,
+        "cpus": 4,
+        "elapsed_s": 12.69,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "rain",
+    "train_dev_sha256": "08aabdf9103c5e984010959d3adde0ab997128bbfff6c5e92ec7356f2e6e9a65"
+  },
+  "speech": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "6fc3a7da86ee215e4c002665fd4da5faf5cdca6fb5225064f4207d41d2616bad",
+    "metrics": {
+      "different_recorded_sex": {
+        "n": 1514,
+        "si_sdri": 2.536008449060528
+      },
+      "improved_mixtures": 2171,
+      "input_si_sdr": 0.0005143136309089789,
+      "median_si_sdri": 1.0312956621076403,
+      "metric": "SI-SDRi (dB)",
+      "n": 3000,
+      "output_si_sdr": 1.4533412234843852,
+      "same_recorded_sex": {
+        "n": 1486,
+        "si_sdri": 0.3492354896923207
+      },
+      "score": 1.4528269098534763
+    },
+    "prediction_index_sha256": "db88cfec0c0f3874fc2bc382627403e5e1d82543a72955ba22f732ec85feda2f",
+    "score_py_sha256": "1a7e423579439e06d4bba67eba5aefafe68aa29589bc0553afe412be6f87da77",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 2678,
+    "source_sha256": {
+      "run.sh": "3fe3b7bf9bfa1bd14c2530d2bdb8568d8b10c2487a7b46fb9bcffba66c2fa1da",
+      "separate.py": "39da8453a465068896b6f355db8390cddce141c8eac67b7b996c847b6acbc1d0"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 76.398086,
+        "cpus": 4,
+        "elapsed_s": 77.27,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 23.180693,
+        "cpus": 4,
+        "elapsed_s": 23.904,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "speech"
+  },
+  "translation": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "2509ce126455ffaaf5b59c6229b302587b1e4abe503eb075b97a3384dd9910e8",
+    "metrics": {
+      "brevity_penalty": 0.9934520765902719,
+      "chrf": 50.698852729262825,
+      "chrf_signature": "nrefs:1|case:lc|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+      "exact": 178,
+      "hyp_len": 130300,
+      "matched": [
+        81538,
+        39589,
+        21218,
+        11784
+      ],
+      "metric": "BLEU",
+      "n": 6750,
+      "precisions": [
+        62.57712970069071,
+        32.04289761230271,
+        18.166095890410958,
+        10.70396947951676
+      ],
+      "ref_len": 131156,
+      "score": 24.82477913367127,
+      "signature": "nrefs:1|case:lc|eff:no|tok:none|smooth:none|version:2.5.1",
+      "total": [
+        130300,
+        123550,
+        116800,
+        110090
+      ]
+    },
+    "prediction_index_sha256": "1cee4d96e5574e17853a242c5b42e42da8289a78b81b73a914391fb15e612566",
+    "score_py_sha256": "8bb550c69ff9cb59c5600c2e1ac67ac29dad6d1695604cf5b2c0e5fd7c786b26",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 13288,
+    "source_sha256": {
+      "run.sh": "ed4c1a1ecad6564e241a14e1940965c3a1a959c60118ac2a29c8e49649e0abad",
+      "translate.cpp": "27f1ffef543030bf7e212219c9903a0db0c060c70fcf4d54bee070cd20e5b852"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 74.700048,
+        "cpus": 4,
+        "elapsed_s": 76.117,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 2.794882,
+        "cpus": 4,
+        "elapsed_s": 3.686,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "translation"
+  },
+  "vision": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "f7f9ddb8d205773a865a2837ce691189cf0b554d7756c65ec01ee646eae7f134",
+      "agent.py": "1f33c50599aeea947be5d54392f00edcab1c362eb0209013b642cf74fceb39f9",
+      "api.py": "bb3596a1bacb0f1f41f2a7686beada9b9c37130d193659a8605210b50cd4162f",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "1825bd36e6abb6f163e910cb4938850e5e1c5df8a759038f3e916cb88ebbba29",
+    "metrics": {
+      "captions": 5000,
+      "i2t_meanr": 301.216,
+      "i2t_medr": 94,
+      "i2t_r1": 4.0,
+      "i2t_r10": 20.4,
+      "i2t_r5": 12.3,
+      "images": 1000,
+      "metric": "mean_recall_pct",
+      "n": 6000,
+      "rsum": 70.52,
+      "score": 11.753333333333332,
+      "t2i_meanr": 175.6816,
+      "t2i_medr": 80,
+      "t2i_r1": 3.98,
+      "t2i_r10": 17.86,
+      "t2i_r5": 11.98
+    },
+    "prediction_index_sha256": "cf5673eb05b1519b7a0f4e6c67974fa1c434c40053fd2f77a8d4e61b685bad08",
+    "score_py_sha256": "a6b9eb560333475436dc0dbbc65003fc653dadb4effc79fb23e246513feb8967",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 2998,
+    "source_sha256": {
+      "retrieve.py": "89669f1c92fc721f2cdf087552d36748c89cb17a03f0677eebccac2a9b08c99c",
+      "run.sh": "33379ec1c4e4fecc573625d2fa2c855159cc5058b4e39e95eaeff9c1977ca25b"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 66.536612,
+        "cpus": 4,
+        "elapsed_s": 64.941,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 1.282552,
+        "cpus": 4,
+        "elapsed_s": 1.767,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "vision",
+    "train_dev_sha256": "0c7ae1bdb7fe17469cb584119116f81f6578c65a5eda9c67465878dec10d506c"
+  }
+}

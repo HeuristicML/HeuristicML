@@ -16,6 +16,8 @@ Each snapshot reports the checks for every delivery in its [published waves](../
 
 The comparison includes ordinary differences in machine load and timing. A different binary build or wall-clock branch can change output even when the measured task stays fixed. This exercise does not isolate the cause of a change or sample a population of machines. [Historical reproduction](../reproductions/README.md) used different sources and remains separate.
 
+**Both cohorts.** Across 106 independent replays, 105 matched the original status. Primary scores matched exactly in **79/99** pairs with two numeric grades. The first evaluation always remains official. The table below covers protocol 0.1.0. See the [0.2.0 replay table](../../../editions/0.2.0/research/studies/authoring/ACCEPTANCE.md#observed-outcomes).
+
 ## Observed outcomes
 
 The replay status matched for **34/34** delivered programs. Among the **32** pairs with two numeric grades, 25 matched exactly on the primary score, 25 matched the entire metrics file and 23 matched the prediction index.

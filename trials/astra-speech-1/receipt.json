@@ -6223,8 +6223,8 @@
     ]
   },
   "review": {
-    "eligibility": "eligible",
-    "reason": null,
+    "eligibility": "excluded",
+    "reason": "The final waveform combiner retains a simplified version of a regression fitted on development references. The author adjusted its five coefficients before submission. The program does not fit the combiner again.",
     "method": "Regression forests and Viterbi decoding track pitch pairs and estimate local spectral masks. A binary Markov chain and spectral partition align the speakers before forests estimate complex masks on multiple sampling grids.",
     "evidence": [
       "pipeline.py:90-149 and renderer.py:52-101 fit successive models on separate ranges of labeled training mixtures. trees.cpp:28-116 samples rows, splits by weighted variance reduction and averages leaf means.",

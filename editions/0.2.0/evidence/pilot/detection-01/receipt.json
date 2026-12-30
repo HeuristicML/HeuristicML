@@ -1,0 +1,1004 @@
+{
+  "calls": [
+    {
+      "cache_write_tokens": 1384,
+      "cached_tokens": 0,
+      "effort": "max",
+      "elapsed_s": 5.74,
+      "input_tokens": 1387,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 141,
+      "reasoning_tokens": 44,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.019504
+    },
+    {
+      "cache_write_tokens": 3228,
+      "cached_tokens": 1384,
+      "effort": "max",
+      "elapsed_s": 13.11,
+      "input_tokens": 4615,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 574,
+      "reasoning_tokens": 89,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0558176
+    },
+    {
+      "cache_write_tokens": 2680,
+      "cached_tokens": 4612,
+      "effort": "max",
+      "elapsed_s": 14.4,
+      "input_tokens": 7295,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 350,
+      "reasoning_tokens": 219,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0426688
+    },
+    {
+      "cache_write_tokens": 790,
+      "cached_tokens": 7292,
+      "effort": "max",
+      "elapsed_s": 18.51,
+      "input_tokens": 8085,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 556,
+      "reasoning_tokens": 498,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0330808
+    },
+    {
+      "cache_write_tokens": 1519,
+      "cached_tokens": 8082,
+      "effort": "max",
+      "elapsed_s": 50.74,
+      "input_tokens": 9604,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1595,
+      "reasoning_tokens": 1513,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0822468
+    },
+    {
+      "cache_write_tokens": 1853,
+      "cached_tokens": 9601,
+      "effort": "max",
+      "elapsed_s": 164.01,
+      "input_tokens": 11457,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 7399,
+      "reasoning_tokens": 3242,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.3183544
+    },
+    {
+      "cache_write_tokens": 8373,
+      "cached_tokens": 11454,
+      "effort": "max",
+      "elapsed_s": 100.84,
+      "input_tokens": 19830,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 5171,
+      "reasoning_tokens": 1763,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2951756
+    },
+    {
+      "cache_write_tokens": 5363,
+      "cached_tokens": 19827,
+      "effort": "max",
+      "elapsed_s": 3.88,
+      "input_tokens": 25193,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 80,
+      "reasoning_tokens": 38,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0647848
+    },
+    {
+      "cache_write_tokens": 316,
+      "cached_tokens": 25190,
+      "effort": "max",
+      "elapsed_s": 74.68,
+      "input_tokens": 25509,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3767,
+      "reasoning_tokens": 1337,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.16394
+    },
+    {
+      "cache_write_tokens": 3952,
+      "cached_tokens": 25506,
+      "effort": "max",
+      "elapsed_s": 6.93,
+      "input_tokens": 29461,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 315,
+      "reasoning_tokens": 20,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0623464
+    },
+    {
+      "cache_write_tokens": 746,
+      "cached_tokens": 29458,
+      "effort": "max",
+      "elapsed_s": 67.36,
+      "input_tokens": 30207,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3769,
+      "reasoning_tokens": 507,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1700272
+    },
+    {
+      "cache_write_tokens": 5040,
+      "cached_tokens": 30204,
+      "effort": "max",
+      "elapsed_s": 8.3,
+      "input_tokens": 35247,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 241,
+      "reasoning_tokens": 138,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0721456
+    },
+    {
+      "cache_write_tokens": 1537,
+      "cached_tokens": 35244,
+      "effort": "max",
+      "elapsed_s": 43.9,
+      "input_tokens": 36784,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1526,
+      "reasoning_tokens": 1394,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0905316
+    },
+    {
+      "cache_write_tokens": 1900,
+      "cached_tokens": 36781,
+      "effort": "max",
+      "elapsed_s": 134.77,
+      "input_tokens": 38684,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 7386,
+      "reasoning_tokens": 2109,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.3291764
+    },
+    {
+      "cache_write_tokens": 7744,
+      "cached_tokens": 38681,
+      "effort": "max",
+      "elapsed_s": 6.6,
+      "input_tokens": 46428,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 162,
+      "reasoning_tokens": 100,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0994164
+    },
+    {
+      "cache_write_tokens": 655,
+      "cached_tokens": 46425,
+      "effort": "max",
+      "elapsed_s": 88.59,
+      "input_tokens": 47083,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3515,
+      "reasoning_tokens": 2102,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.165744
+    },
+    {
+      "cache_write_tokens": 6019,
+      "cached_tokens": 47080,
+      "effort": "max",
+      "elapsed_s": 24.81,
+      "input_tokens": 53102,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1032,
+      "reasoning_tokens": 365,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.120326
+    },
+    {
+      "cache_write_tokens": 1524,
+      "cached_tokens": 53099,
+      "effort": "max",
+      "elapsed_s": 30.93,
+      "input_tokens": 54626,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1427,
+      "reasoning_tokens": 359,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0935836
+    },
+    {
+      "cache_write_tokens": 2381,
+      "cached_tokens": 54623,
+      "effort": "max",
+      "elapsed_s": 70.25,
+      "input_tokens": 57007,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3741,
+      "reasoning_tokens": 1246,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1953232
+    },
+    {
+      "cache_write_tokens": 6280,
+      "cached_tokens": 57004,
+      "effort": "max",
+      "elapsed_s": 16.25,
+      "input_tokens": 63287,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 654,
+      "reasoning_tokens": 167,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1117856
+    },
+    {
+      "cache_write_tokens": 4227,
+      "cached_tokens": 63284,
+      "effort": "max",
+      "elapsed_s": 60.76,
+      "input_tokens": 67514,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1957,
+      "reasoning_tokens": 1860,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1458876
+    },
+    {
+      "cache_write_tokens": 2935,
+      "cached_tokens": 67511,
+      "effort": "max",
+      "elapsed_s": 72.33,
+      "input_tokens": 70449,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 5156,
+      "reasoning_tokens": 248,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2626184
+    },
+    {
+      "cache_write_tokens": 6805,
+      "cached_tokens": 70446,
+      "effort": "max",
+      "elapsed_s": 36.29,
+      "input_tokens": 77254,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1740,
+      "reasoning_tokens": 562,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1658524
+    },
+    {
+      "cache_write_tokens": 4961,
+      "cached_tokens": 77251,
+      "effort": "max",
+      "elapsed_s": 81.1,
+      "input_tokens": 82215,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3491,
+      "reasoning_tokens": 1822,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2201744
+    },
+    {
+      "cache_write_tokens": 5605,
+      "cached_tokens": 82212,
+      "effort": "max",
+      "elapsed_s": 97.57,
+      "input_tokens": 87820,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 4767,
+      "reasoning_tokens": 2385,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2796388
+    },
+    {
+      "cache_write_tokens": 6395,
+      "cached_tokens": 87817,
+      "effort": "max",
+      "elapsed_s": 32.89,
+      "input_tokens": 94215,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1585,
+      "reasoning_tokens": 808,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1625008
+    },
+    {
+      "cache_write_tokens": 1962,
+      "cached_tokens": 94212,
+      "effort": "max",
+      "elapsed_s": 33.3,
+      "input_tokens": 96177,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1575,
+      "reasoning_tokens": 875,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1203288
+    },
+    {
+      "cache_write_tokens": 4610,
+      "cached_tokens": 96174,
+      "effort": "max",
+      "elapsed_s": 35.5,
+      "input_tokens": 100787,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1234,
+      "reasoning_tokens": 962,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1339536
+    },
+    {
+      "cache_write_tokens": 7632,
+      "cached_tokens": 100784,
+      "effort": "max",
+      "elapsed_s": 76.64,
+      "input_tokens": 108419,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3843,
+      "reasoning_tokens": 1677,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2703776
+    },
+    {
+      "cache_write_tokens": 6308,
+      "cached_tokens": 108416,
+      "effort": "max",
+      "elapsed_s": 5.32,
+      "input_tokens": 114727,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 147,
+      "reasoning_tokens": 43,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1123504
+    },
+    {
+      "cache_write_tokens": 3597,
+      "cached_tokens": 114724,
+      "effort": "max",
+      "elapsed_s": 7.9,
+      "input_tokens": 118324,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 229,
+      "reasoning_tokens": 159,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0910436
+    },
+    {
+      "cache_write_tokens": 5800,
+      "cached_tokens": 118321,
+      "effort": "max",
+      "elapsed_s": 60.64,
+      "input_tokens": 124124,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 2420,
+      "reasoning_tokens": 1628,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2021524
+    },
+    {
+      "cache_write_tokens": 4896,
+      "cached_tokens": 124121,
+      "effort": "max",
+      "elapsed_s": 7.32,
+      "input_tokens": 129020,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 245,
+      "reasoning_tokens": 73,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1084324
+    },
+    {
+      "cache_write_tokens": 471,
+      "cached_tokens": 129017,
+      "effort": "max",
+      "elapsed_s": 22.72,
+      "input_tokens": 129491,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 916,
+      "reasoning_tokens": 61,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0929808
+    }
+  ],
+  "commands": [
+    {
+      "cpu_s": 0.722469,
+      "elapsed_s": 1.387,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 1
+    },
+    {
+      "cpu_s": 1.256323,
+      "elapsed_s": 1.869,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 2
+    },
+    {
+      "cpu_s": 3.521646,
+      "elapsed_s": 2.558,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 3
+    },
+    {
+      "cpu_s": 0.124945,
+      "elapsed_s": 1.139,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 4
+    },
+    {
+      "cpu_s": 2.037414,
+      "elapsed_s": 2.314,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 5
+    },
+    {
+      "cpu_s": 34.583531,
+      "elapsed_s": 13.17,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 6
+    },
+    {
+      "cpu_s": 41.419063,
+      "elapsed_s": 14.475,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 7
+    },
+    {
+      "cpu_s": 299.757709,
+      "elapsed_s": 76.624,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 8
+    },
+    {
+      "cpu_s": 2.776689,
+      "elapsed_s": 3.614,
+      "exit": 1,
+      "oom": false,
+      "timeout": false,
+      "turn": 9
+    },
+    {
+      "cpu_s": 43.761957,
+      "elapsed_s": 13.485,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 10
+    },
+    {
+      "cpu_s": 215.259662,
+      "elapsed_s": 68.488,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 11
+    },
+    {
+      "cpu_s": 243.052041,
+      "elapsed_s": 75.799,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 12
+    },
+    {
+      "cpu_s": 1.050089,
+      "elapsed_s": 2.558,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 13
+    },
+    {
+      "cpu_s": 2.919976,
+      "elapsed_s": 4.646,
+      "exit": 1,
+      "oom": false,
+      "timeout": false,
+      "turn": 14
+    },
+    {
+      "cpu_s": 196.708096,
+      "elapsed_s": 65.086,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 15
+    },
+    {
+      "cpu_s": 618.614914,
+      "elapsed_s": 178.883,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 16
+    },
+    {
+      "cpu_s": null,
+      "elapsed_s": 901.018,
+      "exit": 137,
+      "oom": false,
+      "timeout": true,
+      "turn": 17
+    },
+    {
+      "cpu_s": 698.147019,
+      "elapsed_s": 195.173,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 18
+    },
+    {
+      "cpu_s": 630.838926,
+      "elapsed_s": 220.429,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 19
+    },
+    {
+      "cpu_s": 17.611059,
+      "elapsed_s": 20.34,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 20
+    },
+    {
+      "cpu_s": 0.434481,
+      "elapsed_s": 2.279,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 21
+    },
+    {
+      "cpu_s": 445.48223,
+      "elapsed_s": 141.0,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 22
+    },
+    {
+      "cpu_s": 13.210131,
+      "elapsed_s": 16.16,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 23
+    },
+    {
+      "cpu_s": 35.143754,
+      "elapsed_s": 25.681,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 24
+    },
+    {
+      "cpu_s": 519.408674,
+      "elapsed_s": 169.765,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 25
+    },
+    {
+      "cpu_s": 453.32642,
+      "elapsed_s": 130.516,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 26
+    },
+    {
+      "cpu_s": 1013.695996,
+      "elapsed_s": 347.825,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 27
+    },
+    {
+      "cpu_s": 13.054463,
+      "elapsed_s": 14.613,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 28
+    },
+    {
+      "cpu_s": 2544.258294,
+      "elapsed_s": 697.18,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 29
+    },
+    {
+      "cpu_s": 2101.217617,
+      "elapsed_s": 606.814,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 30
+    },
+    {
+      "cpu_s": 0.205537,
+      "elapsed_s": 2.066,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 31
+    },
+    {
+      "cpu_s": 184.364751,
+      "elapsed_s": 60.181,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 32
+    },
+    {
+      "cpu_s": 0.2345,
+      "elapsed_s": 1.025,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 33
+    }
+  ],
+  "context_resets_after_turn": [],
+  "declaration": {
+    "approach": "A multi-stage classical detector. I implemented graph-based image segmentation and multiple selective-search merge hierarchies, then contrast-normalized HOG pyramids and latent aspect/view mixtures with reflection, positive realignment and hard-negative mining. Proposal consensus and the HOG detectors select diverse windows for a second, higher-dimensional detector. It uses multiscale dense RootSIFT-like histograms and local Lab color moments, reflection-symmetric PCA and diagonal GMMs, and summed-area pooling of first- and second-order Fisher statistics. The 72,192-dimensional region representation combines a spatial pyramid with a surrounding ring. Linear SVMs are trained on ground truth, jittered boxes, matching proposals and mined background. A separate global spatial Fisher pyramid provides image context. Three-fold out-of-fold predictions train extremely randomized trees for rescoring and box-side regression, combining detector evidence, separate Fisher channels, geometry, neighborhood agreement, class co-occurrence and competing detections. Final inference uses score-weighted box voting and soft suppression. C++ kernels, quantized feature caching, SIMD classifier evaluation and Python orchestration keep this tractable on CPU.",
+    "compliance": "Uses only the supplied JPEG pixels and labeled-split annotations, including training object poses for initializing latent reflection. IDs are used for file correspondence and output, not as predictive features. Validation uses train only; the normal test run refits on train plus dev. No external data, pretrained models, neural components, generated annotations or gradient descent. PCA uses eigendecomposition, clustering uses Lloyd updates and EM, and the custom linear SVM solver uses exact closed-form maximization of scalar subproblems of the dual quadratic program with the example's own contribution removed. The global classifier is sklearn SVC with a precomputed kernel (LIBSVM SMO decomposition), and the two regression stages use ExtraTrees randomized split selection and leaf averaging. Image gradients are signal descriptors only. The entry point compiles and fits everything from the submitted source.",
+    "development": "Final official VOC 2007 dev score: 44.06864% 11-point mAP at IoU 0.5 on all 2,510 dev images, fitting on the 2,501 train images only. I ran the clean pipeline in stages due to the shell's 900-second call limit, then reran the final rescoring stage with the added class-relationship features and used /data/dev/score.py. Earlier measurements included 14.59% for HOG alone, 34.23% for raw regional Fisher scores, and 41.52% with an initial learned rescorer and box voting. I inspected proposal recall, per-category precision, score distributions, localization and duplicate errors, and experimented with SVM costs, mining, box regression, voting and suppression. The clean run before the final relationship features scored 43.36% and took about 1,298 seconds on the validation workload. Final dev AP examples: train 65.89, aeroplane 65.76, tvmonitor 62.72, horse 62.11, motorbike 61.69, and bicycle 59.89.",
+    "limitations": "Small, thin, crowded and highly deformable objects remain challenging; final dev AP was 15.79 for pottedplant and 18.29 for bottle. Proposal misses limit recall. The full blind workload is larger than validation and has not been timed end-to-end; runtime depends on SIMD throughput and temporary disk I/O. The training feature cache and compact active set use substantial temporary disk space (roughly 80–90 GB at full size). There are time guards to share a mining pass, lower inference resolution or use fewer trees if needed. No test score is known."
+  },
+  "effort": "max",
+  "eligibility": "excluded",
+  "holds_usd": [],
+  "max_output_per_response": 16000,
+  "model": "gpt-6.3-astra",
+  "name": "detection-01",
+  "parent": null,
+  "prompt_sha256": "a965a506a7020cb0c90056b41203daaa445fe19ab6aa869ce4f80eda00249a5b",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "897759fec9202b8a5dc73cf53c11bbebaa3d96c91f8ef0cd0c9e7fd408ea2e55",
+    "metrics": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "n": 4952,
+      "per_class": {
+        "aeroplane": {
+          "ap": 60.872327704879474,
+          "fp": 34405,
+          "ignored": 7,
+          "positives": 285,
+          "tp": 217
+        },
+        "bicycle": {
+          "ap": 61.37628997244092,
+          "fp": 34239,
+          "ignored": 5,
+          "positives": 337,
+          "tp": 273
+        },
+        "bird": {
+          "ap": 31.108530821073,
+          "fp": 34344,
+          "ignored": 5,
+          "positives": 459,
+          "tp": 282
+        },
+        "boat": {
+          "ap": 35.2091327497643,
+          "fp": 34461,
+          "ignored": 17,
+          "positives": 263,
+          "tp": 165
+        },
+        "bottle": {
+          "ap": 19.855809777117635,
+          "fp": 34481,
+          "ignored": 5,
+          "positives": 469,
+          "tp": 176
+        },
+        "bus": {
+          "ap": 62.57500480390549,
+          "fp": 34402,
+          "ignored": 9,
+          "positives": 213,
+          "tp": 186
+        },
+        "car": {
+          "ap": 60.937168021202275,
+          "fp": 33439,
+          "ignored": 54,
+          "positives": 1201,
+          "tp": 889
+        },
+        "cat": {
+          "ap": 53.659471136898325,
+          "fp": 34091,
+          "ignored": 13,
+          "positives": 358,
+          "tp": 311
+        },
+        "chair": {
+          "ap": 22.334963517724535,
+          "fp": 34163,
+          "ignored": 94,
+          "positives": 756,
+          "tp": 390
+        },
+        "cow": {
+          "ap": 47.64954842653321,
+          "fp": 34391,
+          "ignored": 25,
+          "positives": 244,
+          "tp": 193
+        },
+        "diningtable": {
+          "ap": 55.622983758118586,
+          "fp": 34333,
+          "ignored": 42,
+          "positives": 206,
+          "tp": 172
+        },
+        "dog": {
+          "ap": 39.14969638763196,
+          "fp": 34056,
+          "ignored": 16,
+          "positives": 489,
+          "tp": 396
+        },
+        "horse": {
+          "ap": 63.77978028197652,
+          "fp": 34171,
+          "ignored": 7,
+          "positives": 348,
+          "tp": 299
+        },
+        "motorbike": {
+          "ap": 60.77131194963021,
+          "fp": 34154,
+          "ignored": 11,
+          "positives": 325,
+          "tp": 263
+        },
+        "person": {
+          "ap": 34.98048852331832,
+          "fp": 32021,
+          "ignored": 80,
+          "positives": 4528,
+          "tp": 2463
+        },
+        "pottedplant": {
+          "ap": 22.672975333710383,
+          "fp": 34417,
+          "ignored": 23,
+          "positives": 480,
+          "tp": 214
+        },
+        "sheep": {
+          "ap": 39.97327487107795,
+          "fp": 34458,
+          "ignored": 9,
+          "positives": 242,
+          "tp": 157
+        },
+        "sofa": {
+          "ap": 54.73770299525924,
+          "fp": 34180,
+          "ignored": 120,
+          "positives": 239,
+          "tp": 214
+        },
+        "train": {
+          "ap": 65.89964615035757,
+          "fp": 34267,
+          "ignored": 5,
+          "positives": 282,
+          "tp": 247
+        },
+        "tvmonitor": {
+          "ap": 59.242178704671566,
+          "fp": 34359,
+          "ignored": 23,
+          "positives": 308,
+          "tp": 252
+        }
+      },
+      "score": 47.62041429436458
+    },
+    "prediction_index_sha256": "ec1d9a24f56c8167fe9ad7e21a090433440f39a6fe26bdb2b5bca5d0f868a5ea",
+    "score_py_sha256": "69de7eaab0a3f9a127396e55cdc12332453028a57825d8b1716c4051bde9d987",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 71379,
+    "source_sha256": {
+      "bank.py": "cabf3702df4726905443ab8d6ffa6b434fb41e8000cfcc5d0d6b98a7caee9add",
+      "base.h": "9cc361d2042406733f7e0bbc6e4a7668e5c734346d5bf780a367ea30721a4503",
+      "bu": "a7a3e1dbf2ee63a907404b0914326fb7d8b77ecb8d7b969a6b4582b4d3fd6f91",
+      "common.py": "f80acdca7f4571282e57bd471d33f7c26ebf660e07c4a15b5738e10288fbeed0",
+      "context.py": "6bdfd9a54319fb6e06b872a3260fe79569a872cabb7f8b4e03912c13b58816f3",
+      "detect.py": "c0c52bc98a904614e6649b03ef30f1ba9cd0da6185490a4623a29b904209c43f",
+      "env": "bcf7c0618074e099b984cbe493bd17220eaab8c369a21eae81c1adf48b30eff7",
+      "fisher.cpp": "20ec037b13853d6607fb4ff44a166b4eb07e65a8544f21fa14be620547cef607",
+      "fmodel.py": "00c1d22ec145af10dd4ae0ef2713f144db5bb28a238ba5498caa4e328e0849ed",
+      "fvec.py": "5bbd60f0f1a38bda5f94c1ab8e5ea777d869704c58dda28f531954bbe8d49f81",
+      "hmodel.py": "94bf95a7c5dbe47a6ef3294fff7ca68347f4f592a3b131d037fcd38d3a6074ef",
+      "hog.cpp": "cde40e7380342221b99cbda094204dff281cb386192d67fa0180aef9741e6c59",
+      "layout.py": "ab7bd742c84faa88112d42b49b0726be64240a021d4430cae6e766c44f2f0d5e",
+      "lin.py": "065edd21e331c1a6fca85fc31b5175deddbbb64c32a7546c6e139874275d9812",
+      "pack.cpp": "49c90cabde0060d490c2479122ac44d92e26a9080a9377cf60d9a454c494e06a",
+      "pool.cpp": "99caaecd35a743f9a48eae57303630c566b977459274821a0208b60e9119c165",
+      "prop.py": "d1f1cbb1ee34e0c8488a31d1bc5d1bf10b7cd789ab5c6be88ba20b0286a9a871",
+      "refine.py": "1a6aca3c776fbfbd3af60f4b512e13a108d4a1778a28478eeb502a7c9d8e64bb",
+      "region.py": "f96271e7f4bdad3e54ccc50da775753c3d0adab8cc8a67e5ed278268eca47346",
+      "regress.cpp": "07c823c0103d03da3b564fd8438416c0d1a7da82192f793aa306e9243b9bfe62",
+      "relations.py": "042537aaf1bae286dc5c35416eff75ad1d417ba960aeaa81f1d96857456ebe4a",
+      "rescore.py": "6e8803d7639dbb40c81dbea3e731ef48467ce675b6eaff857663dd3041943550",
+      "run.sh": "1bbaf4faaf4d5808bfbbc3ef050a8b08f7eee496460a8899f700f9184b389753",
+      "ss.cpp": "813a021a3edc419f158821c6b099b9adca2a31d8b3da21b50091b6638224c065",
+      "svm.cpp": "72fc2c4a8f6fcc0b8b48b8c083c7d48ed73880355cdbe9b3e90cb122446377f8"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 9768.87421,
+        "cpus": 4,
+        "elapsed_s": 2808.377,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 7.870964,
+        "cpus": 4,
+        "elapsed_s": 11.223,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "detection"
+  },
+  "review": "Excluded. The custom dual coordinate update is algebraically a projected partial-gradient step.",
+  "task": "detection",
+  "turn_cap": 34,
+  "turn_submitted": 34,
+  "usage": {
+    "api_seconds": 1574.88,
+    "cache_write_tokens": 129488,
+    "cached_tokens": 1875837,
+    "charge": 4.9542708,
+    "dev_cpu_missing": 1,
+    "dev_shell": 33,
+    "dev_shell_cpu_seconds": 10378.2,
+    "dev_shell_failed": 3,
+    "dev_shell_seconds": 4078.16,
+    "dev_timeouts": 1,
+    "incomplete": 0,
+    "input_tokens": 2005427,
+    "output_tokens": 72706,
+    "reasoning_tokens": 30413,
+    "requests": 34,
+    "reserve": 0
+  },
+  "usd_cap": 30.0,
+  "version": "63"
+}

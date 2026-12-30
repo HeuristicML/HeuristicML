@@ -1,0 +1,147 @@
+{
+  "metric": "VOC2007 mAP@0.5 (%)",
+  "n": 4952,
+  "per_class": {
+    "aeroplane": {
+      "ap": 4.731707807074816,
+      "positives": 285,
+      "tp": 97,
+      "fp": 303444,
+      "ignored": 12
+    },
+    "bicycle": {
+      "ap": 0.8286042068975913,
+      "positives": 337,
+      "tp": 238,
+      "fp": 335332,
+      "ignored": 13
+    },
+    "bird": {
+      "ap": 1.8898246170151085,
+      "positives": 459,
+      "tp": 301,
+      "fp": 365040,
+      "ignored": 8
+    },
+    "boat": {
+      "ap": 0.09447902997935059,
+      "positives": 263,
+      "tp": 102,
+      "fp": 364070,
+      "ignored": 17
+    },
+    "bottle": {
+      "ap": 0.387619611059047,
+      "positives": 469,
+      "tp": 109,
+      "fp": 258376,
+      "ignored": 7
+    },
+    "bus": {
+      "ap": 0.5593010525513097,
+      "positives": 213,
+      "tp": 103,
+      "fp": 232018,
+      "ignored": 9
+    },
+    "car": {
+      "ap": 3.9108721987386,
+      "positives": 1201,
+      "tp": 666,
+      "fp": 387267,
+      "ignored": 58
+    },
+    "cat": {
+      "ap": 0.5459609589206372,
+      "positives": 358,
+      "tp": 124,
+      "fp": 389041,
+      "ignored": 8
+    },
+    "chair": {
+      "ap": 0.19103515742612692,
+      "positives": 756,
+      "tp": 354,
+      "fp": 384579,
+      "ignored": 192
+    },
+    "cow": {
+      "ap": 3.148389556958671,
+      "positives": 244,
+      "tp": 171,
+      "fp": 283825,
+      "ignored": 28
+    },
+    "diningtable": {
+      "ap": 0.0024892960270835405,
+      "positives": 206,
+      "tp": 9,
+      "fp": 274127,
+      "ignored": 2
+    },
+    "dog": {
+      "ap": 0.8204725318392867,
+      "positives": 489,
+      "tp": 194,
+      "fp": 361947,
+      "ignored": 12
+    },
+    "horse": {
+      "ap": 9.775773114957435,
+      "positives": 348,
+      "tp": 201,
+      "fp": 348958,
+      "ignored": 28
+    },
+    "motorbike": {
+      "ap": 0.11656598997912372,
+      "positives": 325,
+      "tp": 118,
+      "fp": 395081,
+      "ignored": 7
+    },
+    "person": {
+      "ap": 4.137466539217878,
+      "positives": 4528,
+      "tp": 2432,
+      "fp": 272042,
+      "ignored": 106
+    },
+    "pottedplant": {
+      "ap": 0.12202837206134626,
+      "positives": 480,
+      "tp": 220,
+      "fp": 382271,
+      "ignored": 39
+    },
+    "sheep": {
+      "ap": 0.7760912543949167,
+      "positives": 242,
+      "tp": 145,
+      "fp": 283119,
+      "ignored": 23
+    },
+    "sofa": {
+      "ap": 0.16977672283547737,
+      "positives": 239,
+      "tp": 58,
+      "fp": 347412,
+      "ignored": 52
+    },
+    "train": {
+      "ap": 0.6868217313948631,
+      "positives": 282,
+      "tp": 102,
+      "fp": 329125,
+      "ignored": 4
+    },
+    "tvmonitor": {
+      "ap": 5.701132143324509,
+      "positives": 308,
+      "tp": 254,
+      "fp": 355985,
+      "ignored": 34
+    }
+  },
+  "score": 1.9298205946326585
+}

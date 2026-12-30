@@ -1,0 +1,170 @@
+{
+  "run": "A0",
+  "program": "81ed40b4723262cc700355e61a8aee9afb3cf81b20b8b44d1315aaf1848df8a5",
+  "training": "e87fb1be478b55388525982e81588d4da55032ccae4d413a67222dd8070c73f8",
+  "seed": 0,
+  "batch_size": 2,
+  "dev_windows": 32,
+  "modes": {
+    "inference_construction": {
+      "61": {
+        "max_abs_cut_delta": 0.013,
+        "changed_cuts": 15,
+        "delta": {
+          "mean": {
+            "score": 5.687365326634275e-06,
+            "mse": -1.386777468033451e-09
+          },
+          "half": {
+            "score": -2.8108790123271277e-07,
+            "mse": -1.616005862112302e-09
+          },
+          "rule": {
+            "score": 6.239488470338728e-08,
+            "mse": -2.7119022739247045e-09
+          },
+          "calibrated": {
+            "score": -1.0898848262219651e-06,
+            "mse": 1.69369907800955e-07
+          },
+          "frozen": {
+            "score": -1.9408438345358547e-06,
+            "mse": 3.265173793322307e-08
+          }
+        }
+      },
+      "65": {
+        "max_abs_cut_delta": 0.009,
+        "changed_cuts": 16,
+        "delta": {
+          "mean": {
+            "score": -9.621990900710031e-07,
+            "mse": 7.05121751005261e-09
+          },
+          "half": {
+            "score": -2.95122718058094e-06,
+            "mse": 9.72292333537711e-09
+          },
+          "rule": {
+            "score": -6.270592998680602e-06,
+            "mse": -7.946946477613293e-10
+          },
+          "calibrated": {
+            "score": -6.99392947239863e-06,
+            "mse": -9.003281975263067e-07
+          },
+          "frozen": {
+            "score": -9.395368322895337e-06,
+            "mse": 2.15319880189635e-08
+          }
+        }
+      },
+      "87": {
+        "max_abs_cut_delta": 0.01,
+        "changed_cuts": 23,
+        "delta": {
+          "mean": {
+            "score": 1.3424664350725202e-05,
+            "mse": -6.5574530293613376e-09
+          },
+          "half": {
+            "score": 3.5820195187774573e-07,
+            "mse": -7.875244700285278e-09
+          },
+          "rule": {
+            "score": -1.711896189804385e-07,
+            "mse": -3.160309950366036e-09
+          },
+          "calibrated": {
+            "score": -1.8148761018466075e-06,
+            "mse": 1.481961570482318e-07
+          },
+          "frozen": {
+            "score": -1.3428047841324009e-05,
+            "mse": 4.64116883492835e-08
+          }
+        }
+      }
+    },
+    "ordinary_construction": {
+      "61": {
+        "max_abs_cut_delta": 0.0,
+        "changed_cuts": 0,
+        "delta": {
+          "mean": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "half": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "rule": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "calibrated": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "frozen": {
+            "score": 0.0,
+            "mse": 0.0
+          }
+        }
+      },
+      "65": {
+        "max_abs_cut_delta": 0.0,
+        "changed_cuts": 0,
+        "delta": {
+          "mean": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "half": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "rule": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "calibrated": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "frozen": {
+            "score": 0.0,
+            "mse": 0.0
+          }
+        }
+      },
+      "87": {
+        "max_abs_cut_delta": 0.0,
+        "changed_cuts": 0,
+        "delta": {
+          "mean": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "half": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "rule": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "calibrated": {
+            "score": 0.0,
+            "mse": 0.0
+          },
+          "frozen": {
+            "score": 0.0,
+            "mse": 0.0
+          }
+        }
+      }
+    }
+  }
+}

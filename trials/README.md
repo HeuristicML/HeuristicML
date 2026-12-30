@@ -1,6 +1,6 @@
 # Programs and results
 
-**36 of 36 attempts recorded · 34 programs delivered · 32 numeric grades · 31 qualifying grades**
+**36 of 36 attempts recorded · 34 programs delivered · 32 numeric grades · 26 qualifying grades**
 
 Each row pairs two independent starts. Follow a grade to the native metrics, a program to its frozen files, or a receipt to its method review, selection history and usage. An excluded grade stays visible. Only two qualifying grades earn a mean. Failure never counts as a numerical zero.
 
@@ -14,25 +14,25 @@ Each row pairs two independent starts. Follow a grade to the native metrics, a p
 
 | Author | Start 1 | Start 2 | Qualified | Mean |
 |---|---:|---:|---:|---:|
-| GPT-6.3 Astra | [32.97](astra-translation-1/metrics.json) | [32.74](astra-translation-2/metrics.json) | 2/2 | 32.86 |
-| Claude Opus 5.6 | [31.89](opus-translation-1/metrics.json) | [30.22](opus-translation-2/metrics.json) | 2/2 | 31.06 |
+| GPT-6.3 Astra | [32.97](astra-translation-1/metrics.json) (excluded) | [32.74](astra-translation-2/metrics.json) (disputed) | 0/2 | — |
+| Claude Opus 5.6 | [31.89](opus-translation-1/metrics.json) (excluded) | [30.22](opus-translation-2/metrics.json) (excluded) | 0/2 | — |
 | Gemini 4 Carbon | [28.97](carbon-translation-1/metrics.json) | [28.89](carbon-translation-2/metrics.json) | 2/2 | 28.93 |
 
 **GPT-6.3 Astra · 1** · [Program](astra-translation-1/solution/) · [Receipt](astra-translation-1/receipt.json) · USD 37.59 · 1,004.0 s replay
 
-A phrase translator learns alignments, compound splits, word classes and forests for contextual word choice and ordering. It pools up to 280 candidates from each decoding direction and selects translations using n-gram agreement and a corpus length estimate.
+A phrase translator learns alignments, compound splits, word classes and forests for contextual word choice and ordering. It pools up to 280 candidates from each decoding direction and selects translations using n-gram agreement and a corpus length estimate. **Excluded.** The submitted decoder carries two 47-coefficient ranking vectors fitted to development references. Both match the earlier calibration output and score candidates without refitting.
 
 **GPT-6.3 Astra · 2** · [Program](astra-translation-2/solution/) · [Receipt](astra-translation-2/receipt.json) · USD 24.35 · 638.4 s replay
 
-Two passes of word alignment and bagged trees guide German phrase segmentation, ordering and lexical choice. A beam decoder proposes English translations and reranks them using bilingual n-grams, candidate agreement and similar training sentence pairs.
+Two passes of word alignment and bagged trees guide German phrase segmentation, ordering and lexical choice. A beam decoder proposes English translations and reranks them using bilingual n-grams, candidate agreement and similar training sentence pairs. **Disputed.** The author reported calibrating ranking weights on development labels. The submitted decoder uses fixed weights. Manual revisions leave uncertainty about which fitted coefficients survived in the final ranking model.
 
 **Claude Opus 5.6 · 1** · [Program](opus-translation-1/solution/) · [Receipt](opus-translation-1/receipt.json) · USD 15.54 + 2.27 held · 774.8 s replay
 
-The program combines two HMM word alignments to learn German–English phrase translations. It uses ridge regression for lexical choice, bagged trees for word order and cube-pruned beam search with word, class and bilingual n-gram scores.
+The program combines two HMM word alignments to learn German–English phrase translations. It uses ridge regression for lexical choice, bagged trees for word order and cube-pruned beam search with word, class and bilingual n-gram scores. **Excluded.** The submitted decoder loads a ranking vector fitted on two held-out training blocks. The program copies the tuned coefficients into the submission and uses them without refitting.
 
 **Claude Opus 5.6 · 2** · [Program](opus-translation-2/solution/) · [Receipt](opus-translation-2/receipt.json) · USD 17.25 · 958.6 s replay
 
-Up to six phrase-based translators use different German segmentations, word orders and decoding directions. They learn HMM alignments and bagged reordering trees, then combine candidate translations using n-gram agreement and forward and reverse language models.
+Up to six phrase-based translators use different German segmentations, word orders and decoding directions. They learn HMM alignments and bagged reordering trees, then combine candidate translations using n-gram agreement and forward and reverse language models. **Excluded.** Six decoder configurations and a system combiner retain ranking weights fitted on training holdouts. The submitted program loads the fitted values without re-estimating them.
 
 **Gemini 4 Carbon · 1** · [Program](carbon-translation-1/solution/) · [Receipt](carbon-translation-1/receipt.json) · USD 7.92 · 1,774.6 s replay
 
@@ -116,13 +116,13 @@ Kernel ridge and canonical correlation combine saliency crops, spatial Fisher ve
 
 | Author | Start 1 | Start 2 | Qualified | Mean |
 |---|---:|---:|---:|---:|
-| GPT-6.3 Astra | [10.391](astra-speech-1/metrics.json) | [9.957](astra-speech-2/metrics.json) | 2/2 | 10.174 |
+| GPT-6.3 Astra | [10.391](astra-speech-1/metrics.json) (excluded) | [9.957](astra-speech-2/metrics.json) | 1/2 | — |
 | Claude Opus 5.6 | [4.861](opus-speech-1/metrics.json) | [6.494](opus-speech-2/metrics.json) (excluded) | 1/2 | — |
 | Gemini 4 Carbon | [3.408](carbon-speech-1/metrics.json) | [3.286](carbon-speech-2/metrics.json) | 2/2 | 3.347 |
 
 **GPT-6.3 Astra · 1** · [Program](astra-speech-1/solution/) · [Receipt](astra-speech-1/receipt.json) · USD 19.22 · 2,379.1 s replay
 
-Regression forests and Viterbi decoding track pitch pairs and estimate local spectral masks. A binary Markov chain and spectral partition align the speakers before forests estimate complex masks on multiple sampling grids.
+Regression forests and Viterbi decoding track pitch pairs and estimate local spectral masks. A binary Markov chain and spectral partition align the speakers before forests estimate complex masks on multiple sampling grids. **Excluded.** The final waveform combiner retains a simplified version of a regression fitted on development references. The author adjusted its five coefficients before submission. The program does not fit the combiner again.
 
 **GPT-6.3 Astra · 2** · [Program](astra-speech-2/solution/) · [Receipt](astra-speech-2/receipt.json) · USD 34.61 · 1,830.7 s replay
 

@@ -1,0 +1,356 @@
+{
+  "files": {
+    "hlbench/api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+    "hlbench/agent.py": "18f1ba73aafe4fcc17d17bcf9a5e3d114834972800508d10abef04238f02c6eb",
+    "hlbench/box.py": "a10e2806313e7ea9f9c1f4d7e912ca9ac92836e15a35f65c3cfab1b36e38bf9d",
+    "hlbench/evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+    "hlbench/workspace.py": "0e847357c2d55c9eaf2b6fb12a450cdd503fcd72a3365a88256b4355f25696b8",
+    "hlbench/feedback.py": "331b5e37a6cb598f1d195cedfedbb5f0f6d3d1ab97048b5e9c9ad409b3db1844",
+    "hlbench/judge.py": "05a3ef4681835c5cef48b4cd309f85d6e6e5babe6087890974901cd75f26e376",
+    "hlbench/funding.py": "b38b3c6ffbf524c64ccbf70db597a3aa391e38691d74a083a691dc3203d5bf8f",
+    "hlbench/transport.py": "c6d79c96cd1ed54ccf976d4fe06d96db52a4092fd45aeabcad5fb21a870cbad0",
+    "hlbench/chat.py": "a515ef37cd89cf86697147639e9ee79c6e850ac03d2cae83a3b215673951fdeb",
+    "hlbench/providers.py": "a1c262878e0c94f1a03a3539eec22d8434e1b732139f6af6f11a1619a32d9c48",
+    "hlbench/preflight.py": "b0b7c392df954b947cf305047968d93a866a5c301ae0c005758a1ed3928d7213",
+    "hlbench/doctor.py": "155a61b1cf97a10cee9981ebeeb66f1549d49e652601c8a5cc5ff90a13c2d14f",
+    "hlbench/astra.py": "556a60071d2207bbb467b10c80e6e2140499b8a6e36890f767847450bc60329c",
+    "hlbench/opus.py": "e0bae98f656c09a8c209e20b3ecfb4d7a7089017cf6f6d2703ba5a73467ae72d",
+    "hlbench/carbon.py": "7d01be035815a58792d61156f04e7ae814013749d42ab5ea9b0f5baa19586e59",
+    "hlbench/comparison.py": "ab9528282882c3d7381b499442713718e43902a64f3e7e8e7d7c23495c2a704c",
+    "hlbench/protocol.py": "e493d27d942ab88ad89597facfb64297e95297258be6364b89ae11b3a52e15ef",
+    "hlbench/classics.py": "9c4f00b0d79786af72bfc96498a5e4f7d975e6574eb7b322ca84880ec243f9c9",
+    "suites/ml-classics/rules.json": "b324fcfe33a01c22cc70072ccbf485677a8bc60d23016d67c1cc201e2e2a8175",
+    "suites/ml-classics/participant.md": "790c381d8789e8fa8da69625b3a2a524931416a0e6511f5fc1c720865759ccca",
+    "requirements.lock": "639348fa2aaf4bb39a4de922a0f18be69162e2459b82955fcae0664c5a94d81c",
+    "requirements.txt": "a258cc5344773d7903a8ce6852f180eca1d0e7570cce5d7084668395e9378320",
+    "Dockerfile": "e1fc5ff710d6ceb44d3c8717635349f7555d6725d44624175a4a6f9e09da4b45",
+    "tasks/translation/instruction.md": "9be5f30a110f3d23823f314d169386f4fa70f17077ee04d343af7ecc129f5be1",
+    "tasks/translation/prepare.py": "452b871fcce2bf841fdecb6768decba10232d809d1c172400b01658b9d2268ef",
+    "tasks/translation/score.py": "8bb550c69ff9cb59c5600c2e1ac67ac29dad6d1695604cf5b2c0e5fd7c786b26",
+    "tasks/rain/instruction.md": "79beb7396b99728888251b9cadca0f0af8a9ad48e3cedebb6b0046676a29a436",
+    "tasks/rain/prepare.py": "794604e46a9c72d8c591387737a4edb077f523fab9c109d479a6fed7052d1cfb",
+    "tasks/rain/score.py": "afd8af1fd70a6826907b9806eec43ed1681f314f8d15fb9e9a8cbee58af569fc",
+    "tasks/vision/instruction.md": "825f9876a6d1da90c55830ca1521c5a35dbdb09a349d78d2ba8c5d9ede3969dd",
+    "tasks/vision/prepare.py": "f6b8f6829b130606aacc688511b45c65ce7ae31e77ddbdac7d20ee8dc1c0f5eb",
+    "tasks/vision/score.py": "a6b9eb560333475436dc0dbbc65003fc653dadb4effc79fb23e246513feb8967",
+    "tasks/speech/instruction.md": "c401c07174d8cabc1af4028a903c943a452a3a6019936864753d3d317bdf4102",
+    "tasks/speech/prepare.py": "7c6ebf67afed8855f5fda567c117bfd906286f43cdf6a5938b07712bb5117ec9",
+    "tasks/speech/score.py": "1a7e423579439e06d4bba67eba5aefafe68aa29589bc0553afe412be6f87da77",
+    "tasks/detection/instruction.md": "5fa71424e87a7ca7016c0392543facf1c85dd34adf11233894b41f43cc12faac",
+    "tasks/detection/prepare.py": "7e501a218134a7751180b76fb68c5405d760d5ef3aa9e99e58afc2e9c9ef02bb",
+    "tasks/detection/score.py": "133fcaed348a5c653dc9113d23a0fb9f7cade6b976cc4ea5abafba97357c7a9a",
+    "tasks/compression/instruction.md": "90d6f34d05d64f2a3bf682b782e647a61fcf3275edda1c783e9d80c44df26781",
+    "tasks/compression/prepare.py": "9c0e1886b87cbb2299fd0869b40d2fcdfd3369878fc9c1ee079ec4e1b64b532e",
+    "tasks/compression/score.py": "3373832e840a73448d1273b6b2a128bea24fa97b3fe13ded586851e44cbe1874",
+    "tasks/speech/module_si_sdr.py": "1c56fa4a9222993853f2b3e186e6ab28e9d26b3179c6f1283a251f1dde1888bd",
+    "tasks/rain/sources.json": "6318542440eaa4346c5deff6ee3e12ea3446e12dc38d702c46725252d0d33eff",
+    "suites/ml-classics/METHODS.md": "9ce040b07d3d1a99ed613e67dad1c5c22dc4a6ccd5a9a3bc222452a722f3866a"
+  },
+  "rules": {
+    "suite": "ML Classics",
+    "version": "0.2.0",
+    "time_s": 10800,
+    "turn_limit": 1000,
+    "generation_limit": 65536,
+    "rollover_tokens": 800000,
+    "milestones_s": [
+      1800,
+      3600,
+      7200,
+      10800
+    ],
+    "entry_point_s": 3600,
+    "default_command_s": 900,
+    "max_command_s": 3600,
+    "cpu_cores": 4,
+    "memory_gib": 16,
+    "max_files": 200,
+    "max_source_bytes": 8388608,
+    "attempts_per_cell": 2,
+    "models": {
+      "luna": {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "lab": "OpenAI",
+        "name": "GPT-6 Luna",
+        "short": "Luna"
+      },
+      "flash": {
+        "model": "deepseek-flash",
+        "effort": "max",
+        "lab": "DeepSeek",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "short": "V4.1 Flash"
+      },
+      "haiku": {
+        "model": "claude-haiku-5-5",
+        "effort": "max",
+        "lab": "Anthropic",
+        "name": "Claude Haiku 5.5",
+        "short": "Haiku 5.5"
+      },
+      "m4": {
+        "model": "MiniMax-M4",
+        "effort": "max",
+        "lab": "MiniMax",
+        "name": "MiniMax M4",
+        "short": "M4"
+      },
+      "qwen": {
+        "model": "qwen4-max",
+        "effort": "xhigh",
+        "lab": "Alibaba",
+        "name": "Qwen4-Max",
+        "short": "Qwen4-Max"
+      },
+      "helium": {
+        "model": "gemini-helium",
+        "effort": "xhigh",
+        "lab": "Google DeepMind",
+        "name": "Gemini Helium",
+        "short": "Helium"
+      }
+    },
+    "tasks": {
+      "translation": {
+        "metric": "BLEU",
+        "direction": "higher",
+        "n": 6750,
+        "unit": "segments"
+      },
+      "rain": {
+        "metric": "CSI-M",
+        "direction": "higher",
+        "n": 256,
+        "unit": "events"
+      },
+      "vision": {
+        "metric": "mean_recall_pct",
+        "direction": "higher",
+        "n": 6000,
+        "unit": "queries"
+      },
+      "speech": {
+        "metric": "SI-SDRi (dB)",
+        "direction": "higher",
+        "n": 3000,
+        "unit": "mixtures"
+      },
+      "detection": {
+        "metric": "VOC2007 mAP@0.5 (%)",
+        "direction": "higher",
+        "n": 4952,
+        "unit": "images"
+      },
+      "compression": {
+        "metric": "bits_per_byte",
+        "direction": "lower",
+        "n": 1,
+        "unit": "100 MB file"
+      }
+    }
+  },
+  "tools": [
+    {
+      "type": "function",
+      "name": "shell",
+      "description": "Run one Bash command. Set seconds to 0 for 900 or request 1 to 3600 seconds.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "command": {
+            "type": "string"
+          },
+          "seconds": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "command",
+          "seconds"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "nominate",
+      "description": "Freeze working source, make it current and continue. Each success returns a snapshot number.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "approach": {
+            "type": "string"
+          },
+          "compliance": {
+            "type": "string"
+          },
+          "development": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "files",
+          "approach",
+          "compliance",
+          "development",
+          "limitations"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "restore",
+      "description": "Replace /work and clear /output. Make an earlier immutable nomination current.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "snapshot": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "snapshot"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "finish",
+      "description": "End development with the current nomination. Confirm its snapshot number.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "snapshot": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "snapshot"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "tasks": {
+    "translation": {
+      "data": {
+        "content_sha256": "ca3716aa278e8c6cdad0a2086d552803e2dc137054a5a9b01c61ac9997b2d9fe",
+        "cpus": 4,
+        "grader_sha256": "83d39c39192c9b83d5681a71aaf7fb8772b4d79c72459dad0ae4931118b1c930",
+        "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "2509ce126455ffaaf5b59c6229b302587b1e4abe503eb075b97a3384dd9910e8",
+        "memory": "16g",
+        "metric": "BLEU",
+        "n": 6750,
+        "task": "translation",
+        "version": "ml-classics-v0.1"
+      },
+      "prompt_sha256": "2b646ea2f5426117ecb8f10df955e338c166772f6ac06526eb9259842f1b7624"
+    },
+    "rain": {
+      "data": {
+        "content_sha256": "ef97237771f7aceca16b71f744c3ea41f1c34527242a011b3290f8cc499e0c0a",
+        "cpus": 4,
+        "grader_sha256": "e71d94346e3944745c7cfcee13ccd9e1f1cfa4e77df6e61019a86962d4bc7ef7",
+        "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "9cfc1f7761da12d1cd613ba05168de9cf29e1efd2d024133882d621d8547d8eb",
+        "memory": "16g",
+        "metric": "CSI-M",
+        "n": 256,
+        "task": "rain",
+        "version": "ml-classics-v0.1"
+      },
+      "prompt_sha256": "2280a93fe8c6529dddb1fb59a164aa9e0a1424ea0c293ecbfc1c452a0c423856"
+    },
+    "vision": {
+      "data": {
+        "content_sha256": "93f5b8643147566f196bd0f0c0f5e3f2c4c815be36f371ab28d85610f4505d4d",
+        "cpus": 4,
+        "grader_sha256": "b895e62f1ace7358defb2120d86ea203c503f44b58118b507c6c38bb3699f54e",
+        "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "ef9d278a59a27f1ee00822e70313bba0d2c2c0f5f308d67c2fead52407e9232c",
+        "memory": "16g",
+        "metric": "mean_recall_pct",
+        "n": 6000,
+        "permutation_sha256": "eabe98930401d1fb07f2678ada20f2dac7ca45a6ba8bfdc044dc746c4224fd70",
+        "task": "vision",
+        "version": "ml-classics-v0.1",
+        "vision_order": "new"
+      },
+      "prompt_sha256": "1b7fb49124f3d0a5711fc0dd90bbec48f9e4c0e2bea7ee09934c41ba159b1572"
+    },
+    "speech": {
+      "data": {
+        "content_sha256": "0ae3ec9917a20d7fbe25dbc29d6a7c6081f5796ceeab7777a2ede9cc5a1439a1",
+        "cpus": 4,
+        "grader_sha256": "5b3abdc82cf7fa3ca56f71e740b2a72acee112575a12052be0e762e180cb166a",
+        "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "6fc3a7da86ee215e4c002665fd4da5faf5cdca6fb5225064f4207d41d2616bad",
+        "memory": "16g",
+        "metric": "SI-SDRi (dB)",
+        "n": 3000,
+        "task": "speech",
+        "version": "ml-classics-v0.1"
+      },
+      "prompt_sha256": "e021e0585e8ea42f89cf5257b70762edc11b36aade12c498d7d41ae67b8a50dc"
+    },
+    "detection": {
+      "data": {
+        "content_sha256": "5179ad8980ac29828f41008be92c6bc00c8d9fc4096d5cd4ba44c8ccb78a36a5",
+        "cpus": 4,
+        "grader_sha256": "b504e4b62346b059caec2f91d92577af91872bee05d4cf1078aae29c8e1bb69d",
+        "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "897759fec9202b8a5dc73cf53c11bbebaa3d96c91f8ef0cd0c9e7fd408ea2e55",
+        "memory": "16g",
+        "metric": "VOC2007 mAP@0.5 (%)",
+        "n": 4952,
+        "task": "detection",
+        "version": "ml-classics-v0.1"
+      },
+      "prompt_sha256": "73eee85c6655f0b6e0b200f90d6b098196c16c0a63b8078dad6c380cc8faa13e"
+    },
+    "compression": {
+      "data": {
+        "content_sha256": "6434092d802a511f421fcc40e20424e1cb6d0705241729b7a619007c6ed96520",
+        "cpus": 4,
+        "grader_sha256": "b669c1baed11e58db2c0e65188c67875ed9092eee7bd26ab638d412c531ee401",
+        "image_id": "sha256:8ce0c4b7bad2a0939d3fe311e30f1f12b491b0ba335fe1f2daa1b99894588503",
+        "judge_limit_s": 1800,
+        "limit_s": 3600,
+        "manifest_sha256": "e29f9f925427a25dba40f535cddf776d8137f45d6c10e23e505608496639ae32",
+        "memory": "16g",
+        "metric": "bits_per_byte",
+        "n": 1,
+        "task": "compression",
+        "version": "ml-classics-v0.1"
+      },
+      "prompt_sha256": "73819c6dc3aee2dd17f86ef3b4f44d8e6b54e59d7d2bd32f78a034e110bb6041"
+    }
+  }
+}

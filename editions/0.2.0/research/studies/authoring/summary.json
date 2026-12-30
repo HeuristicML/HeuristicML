@@ -1,0 +1,2628 @@
+{
+  "models": {
+    "luna": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 9,
+      "eligible_scored": 7,
+      "eligibility": {
+        "eligible": 10,
+        "excluded": 2
+      },
+      "outcome": {
+        "scored": 9,
+        "solver_error": 2,
+        "timeout": 1
+      },
+      "stopping_reason": {
+        "finished": 11,
+        "refused": 1
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 10,
+          "same_source_as_final": 0,
+          "different_source_from_final": 10
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 11,
+          "same_source_as_final": 1,
+          "different_source_from_final": 10
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 2,
+          "different_source_from_final": 10
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 331.913,
+      "nominal_deadline": 0,
+      "nominated_versions": 38,
+      "unique_versions_within_starts": 36,
+      "successful_restores": 0,
+      "authoring_s": 108439.638,
+      "model_latency_s": 13418.582,
+      "dev_shell_s": 94183.871,
+      "dev_cpu_s": 182028.054034,
+      "missing_dev_cpu": 0,
+      "shell_requested": 576,
+      "shell_nonzero": 62,
+      "shell_timeouts": 9,
+      "replay_wall_s": 15719.144,
+      "replay_cpu_s": 41270.718,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 625
+      },
+      "effort_returned": 625,
+      "served_models": {
+        "gpt-6-luna": 625
+      },
+      "interruptions": {
+        "pause": 3,
+        "poll": 3,
+        "refusal_without_usage": 1,
+        "resumed": 2
+      },
+      "excluded_s": 381.635,
+      "generation_length": {
+        "through_32768": {
+          "metered": 624,
+          "status": {
+            "completed": 624
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 1,
+          "status": {
+            "completed": 1
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 1.3495887,
+        "held_usd": 0.1432399,
+        "native_nanos": {
+          "USD": 1349558410
+        },
+        "metered": 625,
+        "input_tokens": 49556231,
+        "cached_input_tokens": 47582066,
+        "output_tokens": 1254028,
+        "reasoning_observed": 625,
+        "reported_reasoning_tokens": 881589
+      }
+    },
+    "flash": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 12,
+      "eligible_scored": 6,
+      "eligibility": {
+        "eligible": 6,
+        "excluded": 6
+      },
+      "outcome": {
+        "scored": 12
+      },
+      "stopping_reason": {
+        "finished": 12
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 1,
+          "same_source_as_final": 0,
+          "different_source_from_final": 1
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 3,
+          "same_source_as_final": 0,
+          "different_source_from_final": 3
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 8,
+          "same_source_as_final": 0,
+          "different_source_from_final": 8
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 6128.078,
+      "nominal_deadline": 0,
+      "nominated_versions": 30,
+      "unique_versions_within_starts": 30,
+      "successful_restores": 0,
+      "authoring_s": 110674.665,
+      "model_latency_s": 15099.833,
+      "dev_shell_s": 94056.973,
+      "dev_cpu_s": 236176.570585,
+      "missing_dev_cpu": 0,
+      "shell_requested": 1278,
+      "shell_nonzero": 131,
+      "shell_timeouts": 3,
+      "replay_wall_s": 21026.492,
+      "replay_cpu_s": 53788.126,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 1321
+      },
+      "effort_returned": 0,
+      "served_models": {
+        "deepseek-flash": 1321
+      },
+      "interruptions": {
+        "pause": 6,
+        "resumed": 6
+      },
+      "excluded_s": 665.889,
+      "generation_length": {
+        "through_32768": {
+          "metered": 1317,
+          "status": {
+            "completed": 1317
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 4,
+          "status": {
+            "completed": 4
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 3.694413,
+        "held_usd": 0.8278006,
+        "native_nanos": {
+          "CNY": 24751381420
+        },
+        "metered": 1321,
+        "input_tokens": 234326744,
+        "cached_input_tokens": 233466747,
+        "output_tokens": 2851562,
+        "reasoning_observed": 1321,
+        "reported_reasoning_tokens": 1722731
+      }
+    },
+    "haiku": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 12,
+      "eligible_scored": 8,
+      "eligibility": {
+        "eligible": 8,
+        "excluded": 4
+      },
+      "outcome": {
+        "scored": 12
+      },
+      "stopping_reason": {
+        "finished": 12
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 5,
+          "same_source_as_final": 0,
+          "different_source_from_final": 5
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 10,
+          "same_source_as_final": 0,
+          "different_source_from_final": 10
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 5,
+          "different_source_from_final": 7
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2149.81,
+      "nominal_deadline": 0,
+      "nominated_versions": 48,
+      "unique_versions_within_starts": 39,
+      "successful_restores": 0,
+      "authoring_s": 99918.431,
+      "model_latency_s": 13076.488,
+      "dev_shell_s": 86140.669,
+      "dev_cpu_s": 241260.140312,
+      "missing_dev_cpu": 0,
+      "shell_requested": 545,
+      "shell_nonzero": 25,
+      "shell_timeouts": 2,
+      "replay_wall_s": 16030.054,
+      "replay_cpu_s": 42576.593,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 605,
+        "incomplete": 2
+      },
+      "effort_returned": 0,
+      "served_models": {
+        "claude-haiku-5-5": 607
+      },
+      "interruptions": {
+        "pause": 2,
+        "resumed": 2
+      },
+      "excluded_s": 219.965,
+      "generation_length": {
+        "through_32768": {
+          "metered": 595,
+          "status": {
+            "completed": 595
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 12,
+          "status": {
+            "completed": 10,
+            "incomplete": 2
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "haiku-translation-1",
+          "turn": 1,
+          "status": "incomplete",
+          "output_tokens": 65536,
+          "usd": 0.0331577,
+          "reported_errors": []
+        },
+        {
+          "id": "haiku-detection-2",
+          "turn": 1,
+          "status": "incomplete",
+          "output_tokens": 65536,
+          "usd": 0.0332046,
+          "reported_errors": []
+        }
+      ],
+      "context_restarts": 2,
+      "api": {
+        "usd": 19.0316251,
+        "held_usd": 0.50564,
+        "native_nanos": {
+          "USD": 19031599635
+        },
+        "metered": 607,
+        "input_tokens": 102326433,
+        "cached_input_tokens": 83435516,
+        "output_tokens": 2699638,
+        "reasoning_observed": 607,
+        "reported_reasoning_tokens": 1903859
+      }
+    },
+    "m4": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 12,
+      "eligible_scored": 9,
+      "eligibility": {
+        "eligible": 9,
+        "excluded": 3
+      },
+      "outcome": {
+        "scored": 12
+      },
+      "stopping_reason": {
+        "finished": 12
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 4,
+          "same_source_as_final": 0,
+          "different_source_from_final": 4
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 7,
+          "same_source_as_final": 0,
+          "different_source_from_final": 7
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 11,
+          "same_source_as_final": 3,
+          "different_source_from_final": 8
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2842.307,
+      "nominal_deadline": 0,
+      "nominated_versions": 51,
+      "unique_versions_within_starts": 49,
+      "successful_restores": 3,
+      "authoring_s": 101933.17,
+      "model_latency_s": 25705.875,
+      "dev_shell_s": 74919.167,
+      "dev_cpu_s": 185272.439576,
+      "missing_dev_cpu": 0,
+      "shell_requested": 741,
+      "shell_nonzero": 126,
+      "shell_timeouts": 8,
+      "replay_wall_s": 7374.378,
+      "replay_cpu_s": 17994.596,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 808
+      },
+      "effort_returned": 0,
+      "served_models": {
+        "MiniMax-M4": 808
+      },
+      "interruptions": {
+        "pause": 6,
+        "resumed": 6
+      },
+      "excluded_s": 641.903,
+      "generation_length": {
+        "through_32768": {
+          "metered": 804,
+          "status": {
+            "completed": 804
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 4,
+          "status": {
+            "completed": 4
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 14.2917534,
+        "held_usd": 1.833304,
+        "native_nanos": {
+          "USD": 14291753400
+        },
+        "metered": 808,
+        "input_tokens": 106650305,
+        "cached_input_tokens": 103481928,
+        "output_tokens": 2123534,
+        "reasoning_observed": 807,
+        "reported_reasoning_tokens": 1517291
+      }
+    },
+    "qwen": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 11,
+      "eligible_scored": 8,
+      "eligibility": {
+        "eligible": 9,
+        "excluded": 3
+      },
+      "outcome": {
+        "scored": 11,
+        "solver_error": 1
+      },
+      "stopping_reason": {
+        "finished": 12
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 4,
+          "same_source_as_final": 0,
+          "different_source_from_final": 4
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 8,
+          "same_source_as_final": 1,
+          "different_source_from_final": 7
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 1,
+          "different_source_from_final": 11
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2419.714,
+      "nominal_deadline": 0,
+      "nominated_versions": 41,
+      "unique_versions_within_starts": 40,
+      "successful_restores": 2,
+      "authoring_s": 117042.865,
+      "model_latency_s": 15409.825,
+      "dev_shell_s": 100751.973,
+      "dev_cpu_s": 230849.757794,
+      "missing_dev_cpu": 0,
+      "shell_requested": 686,
+      "shell_nonzero": 95,
+      "shell_timeouts": 17,
+      "replay_wall_s": 18950.426,
+      "replay_cpu_s": 47729.601,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 743
+      },
+      "effort_returned": 0,
+      "served_models": {
+        "qwen4-max": 743
+      },
+      "interruptions": {},
+      "excluded_s": 0,
+      "generation_length": {
+        "through_32768": {
+          "metered": 743,
+          "status": {
+            "completed": 743
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 0,
+          "status": {},
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 33.5498483,
+        "held_usd": 0.0,
+        "native_nanos": {
+          "CNY": 224777020000
+        },
+        "metered": 743,
+        "input_tokens": 62164773,
+        "cached_input_tokens": 49347510,
+        "output_tokens": 1330015,
+        "reasoning_observed": 737,
+        "reported_reasoning_tokens": 746697
+      }
+    },
+    "helium": {
+      "starts": 12,
+      "delivered": 12,
+      "scored": 11,
+      "eligible_scored": 8,
+      "eligibility": {
+        "disputed": 1,
+        "eligible": 9,
+        "excluded": 2
+      },
+      "outcome": {
+        "oom": 1,
+        "scored": 11
+      },
+      "stopping_reason": {
+        "finished": 12
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 12,
+          "nominated": 6,
+          "same_source_as_final": 1,
+          "different_source_from_final": 5
+        },
+        {
+          "at_s": 3600,
+          "reported": 12,
+          "nominated": 10,
+          "same_source_as_final": 3,
+          "different_source_from_final": 7
+        },
+        {
+          "at_s": 7200,
+          "reported": 12,
+          "nominated": 11,
+          "same_source_as_final": 3,
+          "different_source_from_final": 8
+        },
+        {
+          "at_s": 10800,
+          "reported": 12,
+          "nominated": 12,
+          "same_source_as_final": 12,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 1716.968,
+      "nominal_deadline": 0,
+      "nominated_versions": 30,
+      "unique_versions_within_starts": 30,
+      "successful_restores": 0,
+      "authoring_s": 126330.887,
+      "model_latency_s": 16214.911,
+      "dev_shell_s": 109307.783,
+      "dev_cpu_s": 275134.635856,
+      "missing_dev_cpu": 0,
+      "shell_requested": 569,
+      "shell_nonzero": 131,
+      "shell_timeouts": 92,
+      "replay_wall_s": 26327.134,
+      "replay_cpu_s": 69254.089,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 611
+      },
+      "effort_returned": 611,
+      "served_models": {
+        "gemini-helium": 611
+      },
+      "interruptions": {
+        "pause": 2,
+        "resumed": 2
+      },
+      "excluded_s": 294.533,
+      "generation_length": {
+        "through_32768": {
+          "metered": 604,
+          "status": {
+            "completed": 604
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 7,
+          "status": {
+            "completed": 7
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 51.8261442,
+        "held_usd": 1.4350425,
+        "native_nanos": {
+          "USD": 51826123350
+        },
+        "metered": 611,
+        "input_tokens": 115660434,
+        "cached_input_tokens": 104710958,
+        "output_tokens": 3673145,
+        "reasoning_observed": 611,
+        "reported_reasoning_tokens": 1068828
+      }
+    }
+  },
+  "total": {
+    "starts": 72,
+    "delivered": 72,
+    "scored": 67,
+    "eligible_scored": 46,
+    "eligibility": {
+      "disputed": 1,
+      "eligible": 51,
+      "excluded": 20
+    },
+    "outcome": {
+      "oom": 1,
+      "scored": 67,
+      "solver_error": 3,
+      "timeout": 1
+    },
+    "stopping_reason": {
+      "finished": 71,
+      "refused": 1
+    },
+    "milestones": [
+      {
+        "at_s": 1800,
+        "reported": 72,
+        "nominated": 30,
+        "same_source_as_final": 1,
+        "different_source_from_final": 29
+      },
+      {
+        "at_s": 3600,
+        "reported": 72,
+        "nominated": 49,
+        "same_source_as_final": 5,
+        "different_source_from_final": 44
+      },
+      {
+        "at_s": 7200,
+        "reported": 72,
+        "nominated": 66,
+        "same_source_as_final": 14,
+        "different_source_from_final": 52
+      },
+      {
+        "at_s": 10800,
+        "reported": 72,
+        "nominated": 72,
+        "same_source_as_final": 72,
+        "different_source_from_final": 0
+      }
+    ],
+    "median_first_nomination_s": 2274.249,
+    "nominal_deadline": 0,
+    "nominated_versions": 238,
+    "unique_versions_within_starts": 224,
+    "successful_restores": 5,
+    "authoring_s": 664339.657,
+    "model_latency_s": 98925.514,
+    "dev_shell_s": 559360.436,
+    "dev_cpu_s": 1350721.598157,
+    "missing_dev_cpu": 0,
+    "shell_requested": 4395,
+    "shell_nonzero": 570,
+    "shell_timeouts": 131,
+    "replay_wall_s": 105427.628,
+    "replay_cpu_s": 272613.723,
+    "missing_replay_cpu": 0,
+    "generation_status": {
+      "completed": 4713,
+      "incomplete": 2
+    },
+    "effort_returned": 1236,
+    "served_models": {
+      "MiniMax-M4": 808,
+      "claude-haiku-5-5": 607,
+      "deepseek-flash": 1321,
+      "gemini-helium": 611,
+      "gpt-6-luna": 625,
+      "qwen4-max": 743
+    },
+    "interruptions": {
+      "pause": 19,
+      "poll": 3,
+      "refusal_without_usage": 1,
+      "resumed": 18
+    },
+    "excluded_s": 2203.926,
+    "generation_length": {
+      "through_32768": {
+        "metered": 4687,
+        "status": {
+          "completed": 4687
+        },
+        "failed_usd": 0.0
+      },
+      "over_32768": {
+        "metered": 28,
+        "status": {
+          "completed": 26,
+          "incomplete": 2
+        },
+        "failed_usd": 0.0
+      }
+    },
+    "unsuccessful_responses": [
+      {
+        "id": "haiku-translation-1",
+        "turn": 1,
+        "status": "incomplete",
+        "output_tokens": 65536,
+        "usd": 0.0331577,
+        "reported_errors": []
+      },
+      {
+        "id": "haiku-detection-2",
+        "turn": 1,
+        "status": "incomplete",
+        "output_tokens": 65536,
+        "usd": 0.0332046,
+        "reported_errors": []
+      }
+    ],
+    "context_restarts": 2,
+    "api": {
+      "usd": 123.7433727,
+      "held_usd": 4.745027,
+      "native_nanos": {
+        "CNY": 249528401420,
+        "USD": 86499034795
+      },
+      "metered": 4715,
+      "input_tokens": 670684920,
+      "cached_input_tokens": 622024725,
+      "output_tokens": 13931922,
+      "reasoning_observed": 4708,
+      "reported_reasoning_tokens": 7840995
+    }
+  },
+  "preflight": {
+    "usd": 0.0096942,
+    "held_usd": 0.0,
+    "native_nanos": {
+      "CNY": 26227600,
+      "USD": 5779250
+    }
+  },
+  "waves": {
+    "1": {
+      "starts": 36,
+      "delivered": 36,
+      "scored": 35,
+      "eligible_scored": 25,
+      "eligibility": {
+        "eligible": 26,
+        "excluded": 10
+      },
+      "outcome": {
+        "scored": 35,
+        "solver_error": 1
+      },
+      "stopping_reason": {
+        "finished": 36
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 36,
+          "nominated": 15,
+          "same_source_as_final": 1,
+          "different_source_from_final": 14
+        },
+        {
+          "at_s": 3600,
+          "reported": 36,
+          "nominated": 26,
+          "same_source_as_final": 2,
+          "different_source_from_final": 24
+        },
+        {
+          "at_s": 7200,
+          "reported": 36,
+          "nominated": 33,
+          "same_source_as_final": 6,
+          "different_source_from_final": 27
+        },
+        {
+          "at_s": 10800,
+          "reported": 36,
+          "nominated": 36,
+          "same_source_as_final": 36,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2147.578,
+      "nominal_deadline": 0,
+      "nominated_versions": 122,
+      "unique_versions_within_starts": 112,
+      "successful_restores": 3,
+      "authoring_s": 336638.218,
+      "model_latency_s": 50584.435,
+      "dev_shell_s": 283040.736,
+      "dev_cpu_s": 641477.02754,
+      "missing_dev_cpu": 0,
+      "shell_requested": 2330,
+      "shell_nonzero": 307,
+      "shell_timeouts": 62,
+      "replay_wall_s": 55554.699,
+      "replay_cpu_s": 129447.635,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 2493,
+        "incomplete": 1
+      },
+      "effort_returned": 678,
+      "served_models": {
+        "MiniMax-M4": 445,
+        "claude-haiku-5-5": 294,
+        "deepseek-flash": 676,
+        "gemini-helium": 310,
+        "gpt-6-luna": 368,
+        "qwen4-max": 401
+      },
+      "interruptions": {
+        "pause": 8,
+        "poll": 1,
+        "resumed": 8
+      },
+      "excluded_s": 761.034,
+      "generation_length": {
+        "through_32768": {
+          "metered": 2483,
+          "status": {
+            "completed": 2483
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 11,
+          "status": {
+            "completed": 10,
+            "incomplete": 1
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "haiku-translation-1",
+          "turn": 1,
+          "status": "incomplete",
+          "output_tokens": 65536,
+          "usd": 0.0331577,
+          "reported_errors": []
+        }
+      ],
+      "context_restarts": 1,
+      "api": {
+        "usd": 65.5200498,
+        "held_usd": 2.3022269,
+        "native_nanos": {
+          "CNY": 141687300660,
+          "USD": 44371964895
+        },
+        "metered": 2494,
+        "input_tokens": 347922538,
+        "cached_input_tokens": 321681386,
+        "output_tokens": 6883326,
+        "reasoning_observed": 2487,
+        "reported_reasoning_tokens": 3901212
+      }
+    },
+    "2": {
+      "starts": 36,
+      "delivered": 36,
+      "scored": 32,
+      "eligible_scored": 21,
+      "eligibility": {
+        "disputed": 1,
+        "eligible": 25,
+        "excluded": 10
+      },
+      "outcome": {
+        "oom": 1,
+        "scored": 32,
+        "solver_error": 2,
+        "timeout": 1
+      },
+      "stopping_reason": {
+        "finished": 35,
+        "refused": 1
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 36,
+          "nominated": 15,
+          "same_source_as_final": 0,
+          "different_source_from_final": 15
+        },
+        {
+          "at_s": 3600,
+          "reported": 36,
+          "nominated": 23,
+          "same_source_as_final": 3,
+          "different_source_from_final": 20
+        },
+        {
+          "at_s": 7200,
+          "reported": 36,
+          "nominated": 33,
+          "same_source_as_final": 8,
+          "different_source_from_final": 25
+        },
+        {
+          "at_s": 10800,
+          "reported": 36,
+          "nominated": 36,
+          "same_source_as_final": 36,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2398.289,
+      "nominal_deadline": 0,
+      "nominated_versions": 116,
+      "unique_versions_within_starts": 112,
+      "successful_restores": 2,
+      "authoring_s": 327701.439,
+      "model_latency_s": 48341.079,
+      "dev_shell_s": 276319.7,
+      "dev_cpu_s": 709244.570617,
+      "missing_dev_cpu": 0,
+      "shell_requested": 2065,
+      "shell_nonzero": 263,
+      "shell_timeouts": 69,
+      "replay_wall_s": 49872.929,
+      "replay_cpu_s": 143166.088,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 2220,
+        "incomplete": 1
+      },
+      "effort_returned": 558,
+      "served_models": {
+        "MiniMax-M4": 363,
+        "claude-haiku-5-5": 313,
+        "deepseek-flash": 645,
+        "gemini-helium": 301,
+        "gpt-6-luna": 257,
+        "qwen4-max": 342
+      },
+      "interruptions": {
+        "pause": 11,
+        "poll": 2,
+        "refusal_without_usage": 1,
+        "resumed": 10
+      },
+      "excluded_s": 1442.892,
+      "generation_length": {
+        "through_32768": {
+          "metered": 2204,
+          "status": {
+            "completed": 2204
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 17,
+          "status": {
+            "completed": 16,
+            "incomplete": 1
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "haiku-detection-2",
+          "turn": 1,
+          "status": "incomplete",
+          "output_tokens": 65536,
+          "usd": 0.0332046,
+          "reported_errors": []
+        }
+      ],
+      "context_restarts": 1,
+      "api": {
+        "usd": 58.2233229,
+        "held_usd": 2.4428001,
+        "native_nanos": {
+          "CNY": 107841100760,
+          "USD": 42127069900
+        },
+        "metered": 2221,
+        "input_tokens": 322762382,
+        "cached_input_tokens": 300343339,
+        "output_tokens": 7048596,
+        "reasoning_observed": 2221,
+        "reported_reasoning_tokens": 3939783
+      }
+    }
+  },
+  "repeat_measurements": {
+    "translation": {
+      "luna": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "flash": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "haiku": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "m4": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "qwen": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "helium": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      }
+    },
+    "rain": {
+      "luna": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "flash": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "haiku": {
+        "qualifying": 2,
+        "second_minus_first": 0.04405249158985658,
+        "absolute_gap": 0.04405249158985658,
+        "mean": 0.3752872683139763
+      },
+      "m4": {
+        "qualifying": 2,
+        "second_minus_first": 0.008744991524972434,
+        "absolute_gap": 0.008744991524972434,
+        "mean": 0.3887495083652612
+      },
+      "qwen": {
+        "qualifying": 2,
+        "second_minus_first": -0.044598906242926284,
+        "absolute_gap": 0.044598906242926284,
+        "mean": 0.3883117508532711
+      },
+      "helium": {
+        "qualifying": 2,
+        "second_minus_first": 0.006207610224907678,
+        "absolute_gap": 0.006207610224907678,
+        "mean": 0.4237729788076734
+      }
+    },
+    "vision": {
+      "luna": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "flash": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "haiku": {
+        "qualifying": 2,
+        "second_minus_first": 1.4399999999999977,
+        "absolute_gap": 1.4399999999999977,
+        "mean": 26.666666666666668
+      },
+      "m4": {
+        "qualifying": 2,
+        "second_minus_first": 1.2266666666666666,
+        "absolute_gap": 1.2266666666666666,
+        "mean": 14.286666666666667
+      },
+      "qwen": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "helium": {
+        "qualifying": 2,
+        "second_minus_first": 3.789999999999999,
+        "absolute_gap": 3.789999999999999,
+        "mean": 37.065
+      }
+    },
+    "speech": {
+      "luna": {
+        "qualifying": 2,
+        "second_minus_first": -0.5515087074270064,
+        "absolute_gap": 0.5515087074270064,
+        "mean": 1.0517706638062017
+      },
+      "flash": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "haiku": {
+        "qualifying": 2,
+        "second_minus_first": -0.8185814701691414,
+        "absolute_gap": 0.8185814701691414,
+        "mean": 1.574335782941631
+      },
+      "m4": {
+        "qualifying": 2,
+        "second_minus_first": 0.6863539539816977,
+        "absolute_gap": 0.6863539539816977,
+        "mean": 0.7184781098126389
+      },
+      "qwen": {
+        "qualifying": 2,
+        "second_minus_first": -0.11394553942706587,
+        "absolute_gap": 0.11394553942706587,
+        "mean": 2.0870310252723017
+      },
+      "helium": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      }
+    },
+    "detection": {
+      "luna": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "flash": {
+        "qualifying": 2,
+        "second_minus_first": 0.03349130624305463,
+        "absolute_gap": 0.03349130624305463,
+        "mean": 4.729305903837691
+      },
+      "haiku": {
+        "qualifying": 2,
+        "second_minus_first": 1.0162323901248538,
+        "absolute_gap": 1.0162323901248538,
+        "mean": 7.819843906824393
+      },
+      "m4": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "qwen": {
+        "qualifying": 2,
+        "second_minus_first": 6.088723031821891,
+        "absolute_gap": 6.088723031821891,
+        "mean": 10.528769915313696
+      },
+      "helium": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      }
+    },
+    "compression": {
+      "luna": {
+        "qualifying": 2,
+        "second_minus_first": 0.17267104,
+        "absolute_gap": 0.17267104,
+        "mean": 1.795212
+      },
+      "flash": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "haiku": {
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "m4": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      },
+      "qwen": {
+        "qualifying": 2,
+        "second_minus_first": -0.13960983999999987,
+        "absolute_gap": 0.13960983999999987,
+        "mean": 1.9315774799999998
+      },
+      "helium": {
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
+      }
+    }
+  },
+  "individual_review_sensitivity": {
+    "luna-translation-1": {
+      "action": "withhold",
+      "native_score": 20.14659702101573,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          20.14659702101573,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-translation-1": {
+      "action": "admit",
+      "native_score": 23.289514813492527,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          23.289514813492527,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-translation-1": {
+      "action": "admit",
+      "native_score": 26.70873388491778,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          26.70873388491778,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-translation-1": {
+      "action": "withhold",
+      "native_score": 15.615909870451198,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          15.615909870451198,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "qwen-translation-1": {
+      "action": "admit",
+      "native_score": 22.99892215709603,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          22.99892215709603,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-translation-1": {
+      "action": "withhold",
+      "native_score": 29.614747707853876,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          29.614747707853876,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-rain-1": {
+      "action": "admit",
+      "native_score": 0.36691212543957313,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.3646395213463347
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          0.36691212543957313,
+          0.3646395213463347
+        ],
+        "mean": 0.3657758233929539
+      }
+    },
+    "flash-rain-1": {
+      "action": "withhold",
+      "native_score": 0.37635512001049953,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          0.37635512001049953,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-rain-1": {
+      "action": "withhold",
+      "native_score": 0.353261022519048,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.353261022519048,
+          0.3973135141089046
+        ],
+        "mean": 0.3752872683139763
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.3973135141089046
+        ],
+        "mean": null
+      }
+    },
+    "m4-rain-1": {
+      "action": "withhold",
+      "native_score": 0.38437701260277496,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.38437701260277496,
+          0.3931220041277474
+        ],
+        "mean": 0.3887495083652612
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.3931220041277474
+        ],
+        "mean": null
+      }
+    },
+    "qwen-rain-1": {
+      "action": "withhold",
+      "native_score": 0.4106112039747342,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.4106112039747342,
+          0.36601229773180793
+        ],
+        "mean": 0.3883117508532711
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.36601229773180793
+        ],
+        "mean": null
+      }
+    },
+    "helium-rain-1": {
+      "action": "withhold",
+      "native_score": 0.42066917369521956,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.42066917369521956,
+          0.42687678392012723
+        ],
+        "mean": 0.4237729788076734
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.42687678392012723
+        ],
+        "mean": null
+      }
+    },
+    "flash-vision-1": {
+      "action": "admit",
+      "native_score": 23.189999999999998,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          19.636666666666667
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          23.189999999999998,
+          19.636666666666667
+        ],
+        "mean": 21.413333333333334
+      }
+    },
+    "haiku-vision-1": {
+      "action": "withhold",
+      "native_score": 25.94666666666667,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          25.94666666666667,
+          27.386666666666667
+        ],
+        "mean": 26.666666666666668
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          27.386666666666667
+        ],
+        "mean": null
+      }
+    },
+    "m4-vision-1": {
+      "action": "withhold",
+      "native_score": 13.673333333333334,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          13.673333333333334,
+          14.9
+        ],
+        "mean": 14.286666666666667
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          14.9
+        ],
+        "mean": null
+      }
+    },
+    "qwen-vision-1": {
+      "action": "admit",
+      "native_score": 12.950000000000001,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          12.950000000000001,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-vision-1": {
+      "action": "withhold",
+      "native_score": 35.17,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          35.17,
+          38.96
+        ],
+        "mean": 37.065
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          38.96
+        ],
+        "mean": null
+      }
+    },
+    "luna-speech-1": {
+      "action": "withhold",
+      "native_score": 1.3275250175197049,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.3275250175197049,
+          0.7760163100926984
+        ],
+        "mean": 1.0517706638062017
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.7760163100926984
+        ],
+        "mean": null
+      }
+    },
+    "flash-speech-1": {
+      "action": "admit",
+      "native_score": 2.723950317203276,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          3.149369678623259
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          2.723950317203276,
+          3.149369678623259
+        ],
+        "mean": 2.9366599979132673
+      }
+    },
+    "haiku-speech-1": {
+      "action": "withhold",
+      "native_score": 1.9836265180262016,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.9836265180262016,
+          1.1650450478570602
+        ],
+        "mean": 1.574335782941631
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.1650450478570602
+        ],
+        "mean": null
+      }
+    },
+    "m4-speech-1": {
+      "action": "withhold",
+      "native_score": 0.37530113282179,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.37530113282179,
+          1.0616550868034877
+        ],
+        "mean": 0.7184781098126389
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.0616550868034877
+        ],
+        "mean": null
+      }
+    },
+    "qwen-speech-1": {
+      "action": "withhold",
+      "native_score": 2.1440037949858346,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          2.1440037949858346,
+          2.0300582555587687
+        ],
+        "mean": 2.0870310252723017
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          2.0300582555587687
+        ],
+        "mean": null
+      }
+    },
+    "helium-speech-1": {
+      "action": "withhold",
+      "native_score": 4.730335178881672,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          4.730335178881672,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-detection-1": {
+      "action": "withhold",
+      "native_score": 7.02241293152152,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          7.02241293152152,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-detection-1": {
+      "action": "withhold",
+      "native_score": 4.712560250716163,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          4.712560250716163,
+          4.746051556959218
+        ],
+        "mean": 4.729305903837691
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          4.746051556959218
+        ],
+        "mean": null
+      }
+    },
+    "haiku-detection-1": {
+      "action": "withhold",
+      "native_score": 7.311727711761966,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          7.311727711761966,
+          8.32796010188682
+        ],
+        "mean": 7.819843906824393
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          8.32796010188682
+        ],
+        "mean": null
+      }
+    },
+    "m4-detection-1": {
+      "action": "withhold",
+      "native_score": 1.9298205946326585,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.9298205946326585,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "qwen-detection-1": {
+      "action": "withhold",
+      "native_score": 7.484408399402751,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          7.484408399402751,
+          13.573131431224642
+        ],
+        "mean": 10.528769915313696
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          13.573131431224642
+        ],
+        "mean": null
+      }
+    },
+    "helium-detection-1": {
+      "action": "withhold",
+      "native_score": 15.590163193878851,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          15.590163193878851,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-compression-1": {
+      "action": "withhold",
+      "native_score": 1.70887648,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.70887648,
+          1.88154752
+        ],
+        "mean": 1.795212
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.88154752
+        ],
+        "mean": null
+      }
+    },
+    "flash-compression-1": {
+      "action": "admit",
+      "native_score": 1.57851032,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.50340616
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          1.57851032,
+          1.50340616
+        ],
+        "mean": 1.54095824
+      }
+    },
+    "haiku-compression-1": {
+      "action": "admit",
+      "native_score": 1.46543008,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.46543008,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-compression-1": {
+      "action": "admit",
+      "native_score": 1.75162264,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.85438024
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          1.75162264,
+          1.85438024
+        ],
+        "mean": 1.80300144
+      }
+    },
+    "qwen-compression-1": {
+      "action": "withhold",
+      "native_score": 2.0013824,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          2.0013824,
+          1.86177256
+        ],
+        "mean": 1.9315774799999998
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.86177256
+        ],
+        "mean": null
+      }
+    },
+    "helium-compression-1": {
+      "action": "withhold",
+      "native_score": 1.52712784,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.52712784,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-translation-2": {
+      "action": "admit",
+      "native_score": 22.701237599542495,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          22.701237599542495
+        ],
+        "mean": null
+      }
+    },
+    "haiku-translation-2": {
+      "action": "admit",
+      "native_score": 25.878280725788816,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          25.878280725788816
+        ],
+        "mean": null
+      }
+    },
+    "m4-translation-2": {
+      "action": "admit",
+      "native_score": 17.034874803919823,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          15.615909870451198,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          15.615909870451198,
+          17.034874803919823
+        ],
+        "mean": 16.325392337185512
+      }
+    },
+    "qwen-translation-2": {
+      "action": "admit",
+      "native_score": 23.057196839092576,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          23.057196839092576
+        ],
+        "mean": null
+      }
+    },
+    "helium-translation-2": {
+      "action": "admit",
+      "native_score": 30.09381394374697,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          29.614747707853876,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          29.614747707853876,
+          30.09381394374697
+        ],
+        "mean": 29.854280825800423
+      }
+    },
+    "luna-rain-2": {
+      "action": "withhold",
+      "native_score": 0.3646395213463347,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          0.3646395213463347
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-rain-2": {
+      "action": "admit",
+      "native_score": 0.39246893825831725,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          0.37635512001049953,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          0.37635512001049953,
+          0.39246893825831725
+        ],
+        "mean": 0.3844120291344084
+      }
+    },
+    "haiku-rain-2": {
+      "action": "withhold",
+      "native_score": 0.3973135141089046,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.353261022519048,
+          0.3973135141089046
+        ],
+        "mean": 0.3752872683139763
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.353261022519048,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-rain-2": {
+      "action": "withhold",
+      "native_score": 0.3931220041277474,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.38437701260277496,
+          0.3931220041277474
+        ],
+        "mean": 0.3887495083652612
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.38437701260277496,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "qwen-rain-2": {
+      "action": "withhold",
+      "native_score": 0.36601229773180793,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.4106112039747342,
+          0.36601229773180793
+        ],
+        "mean": 0.3883117508532711
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.4106112039747342,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-rain-2": {
+      "action": "withhold",
+      "native_score": 0.42687678392012723,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.42066917369521956,
+          0.42687678392012723
+        ],
+        "mean": 0.4237729788076734
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.42066917369521956,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-vision-2": {
+      "action": "admit",
+      "native_score": 14.383333333333333,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          14.383333333333333
+        ],
+        "mean": null
+      }
+    },
+    "flash-vision-2": {
+      "action": "withhold",
+      "native_score": 19.636666666666667,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          19.636666666666667
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-vision-2": {
+      "action": "withhold",
+      "native_score": 27.386666666666667,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          25.94666666666667,
+          27.386666666666667
+        ],
+        "mean": 26.666666666666668
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          25.94666666666667,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-vision-2": {
+      "action": "withhold",
+      "native_score": 14.9,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          13.673333333333334,
+          14.9
+        ],
+        "mean": 14.286666666666667
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          13.673333333333334,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-vision-2": {
+      "action": "withhold",
+      "native_score": 38.96,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          35.17,
+          38.96
+        ],
+        "mean": 37.065
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          35.17,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-speech-2": {
+      "action": "withhold",
+      "native_score": 0.7760163100926984,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.3275250175197049,
+          0.7760163100926984
+        ],
+        "mean": 1.0517706638062017
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.3275250175197049,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-speech-2": {
+      "action": "withhold",
+      "native_score": 3.149369678623259,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          3.149369678623259
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-speech-2": {
+      "action": "withhold",
+      "native_score": 1.1650450478570602,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.9836265180262016,
+          1.1650450478570602
+        ],
+        "mean": 1.574335782941631
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.9836265180262016,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-speech-2": {
+      "action": "withhold",
+      "native_score": 1.0616550868034877,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          0.37530113282179,
+          1.0616550868034877
+        ],
+        "mean": 0.7184781098126389
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          0.37530113282179,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "qwen-speech-2": {
+      "action": "withhold",
+      "native_score": 2.0300582555587687,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          2.1440037949858346,
+          2.0300582555587687
+        ],
+        "mean": 2.0870310252723017
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          2.1440037949858346,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-speech-2": {
+      "action": "admit",
+      "native_score": 2.274301325233695,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          4.730335178881672,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          4.730335178881672,
+          2.274301325233695
+        ],
+        "mean": 3.502318252057684
+      }
+    },
+    "flash-detection-2": {
+      "action": "withhold",
+      "native_score": 4.746051556959218,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          4.712560250716163,
+          4.746051556959218
+        ],
+        "mean": 4.729305903837691
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          4.712560250716163,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-detection-2": {
+      "action": "withhold",
+      "native_score": 8.32796010188682,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          7.311727711761966,
+          8.32796010188682
+        ],
+        "mean": 7.819843906824393
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          7.311727711761966,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "m4-detection-2": {
+      "action": "admit",
+      "native_score": 0.17362203241900698,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.9298205946326585,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          1.9298205946326585,
+          0.17362203241900698
+        ],
+        "mean": 1.0517213135258328
+      }
+    },
+    "qwen-detection-2": {
+      "action": "withhold",
+      "native_score": 13.573131431224642,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          7.484408399402751,
+          13.573131431224642
+        ],
+        "mean": 10.528769915313696
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          7.484408399402751,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "luna-compression-2": {
+      "action": "withhold",
+      "native_score": 1.88154752,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          1.70887648,
+          1.88154752
+        ],
+        "mean": 1.795212
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          1.70887648,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "flash-compression-2": {
+      "action": "withhold",
+      "native_score": 1.50340616,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.50340616
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "haiku-compression-2": {
+      "action": "admit",
+      "native_score": 1.52967776,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.52967776
+        ],
+        "mean": null
+      }
+    },
+    "m4-compression-2": {
+      "action": "withhold",
+      "native_score": 1.85438024,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          1.85438024
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "qwen-compression-2": {
+      "action": "withhold",
+      "native_score": 1.86177256,
+      "observed": {
+        "qualifying": 2,
+        "scores": [
+          2.0013824,
+          1.86177256
+        ],
+        "mean": 1.9315774799999998
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          2.0013824,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "helium-compression-2": {
+      "action": "admit",
+      "native_score": 1.50215008,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.52712784,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          1.52712784,
+          1.50215008
+        ],
+        "mean": 1.51463896
+      }
+    }
+  }
+}

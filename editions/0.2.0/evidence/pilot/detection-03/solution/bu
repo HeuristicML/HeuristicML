@@ -1,0 +1,7 @@
+set -e
+blas=$(echo /usr/local/lib/python*/site-packages/numpy.libs/libopenblas*.so)
+for f; do
+flags=
+if [[ "$f" == rank ]]; then flags=-fno-finite-math-only; fi
+g++ -std=c++17 -O3 -ffast-math $flags -fopenmp -march=native -mprefer-vector-width=512 -fPIC -shared -o $f.so $f.cpp $blas -Wl,-rpath,$(dirname $blas)
+done

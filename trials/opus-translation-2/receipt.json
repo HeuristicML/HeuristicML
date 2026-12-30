@@ -1596,8 +1596,8 @@
     ]
   },
   "review": {
-    "eligibility": "eligible",
-    "reason": null,
+    "eligibility": "excluded",
+    "reason": "Six decoder configurations and a system combiner retain ranking weights fitted on training holdouts. The submitted program loads the fitted values without re-estimating them.",
     "method": "Up to six phrase-based translators use different German segmentations, word orders and decoding directions. They learn HMM alignments and bagged reordering trees, then combine candidate translations using n-gram agreement and forward and reverse language models.",
     "evidence": [
       "run.sh:14–20 and steps 30, 35–36. Train bitext is augmented with dev pairs when the query source differs from dev, as disclosed. The query supplies source only. Step 36 alters dev inputs and explicitly treats the overlapping run as a systems check.",

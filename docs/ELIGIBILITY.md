@@ -1,6 +1,6 @@
 # Which programs qualify?
 
-**31 of 36 attempts qualify.** The evaluator scored 32 programs. One scored program used a prohibited fitting method, two other programs ran out of memory and two starts ended before a program was selected. Each attempt remains in the denominator.
+**26 of 36 attempts qualify under protocol 0.1.0 in this combined preview.** All 32 numerical results remain available. Five are excluded and one is disputed. Two more programs ran out of memory. Two starts ended without a nomination.
 
 [All six tasks](../README.md#results) · [Individual grades](../trials/README.md) · [Original instructions](../suites/ml-classics/participant.md) · [Independent replay checks](../research/studies/authoring/ACCEPTANCE.md)
 
@@ -12,9 +12,19 @@ We count a valid grade when the development history and submitted program meet t
 
 We allow internal splits and label reuse on the training and development data. A score measured on examples that helped fit the model is an in-sample diagnostic. A development example appearing in author feedback alone does not invalidate an independent test grade. Data handling and redistribution restrictions still apply.
 
+## What changed in the combined report
+
+The [36-attempt snapshot](https://github.com/HeuristicML/HeuristicML/tree/f61e0a97765cbce3a5a3f20ae0bb11a2b645cea5) counted 31 grades. Reviewing the additional programs prompted us to check both cohorts for fitted scoring components. The [common review](../editions/0.2.0/docs/ELIGIBILITY.md) explains the distinction between choosing settings and retaining a fitted predictor. This reassessment followed observation of results. It changed no program, native measurement, run status or charge.
+
+- [astra-speech-1](../trials/astra-speech-1/receipt.json) · **Excluded**. The final waveform combiner retains a simplified version of a regression fitted on development references. The author adjusted its five coefficients before submission. The program does not fit the combiner again.
+- [astra-translation-1](../trials/astra-translation-1/receipt.json) · **Excluded**. The submitted decoder carries two 47-coefficient ranking vectors fitted to development references. Both match the earlier calibration output and score candidates without refitting.
+- [astra-translation-2](../trials/astra-translation-2/receipt.json) · **Disputed**. The author reported calibrating ranking weights on development labels. The submitted decoder uses fixed weights. Manual revisions leave uncertainty about which fitted coefficients survived in the final ranking model.
+- [opus-translation-1](../trials/opus-translation-1/receipt.json) · **Excluded**. The submitted decoder loads a ranking vector fitted on two held-out training blocks. The program copies the tuned coefficients into the submission and uses them without refitting.
+- [opus-translation-2](../trials/opus-translation-2/receipt.json) · **Excluded**. Six decoder configurations and a system combiner retain ranking weights fitted on training holdouts. The submitted program loads the fitted values without re-estimating them.
+
 ## First wave
 
-All 16 numeric grades qualify. The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
+Thirteen of the 16 numeric grades qualify. The two translation rankers and one waveform combiner listed above are excluded. The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
 
 | Attempt | Original evaluation | Review |
 |---|---:|---|
@@ -25,7 +35,7 @@ All 16 numeric grades qualify. The first detector from Carbon exhausted memory. 
 
 ## Second wave
 
-Fifteen of the 16 numeric grades qualify. The excluded score stays visible in the individual records.
+Thirteen of the 16 numeric grades qualify. One translation ranker is excluded and a second remains disputed. The separate speech decision below still applies.
 
 | Attempt | Original evaluation | Review |
 |---|---:|---|

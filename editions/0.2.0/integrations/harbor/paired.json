@@ -1,0 +1,209 @@
+{
+  "harbor": "0.32.0",
+  "python": "3.12.16",
+  "docker": "29.7.2",
+  "system": "Linux x86-64",
+  "adapter_files": {
+    "integrations/harbor/__init__.py": "985dbebda2ca0dfc9e9deb73085903d6a0aa2a69b55a3d88bf681cd0b6972e5d",
+    "integrations/harbor/adapter.py": "ecfa6bc116522b0352de4cab42e0bb872e9b67db516823ac3ee1304ac399dae4",
+    "integrations/harbor/bridge.py": "164a28a3c42cafd8be49bee97622cbaaaeeb23da16ed017227f013f72e4da451",
+    "integrations/harbor/fixed.py": "f85bf44a831ecaa1c8b7b5316ad2d57a709a3705ffb214b0aade395235b07bf4",
+    "integrations/harbor/operator_run.py": "80d361c2f8e18499f88a75f5a5da740185491884350e94c482990598e3a6e25e",
+    "integrations/harbor/parity.py": "4769be8ec1f25c6c2ff6483ab8f2e28ec78ad04223da19c1bfd6a989541bd497",
+    "integrations/harbor/test_adapter.py": "08788dbbf43032777a7aa0b1219ba7e7a14f5b76deb8c355290462477668dab0"
+  },
+  "tasks": {
+    "translation": {
+      "summary": {
+        "task": "translation",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "BLEU",
+        "direction": "higher",
+        "unit": "segments",
+        "n": 6750,
+        "score": 12.172057339520109,
+        "eligibility": "unavailable",
+        "turns": 6,
+        "active": 2,
+        "source_sha256": "1eda96047ada9133f1b7bc4bd99edb4059104a5ff5221a9489bbf873334792dd",
+        "case": "valid",
+        "predictions_sha256": "3211f9b4cdc66ce3010ad2b899857e973044d93dcd7386903e485ae5d67915f0",
+        "metrics_sha256": "c1d2bf017087ddbd9194cd9f7b400efc555e8fa350e8b1171645d407ad020ff3"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 2.053,
+          "cpu_s": 1.156,
+          "judge_s": 3.696
+        },
+        "harbor": {
+          "wall_s": 2.129,
+          "cpu_s": 1.23,
+          "judge_s": 3.638
+        }
+      },
+      "frozen_sha256": "4c0cc850cdf6ae6ec9b70d3c61f80d14dae5a503aaa943e59208a69ec7ef798d"
+    },
+    "rain": {
+      "summary": {
+        "task": "rain",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "CSI-M",
+        "direction": "higher",
+        "unit": "events",
+        "n": 256,
+        "score": 0.25729145591070324,
+        "eligibility": "unavailable",
+        "turns": 3,
+        "active": 2,
+        "source_sha256": "22df6d60e395ed3f2f6cbd48f5cca9d7adbe598fb40fa024676931328802293e",
+        "case": "valid",
+        "predictions_sha256": "c6a3433c6750da8ae02ccbb608ac95e9e98e5205b37818f1db3f5c2977327c2c",
+        "metrics_sha256": "e24a91cd1444aa8d80158a67b1874838fbd5f57de91f8c9acaf057663dec306f"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 1.802,
+          "cpu_s": 1.226,
+          "judge_s": 13.418
+        },
+        "harbor": {
+          "wall_s": 2.142,
+          "cpu_s": 1.522,
+          "judge_s": 14.537
+        }
+      },
+      "frozen_sha256": "4882f9d46e58a53238bef24277c33ef55ca83b3aa5f1e3204267cb5de23bb79d"
+    },
+    "vision": {
+      "summary": {
+        "task": "vision",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "mean_recall_pct",
+        "direction": "higher",
+        "unit": "queries",
+        "n": 6000,
+        "score": 0.5333333333333333,
+        "eligibility": "unavailable",
+        "turns": 3,
+        "active": 2,
+        "source_sha256": "3bdedee30bc37de22dfa1807fb2861c0f3ea712696572d7a9d314e73800a5f35",
+        "case": "valid",
+        "predictions_sha256": "35bdea6d59116513ba8b171bd38ad3dd63639c0062d3882c97103824f82743f2",
+        "metrics_sha256": "aa6200f4f56b03ab39a325685dd7b13f783416d42f1170ee3c3733766ea3c142"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 1.271,
+          "cpu_s": 0.71,
+          "judge_s": 1.549
+        },
+        "harbor": {
+          "wall_s": 1.445,
+          "cpu_s": 0.612,
+          "judge_s": 1.391
+        }
+      },
+      "frozen_sha256": "1debad12bd20318ffdd5f62d55cabb8fdbdf0d9388b56691a547dcce9751e67e"
+    },
+    "speech": {
+      "summary": {
+        "task": "speech",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "SI-SDRi (dB)",
+        "direction": "higher",
+        "unit": "mixtures",
+        "n": 3000,
+        "score": 0.0,
+        "eligibility": "unavailable",
+        "turns": 3,
+        "active": 2,
+        "source_sha256": "321dd5682a1ced2be063100c61d55a3a45b8d1ba88720b2446f3077415d66542",
+        "case": "valid",
+        "predictions_sha256": "2c95fdd79e475dec23ce064cdbdad7d13c3032f974d9c6b578bb638f3107655f",
+        "metrics_sha256": "8c48fa145c179b56774dffaae75bc9abc1ae41d35d32946a75d02ad7c4e5b86e"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 3.968,
+          "cpu_s": 3.186,
+          "judge_s": 25.658
+        },
+        "harbor": {
+          "wall_s": 3.402,
+          "cpu_s": 2.82,
+          "judge_s": 26.702
+        }
+      },
+      "frozen_sha256": "af1ad794147023dcfa28193e476ada798b40280f66063af91839101b03ea379d"
+    },
+    "detection": {
+      "summary": {
+        "task": "detection",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "VOC2007 mAP@0.5 (%)",
+        "direction": "higher",
+        "unit": "images",
+        "n": 4952,
+        "score": 0.0,
+        "eligibility": "unavailable",
+        "turns": 3,
+        "active": 2,
+        "source_sha256": "1972f47c4db19051d97abadb32bfb5c38f17e1584af32583c38b3315b6765e67",
+        "case": "valid",
+        "predictions_sha256": "74bb0e4cec4dfee71a3ddb48e7e52f24f7e51c71e28a84d910a3436cdae40083",
+        "metrics_sha256": "ad2baffd133d28d73173b967dcd5817f0421bda202e13b163dbdcb33fecac246"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 1.123,
+          "cpu_s": 0.154,
+          "judge_s": 2.228
+        },
+        "harbor": {
+          "wall_s": 0.971,
+          "cpu_s": 0.174,
+          "judge_s": 1.715
+        }
+      },
+      "frozen_sha256": "784b08ac91fb7c4d524ede908a3dab740f891bb0ea2d8d95283c98f8195c73cc"
+    },
+    "compression": {
+      "summary": {
+        "task": "compression",
+        "mode": "fixed",
+        "status": "scored",
+        "metric": "bits_per_byte",
+        "direction": "lower",
+        "unit": "100 MB file",
+        "n": 1,
+        "score": 3.381258,
+        "eligibility": "unavailable",
+        "turns": 3,
+        "active": 2,
+        "source_sha256": "52923e1c82b5cd3c6e54fdd0da1639366466efb8200eb85d8aac1f376e8a7f86",
+        "case": "valid",
+        "predictions_sha256": "f8f529b878cd383f97e5c4a7f16e82b74db9c6d1287a9bc52569216084514c94",
+        "metrics_sha256": "eaa3e1eff925aef05276abab9eae43031037b5507a3eb3920c1f536e694a68dd"
+      },
+      "timings": {
+        "direct": {
+          "wall_s": 5.108,
+          "cpu_s": 3.174,
+          "judge_s": 1.618
+        },
+        "harbor": {
+          "wall_s": 4.885,
+          "cpu_s": 3.118,
+          "judge_s": 1.888
+        }
+      },
+      "frozen_sha256": "9eb902ece20015342cc0038590cec886e3868c3efc3f96dfd54335265b6f915b"
+    }
+  }
+}

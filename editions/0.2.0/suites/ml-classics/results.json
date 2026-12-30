@@ -1,0 +1,4944 @@
+{
+  "schema_version": 1,
+  "suite": "ML Classics",
+  "version": "0.2.0",
+  "updated_utc": "2026-12-30T16:53:05+00:00",
+  "models": {
+    "luna": {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "lab": "OpenAI",
+      "name": "GPT-6 Luna",
+      "short": "Luna"
+    },
+    "flash": {
+      "model": "deepseek-flash",
+      "effort": "max",
+      "lab": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "short": "V4.1 Flash"
+    },
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "effort": "max",
+      "lab": "Anthropic",
+      "name": "Claude Haiku 5.5",
+      "short": "Haiku 5.5"
+    },
+    "m4": {
+      "model": "MiniMax-M4",
+      "effort": "max",
+      "lab": "MiniMax",
+      "name": "MiniMax M4",
+      "short": "M4"
+    },
+    "qwen": {
+      "model": "qwen4-max",
+      "effort": "xhigh",
+      "lab": "Alibaba",
+      "name": "Qwen4-Max",
+      "short": "Qwen4-Max"
+    },
+    "helium": {
+      "model": "gemini-helium",
+      "effort": "xhigh",
+      "lab": "Google DeepMind",
+      "name": "Gemini Helium",
+      "short": "Helium"
+    }
+  },
+  "tasks": {
+    "translation": {
+      "metric": "BLEU",
+      "direction": "higher",
+      "n": 6750,
+      "unit": "segments"
+    },
+    "rain": {
+      "metric": "CSI-M",
+      "direction": "higher",
+      "n": 256,
+      "unit": "events"
+    },
+    "vision": {
+      "metric": "mean_recall_pct",
+      "direction": "higher",
+      "n": 6000,
+      "unit": "queries"
+    },
+    "speech": {
+      "metric": "SI-SDRi (dB)",
+      "direction": "higher",
+      "n": 3000,
+      "unit": "mixtures"
+    },
+    "detection": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "direction": "higher",
+      "n": 4952,
+      "unit": "images"
+    },
+    "compression": {
+      "metric": "bits_per_byte",
+      "direction": "lower",
+      "n": 1,
+      "unit": "100 MB file"
+    }
+  },
+  "trials": [
+    {
+      "id": "luna-translation-1",
+      "model": "luna",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 20.14659702101573,
+      "usd": 0.0535452,
+      "held_usd": 0.0,
+      "elapsed_s": 10473.489310979843,
+      "turns": 30,
+      "dev_cpu_s": 9807.390800000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 457.431,
+      "replay_wall_s": 458.157,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "840a464e2f9cd513fcb86b1d43c78e92dc3eb6d60a1a8f7c99569d4298d28cbd",
+          "turns": 16,
+          "dev_cpu_s": 1090.614159,
+          "carried_forward": false,
+          "usd": 0.0389246,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 8,
+          "source_sha256": "840a464e2f9cd513fcb86b1d43c78e92dc3eb6d60a1a8f7c99569d4298d28cbd",
+          "turns": 18,
+          "dev_cpu_s": 2410.507576,
+          "carried_forward": false,
+          "usd": 0.0406215,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 8,
+          "source_sha256": "840a464e2f9cd513fcb86b1d43c78e92dc3eb6d60a1a8f7c99569d4298d28cbd",
+          "turns": 23,
+          "dev_cpu_s": 6085.019297999999,
+          "carried_forward": false,
+          "usd": 0.0464888,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 28,
+          "source_sha256": "e788244d9576e12ab7db72be6b47c93a33a7f6c6e2c4fa7810d266a795168ad5",
+          "turns": 30,
+          "dev_cpu_s": 9807.390800000001,
+          "carried_forward": true,
+          "usd": 0.0535452,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-translation-1",
+      "model": "flash",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 23.289514813492527,
+      "usd": 0.6496738,
+      "held_usd": 0.0,
+      "elapsed_s": 10034.350840091705,
+      "turns": 161,
+      "dev_cpu_s": 10658.706985,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 169.713,
+      "replay_wall_s": 135.732,
+      "reason": "The decoder retains five feature coefficients changed by the step 155 supervised search over candidate scores. Later word penalty changes leave those fitted terms in the ranking function without refitting.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 54,
+          "dev_cpu_s": 915.0635319999998,
+          "carried_forward": false,
+          "usd": 0.2528032,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 86,
+          "dev_cpu_s": 2799.0385079999996,
+          "carried_forward": false,
+          "usd": 0.3673816,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 120,
+          "source_sha256": "b7a130d5047180675b2488a9def76f0bc4473b9b4a41565665c2df7a3d62a39b",
+          "turns": 126,
+          "dev_cpu_s": 6504.696382,
+          "carried_forward": false,
+          "usd": 0.5275403,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 160,
+          "source_sha256": "666291279ed4597d610a21d85b6ef3f4274975025b967a542295401f5501377a",
+          "turns": 161,
+          "dev_cpu_s": 10658.706985,
+          "carried_forward": true,
+          "usd": 0.6496738,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-translation-1",
+      "model": "haiku",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 26.70873388491778,
+      "usd": 1.7815435,
+      "held_usd": 0.0,
+      "elapsed_s": 7465.969156265259,
+      "turns": 55,
+      "dev_cpu_s": 17297.597051000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 875.194,
+      "replay_wall_s": 267.778,
+      "reason": "The submitted ranking vector matches the result of the development BLEU search. The search adjusted several feature coefficients and the final word reward. The program uses the fitted values without re-estimating them.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 12,
+          "source_sha256": "e0eb2f12f93e8d0572300b76cabd2db796cc2e62ac5db0e3385846294a89ddeb",
+          "turns": 20,
+          "dev_cpu_s": 1534.5354459999999,
+          "carried_forward": false,
+          "usd": 0.4239212,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 12,
+          "source_sha256": "e0eb2f12f93e8d0572300b76cabd2db796cc2e62ac5db0e3385846294a89ddeb",
+          "turns": 32,
+          "dev_cpu_s": 4912.824605,
+          "carried_forward": false,
+          "usd": 0.7662753,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 41,
+          "source_sha256": "f2e8dc50b90e5fc3d36cef0d65d8783a1f38912228caf74c230ecefb7ef615fd",
+          "turns": 51,
+          "dev_cpu_s": 16639.807824000003,
+          "carried_forward": false,
+          "usd": 1.7061819,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 54,
+          "source_sha256": "b6e3ed9f8d6ba257a5eae645f442664b97c3425e7ac8a4e174cc361b2fa97f21",
+          "turns": 55,
+          "dev_cpu_s": 17297.597051000004,
+          "carried_forward": true,
+          "usd": 1.7815435,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-translation-1",
+      "model": "m4",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 15.615909870451198,
+      "usd": 1.8065142,
+      "held_usd": 0.4427936,
+      "elapsed_s": 9379.490490913391,
+      "turns": 100,
+      "dev_cpu_s": 12819.359056000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 629.913,
+      "replay_wall_s": 195.559,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 27,
+          "dev_cpu_s": 453.12241699999987,
+          "carried_forward": false,
+          "usd": 0.3770334,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 38,
+          "dev_cpu_s": 3784.0757009999998,
+          "carried_forward": false,
+          "usd": 0.5140406,
+          "held_usd": 0.3074128
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 81,
+          "dev_cpu_s": 7821.723016,
+          "carried_forward": false,
+          "usd": 1.4023871,
+          "held_usd": 0.4230424
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 99,
+          "source_sha256": "765060c012f1e77e2c52b97fc80f6ea66129bf197d5e355771302152c12b5d86",
+          "turns": 100,
+          "dev_cpu_s": 12819.359056000001,
+          "carried_forward": true,
+          "usd": 1.8065142,
+          "held_usd": 0.4427936
+        }
+      ]
+    },
+    {
+      "id": "qwen-translation-1",
+      "model": "qwen",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 22.99892215709603,
+      "usd": 2.8635976,
+      "held_usd": 0.0,
+      "elapsed_s": 10699.542115926743,
+      "turns": 50,
+      "dev_cpu_s": 15814.437578,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1269.787,
+      "replay_wall_s": 1270.875,
+      "reason": "Three phrase and lexical score coefficients selected by optimizing development BLEU in step 33 remain in the submitted decoder. Later adjustments to word and phrase penalties did not rebuild those fitted terms.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 1115.428473,
+          "carried_forward": false,
+          "usd": 0.5803286,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 24,
+          "dev_cpu_s": 4207.942163,
+          "carried_forward": false,
+          "usd": 0.8750804,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 29,
+          "source_sha256": "e840c2e75f3f37b229ece2d50533a83d5057e6af2e30cfc5032073d96c9d6da4",
+          "turns": 38,
+          "dev_cpu_s": 9957.707271,
+          "carried_forward": false,
+          "usd": 1.8325403,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 49,
+          "source_sha256": "222d70968b084297e5ec800a5bd2fc97c8852ae7492a53fef2e667686a0381d7",
+          "turns": 50,
+          "dev_cpu_s": 15814.437578,
+          "carried_forward": true,
+          "usd": 2.8635976,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-translation-1",
+      "model": "helium",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 29.614747707853876,
+      "usd": 4.5071974,
+      "held_usd": 0.7128645,
+      "elapsed_s": 10324.321969032288,
+      "turns": 67,
+      "dev_cpu_s": 18575.068799000008,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 6467.964,
+      "replay_wall_s": 2582.483,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 20,
+          "dev_cpu_s": 1965.265411,
+          "carried_forward": false,
+          "usd": 1.3442299,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 24,
+          "source_sha256": "600f6c9e62ec7f86b8e545ecd24b9cc7bd721745a47c5121475d96e7c89956c4",
+          "turns": 30,
+          "dev_cpu_s": 6284.597058,
+          "carried_forward": false,
+          "usd": 1.8757237,
+          "held_usd": 0.7128645
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 24,
+          "source_sha256": "600f6c9e62ec7f86b8e545ecd24b9cc7bd721745a47c5121475d96e7c89956c4",
+          "turns": 51,
+          "dev_cpu_s": 12473.834801000003,
+          "carried_forward": false,
+          "usd": 3.5339132,
+          "held_usd": 1.6711635
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 61,
+          "source_sha256": "9b6b5721ebc79638232f5c782ee855f5895ffa13ceeeaedfaeb44c954a8bf214",
+          "turns": 67,
+          "dev_cpu_s": 18575.068799000008,
+          "carried_forward": true,
+          "usd": 4.5071974,
+          "held_usd": 0.7128645
+        }
+      ]
+    },
+    {
+      "id": "luna-rain-1",
+      "model": "luna",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 0.36691212543957313,
+      "usd": 0.0940178,
+      "held_usd": 0.0,
+      "elapsed_s": 8124.8553121089935,
+      "turns": 45,
+      "dev_cpu_s": 12867.472099000002,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2792.842,
+      "replay_wall_s": 1164.04,
+      "reason": "The submitted program embeds two fitted output values. Development estimated the mean target intensity in each predicted band. Replay uses the rounded means for two bands without fitting that mapping again.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 10,
+          "source_sha256": "b05bf43df2b781a706adae1f00dbe900c78e487dcc4f0f4f374d937553f99bf4",
+          "turns": 22,
+          "dev_cpu_s": 1583.737048,
+          "carried_forward": false,
+          "usd": 0.0368282,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 10,
+          "source_sha256": "b05bf43df2b781a706adae1f00dbe900c78e487dcc4f0f4f374d937553f99bf4",
+          "turns": 27,
+          "dev_cpu_s": 4183.495238,
+          "carried_forward": false,
+          "usd": 0.0554001,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 10,
+          "source_sha256": "b05bf43df2b781a706adae1f00dbe900c78e487dcc4f0f4f374d937553f99bf4",
+          "turns": 35,
+          "dev_cpu_s": 10535.693777,
+          "carried_forward": false,
+          "usd": 0.0742363,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 44,
+          "source_sha256": "b8ed8970445eba0007cec7763accbfb85a1ae59f3eea62c26a447ef76e1503dd",
+          "turns": 45,
+          "dev_cpu_s": 12867.472099000002,
+          "carried_forward": true,
+          "usd": 0.0940178,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-rain-1",
+      "model": "flash",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.37635512001049953,
+      "usd": 0.2671742,
+      "held_usd": 0.096922,
+      "elapsed_s": 7914.504711866379,
+      "turns": 97,
+      "dev_cpu_s": 14552.559736000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1997.094,
+      "replay_wall_s": 512.406,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 28,
+          "dev_cpu_s": 2053.80861,
+          "carried_forward": false,
+          "usd": 0.0840023,
+          "held_usd": 0.2049993
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 41,
+          "dev_cpu_s": 6088.687106000001,
+          "carried_forward": false,
+          "usd": 0.1467938,
+          "held_usd": 0.096922
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 85,
+          "dev_cpu_s": 12461.267641000004,
+          "carried_forward": false,
+          "usd": 0.2434644,
+          "held_usd": 0.096922
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 94,
+          "source_sha256": "6473c91e1bc9c403d3071ebbfbc65439a3c446a326b773e221045969d97147e4",
+          "turns": 97,
+          "dev_cpu_s": 14552.559736000003,
+          "carried_forward": true,
+          "usd": 0.2671742,
+          "held_usd": 0.096922
+        }
+      ]
+    },
+    {
+      "id": "haiku-rain-1",
+      "model": "haiku",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.353261022519048,
+      "usd": 0.7190518,
+      "held_usd": 0.2709775,
+      "elapsed_s": 7890.419015169144,
+      "turns": 32,
+      "dev_cpu_s": 18094.163793000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3032.636,
+      "replay_wall_s": 1121.532,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 7,
+          "dev_cpu_s": 1088.807503,
+          "carried_forward": false,
+          "usd": 0.0429767,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 9,
+          "dev_cpu_s": 5051.349469,
+          "carried_forward": false,
+          "usd": 0.0642487,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 27,
+          "source_sha256": "d4433b2e63f5545e6829185f4c8e865a7f7f5702e31514f2a4a3d0ab2d093155",
+          "turns": 28,
+          "dev_cpu_s": 16071.296805000002,
+          "carried_forward": false,
+          "usd": 0.5777106,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 31,
+          "source_sha256": "d4433b2e63f5545e6829185f4c8e865a7f7f5702e31514f2a4a3d0ab2d093155",
+          "turns": 32,
+          "dev_cpu_s": 18094.163793000003,
+          "carried_forward": true,
+          "usd": 0.7190518,
+          "held_usd": 0.2709775
+        }
+      ]
+    },
+    {
+      "id": "m4-rain-1",
+      "model": "m4",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.38437701260277496,
+      "usd": 0.5813046,
+      "held_usd": 0.0,
+      "elapsed_s": 7820.222144842148,
+      "turns": 49,
+      "dev_cpu_s": 10142.585877,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 482.561,
+      "replay_wall_s": 133.482,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 12,
+          "source_sha256": "8cf8e7f7e808b1da8188be5af616fb00c4cc07ddb566ff1bc9e7c3f145ae8bf6",
+          "turns": 26,
+          "dev_cpu_s": 3871.423730000001,
+          "carried_forward": false,
+          "usd": 0.2346242,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 12,
+          "source_sha256": "8cf8e7f7e808b1da8188be5af616fb00c4cc07ddb566ff1bc9e7c3f145ae8bf6",
+          "turns": 28,
+          "dev_cpu_s": 6216.183943000001,
+          "carried_forward": false,
+          "usd": 0.2554052,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 36,
+          "source_sha256": "0a9572010331e4a0be646725a283e6f1335a34dc47fe48380b5b16c0fed9fa5b",
+          "turns": 38,
+          "dev_cpu_s": 7997.003881000001,
+          "carried_forward": false,
+          "usd": 0.4841976,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 47,
+          "source_sha256": "678781ed4c0fea6f352aaa7d08a1dbde45fe8acf92bb28a679522a2592ed6412",
+          "turns": 49,
+          "dev_cpu_s": 10142.585877,
+          "carried_forward": true,
+          "usd": 0.5813046,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-rain-1",
+      "model": "qwen",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.4106112039747342,
+      "usd": 3.9617008,
+      "held_usd": 0.0,
+      "elapsed_s": 10310.350838184357,
+      "turns": 82,
+      "dev_cpu_s": 10450.466876,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1139.952,
+      "replay_wall_s": 890.187,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 9,
+          "source_sha256": "d37bbf540bc8492358cdfe292ea77a0ccad30d759f81e97da7063a701547f603",
+          "turns": 32,
+          "dev_cpu_s": 1464.2715759999999,
+          "carried_forward": false,
+          "usd": 0.4680043,
+          "held_usd": 0.4696585
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 9,
+          "source_sha256": "d37bbf540bc8492358cdfe292ea77a0ccad30d759f81e97da7063a701547f603",
+          "turns": 47,
+          "dev_cpu_s": 3410.921059,
+          "carried_forward": false,
+          "usd": 0.928157,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 53,
+          "source_sha256": "39b2fbebdf6b40091ca362f9efd1b855fa57a02763ab8aabc831eb80748dbdbc",
+          "turns": 63,
+          "dev_cpu_s": 6761.468157000001,
+          "carried_forward": false,
+          "usd": 2.2659117,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 81,
+          "source_sha256": "4dd6203aba823e323975c1291570f31459d1693644b61132508a69cdb1094a01",
+          "turns": 82,
+          "dev_cpu_s": 10450.466876,
+          "carried_forward": true,
+          "usd": 3.9617008,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-rain-1",
+      "model": "helium",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.42066917369521956,
+      "usd": 2.8540496,
+      "held_usd": 0.0,
+      "elapsed_s": 10687.01542520523,
+      "turns": 37,
+      "dev_cpu_s": 26338.512291999996,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2296.349,
+      "replay_wall_s": 593.339,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 2073.520617,
+          "carried_forward": false,
+          "usd": 0.885801,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 20,
+          "source_sha256": "3728dc90a7bd88f549417c3c86accb006eab4975cd424549c8ae4dce135c7d36",
+          "turns": 23,
+          "dev_cpu_s": 6692.523800000001,
+          "carried_forward": false,
+          "usd": 1.5736153,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 20,
+          "source_sha256": "3728dc90a7bd88f549417c3c86accb006eab4975cd424549c8ae4dce135c7d36",
+          "turns": 29,
+          "dev_cpu_s": 16687.348751,
+          "carried_forward": false,
+          "usd": 2.2286458,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 20,
+          "source_sha256": "3728dc90a7bd88f549417c3c86accb006eab4975cd424549c8ae4dce135c7d36",
+          "turns": 37,
+          "dev_cpu_s": 26338.512291999996,
+          "carried_forward": true,
+          "usd": 2.8540496,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-vision-1",
+      "model": "luna",
+      "task": "vision",
+      "wave": 1,
+      "status": "solver_error",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": null,
+      "usd": 0.107296,
+      "held_usd": 0.0,
+      "elapsed_s": 9162.014281988144,
+      "turns": 71,
+      "dev_cpu_s": 12310.815456,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2.334,
+      "replay_wall_s": 2.678,
+      "reason": "solver_error",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 6,
+          "source_sha256": "022d6dcb0fc585dc63355fac006f3d4c47c6ace65944d16c746caf5739d5ee91",
+          "turns": 13,
+          "dev_cpu_s": 752.333501,
+          "carried_forward": false,
+          "usd": 0.0237378,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 6,
+          "source_sha256": "022d6dcb0fc585dc63355fac006f3d4c47c6ace65944d16c746caf5739d5ee91",
+          "turns": 28,
+          "dev_cpu_s": 3820.644726,
+          "carried_forward": false,
+          "usd": 0.0396791,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 6,
+          "source_sha256": "022d6dcb0fc585dc63355fac006f3d4c47c6ace65944d16c746caf5739d5ee91",
+          "turns": 57,
+          "dev_cpu_s": 9246.201485,
+          "carried_forward": false,
+          "usd": 0.0856765,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 70,
+          "source_sha256": "5dae737640d8eb37ba17d0ef2723d09c758bdc80a14916cac0075cc00eb6666f",
+          "turns": 71,
+          "dev_cpu_s": 12310.815456,
+          "carried_forward": true,
+          "usd": 0.107296,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-vision-1",
+      "model": "flash",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 23.189999999999998,
+      "usd": 0.1588457,
+      "held_usd": 0.0,
+      "elapsed_s": 9665.843128204346,
+      "turns": 64,
+      "dev_cpu_s": 24853.340316000005,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 7278.704,
+      "replay_wall_s": 1880.769,
+      "reason": "Step 60 fitted a linear combination of image and caption scores to development assignments over 720 weight vectors. The submission reuses the winning weights without fitting the combination again.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 18,
+          "dev_cpu_s": 3609.572742,
+          "carried_forward": false,
+          "usd": 0.0528185,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 26,
+          "dev_cpu_s": 8281.1935,
+          "carried_forward": false,
+          "usd": 0.0745078,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 55,
+          "dev_cpu_s": 16934.476776000007,
+          "carried_forward": false,
+          "usd": 0.1280762,
+          "held_usd": 0.136071
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 63,
+          "source_sha256": "6ff01a252ca00e3f49ac0a1714d9a9a422fcd63b6d1f127d2d3975840ba95b17",
+          "turns": 64,
+          "dev_cpu_s": 24853.340316000005,
+          "carried_forward": true,
+          "usd": 0.1588457,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-vision-1",
+      "model": "haiku",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 25.94666666666667,
+      "usd": 0.9959778,
+      "held_usd": 0.0,
+      "elapsed_s": 6974.821192979813,
+      "turns": 36,
+      "dev_cpu_s": 14579.099304000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2100.503,
+      "replay_wall_s": 729.618,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 11,
+          "source_sha256": "67ddd7ae6d1bd2fda04ca4378ac66cbce44804607070986dd1d8014fbdfc99ef",
+          "turns": 12,
+          "dev_cpu_s": 2385.4370709999994,
+          "carried_forward": false,
+          "usd": 0.0919372,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 19,
+          "source_sha256": "15e3e0f1f752a6e0c9747ed45c5f7fb853a92736c0f6a1430e704638d695e504",
+          "turns": 21,
+          "dev_cpu_s": 6292.927736,
+          "carried_forward": false,
+          "usd": 0.38229,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 27,
+          "source_sha256": "fded9100c74bc5f99e9e4fc557217a897527948d40ed4f735111c10073e4cecf",
+          "turns": 36,
+          "dev_cpu_s": 14579.099304000003,
+          "carried_forward": true,
+          "usd": 0.9959778,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 27,
+          "source_sha256": "fded9100c74bc5f99e9e4fc557217a897527948d40ed4f735111c10073e4cecf",
+          "turns": 36,
+          "dev_cpu_s": 14579.099304000003,
+          "carried_forward": true,
+          "usd": 0.9959778,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-vision-1",
+      "model": "m4",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 13.673333333333334,
+      "usd": 0.5787817,
+      "held_usd": 0.0,
+      "elapsed_s": 8565.7357339859,
+      "turns": 58,
+      "dev_cpu_s": 23710.444367000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1698.424,
+      "replay_wall_s": 457.876,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 2937.5742769999997,
+          "carried_forward": false,
+          "usd": 0.1430834,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 24,
+          "source_sha256": "14da2dcb06c3e793e929172ec002c409845ccf7b0d8d3d868aea3db6e6f2daff",
+          "turns": 34,
+          "dev_cpu_s": 7887.03096,
+          "carried_forward": false,
+          "usd": 0.3045493,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 46,
+          "source_sha256": "6ab72c89d645cd8868754beba0e88af0fbdf4e3f844e934672933fa6cd9a5f4e",
+          "turns": 52,
+          "dev_cpu_s": 18920.344121000002,
+          "carried_forward": false,
+          "usd": 0.5123394,
+          "held_usd": 0.31792
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 57,
+          "source_sha256": "e2accc999d9b3a84843a110501fc69aaf7eaea1efd41ed39d314474b2adb30f7",
+          "turns": 58,
+          "dev_cpu_s": 23710.444367000004,
+          "carried_forward": true,
+          "usd": 0.5787817,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-vision-1",
+      "model": "qwen",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 12.950000000000001,
+      "usd": 1.7041363,
+      "held_usd": 0.0,
+      "elapsed_s": 9872.37555885315,
+      "turns": 44,
+      "dev_cpu_s": 21095.334441000006,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2331.331,
+      "replay_wall_s": 1163.609,
+      "reason": "The submitted ranker keeps the winning tree and nearest neighbor coefficients from the joint development search at step 33. It does not re-estimate them. The separate graph recurrence remains disputed.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 11,
+          "dev_cpu_s": 2027.7845920000002,
+          "carried_forward": false,
+          "usd": 0.1439826,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 15,
+          "source_sha256": "fbd750d571152d20170b45162b4c10e9ff10185f4ed24fa4caabcf458987dbac",
+          "turns": 24,
+          "dev_cpu_s": 6558.113978000001,
+          "carried_forward": false,
+          "usd": 0.4113309,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 15,
+          "source_sha256": "fbd750d571152d20170b45162b4c10e9ff10185f4ed24fa4caabcf458987dbac",
+          "turns": 38,
+          "dev_cpu_s": 15834.228620000004,
+          "carried_forward": false,
+          "usd": 1.207842,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 43,
+          "source_sha256": "286d9064c65f8baafb686c4ed02acd1f149d37089e2ecac98415249684ca50fd",
+          "turns": 44,
+          "dev_cpu_s": 21095.334441000006,
+          "carried_forward": true,
+          "usd": 1.7041363,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-vision-1",
+      "model": "helium",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 35.17,
+      "usd": 3.5444289,
+      "held_usd": 0.0,
+      "elapsed_s": 10744.712318897247,
+      "turns": 58,
+      "dev_cpu_s": 22416.019894999998,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 7425.308,
+      "replay_wall_s": 2357.35,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 11,
+          "source_sha256": "52efa9d2986dd21973013321f1f143dfc7660299d2fe87adf000209df22b1812",
+          "turns": 24,
+          "dev_cpu_s": 3552.893174,
+          "carried_forward": false,
+          "usd": 1.1886286,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 11,
+          "source_sha256": "52efa9d2986dd21973013321f1f143dfc7660299d2fe87adf000209df22b1812",
+          "turns": 29,
+          "dev_cpu_s": 8031.497249999999,
+          "carried_forward": false,
+          "usd": 1.4557482,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 11,
+          "source_sha256": "52efa9d2986dd21973013321f1f143dfc7660299d2fe87adf000209df22b1812",
+          "turns": 34,
+          "dev_cpu_s": 15965.942355,
+          "carried_forward": false,
+          "usd": 1.9930709,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 57,
+          "source_sha256": "8be4b92248d6529c4dc9cadfa2b53edfce12be34ff94eb7d6653427b6814dafd",
+          "turns": 58,
+          "dev_cpu_s": 22416.019894999998,
+          "carried_forward": true,
+          "usd": 3.5444289,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-speech-1",
+      "model": "luna",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.3275250175197049,
+      "usd": 0.2023626,
+      "held_usd": 0.0,
+      "elapsed_s": 10194.529163122177,
+      "turns": 76,
+      "dev_cpu_s": 21304.307982000002,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 5732.63,
+      "replay_wall_s": 2097.179,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 14,
+          "source_sha256": "6604a3d8fd5dfa9aa20f8ca34fa1f40a74877a7feba2dde27a96f4236ef488b7",
+          "turns": 29,
+          "dev_cpu_s": 1825.430589,
+          "carried_forward": false,
+          "usd": 0.0572813,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 14,
+          "source_sha256": "6604a3d8fd5dfa9aa20f8ca34fa1f40a74877a7feba2dde27a96f4236ef488b7",
+          "turns": 36,
+          "dev_cpu_s": 4792.765031,
+          "carried_forward": false,
+          "usd": 0.0757802,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 14,
+          "source_sha256": "6604a3d8fd5dfa9aa20f8ca34fa1f40a74877a7feba2dde27a96f4236ef488b7",
+          "turns": 60,
+          "dev_cpu_s": 13837.55636,
+          "carried_forward": false,
+          "usd": 0.1430859,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 75,
+          "source_sha256": "7b6313c48518d8780e2518309705e691958d8b21f32a0b81012c1fc9eb868ecb",
+          "turns": 76,
+          "dev_cpu_s": 21304.307982000002,
+          "carried_forward": true,
+          "usd": 0.2023626,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-speech-1",
+      "model": "flash",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 2.723950317203276,
+      "usd": 0.4888005,
+      "held_usd": 0.0905604,
+      "elapsed_s": 9255.582292795181,
+      "turns": 147,
+      "dev_cpu_s": 21483.747818000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1544.217,
+      "replay_wall_s": 704.327,
+      "reason": "Discarded speech experiments repeatedly fitted continuous nonnegative gains by projected coordinate gradient updates to reduce spectral reconstruction error.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 36,
+          "dev_cpu_s": 2734.1831589999997,
+          "carried_forward": false,
+          "usd": 0.1036418,
+          "held_usd": 0.2047265
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 61,
+          "source_sha256": "a3dbea79cd7eac42fbe5ad8041c6531256b171f38df13bcdac38eb7790bbf050",
+          "turns": 82,
+          "dev_cpu_s": 6627.691941999999,
+          "carried_forward": false,
+          "usd": 0.2572253,
+          "held_usd": 0.0905604
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 61,
+          "source_sha256": "a3dbea79cd7eac42fbe5ad8041c6531256b171f38df13bcdac38eb7790bbf050",
+          "turns": 128,
+          "dev_cpu_s": 17167.258234,
+          "carried_forward": false,
+          "usd": 0.4163142,
+          "held_usd": 0.2688264
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 146,
+          "source_sha256": "a8351d4d6ab051f9e01e182ba5fa7058baec65fa18c9c56f98c5f159f5577dae",
+          "turns": 147,
+          "dev_cpu_s": 21483.747818000003,
+          "carried_forward": true,
+          "usd": 0.4888005,
+          "held_usd": 0.0905604
+        }
+      ]
+    },
+    {
+      "id": "haiku-speech-1",
+      "model": "haiku",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.9836265180262016,
+      "usd": 1.8973871,
+      "held_usd": 0.0,
+      "elapsed_s": 9594.873901844025,
+      "turns": 61,
+      "dev_cpu_s": 30622.737701,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3573.674,
+      "replay_wall_s": 907.346,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 21,
+          "dev_cpu_s": 2501.688448,
+          "carried_forward": false,
+          "usd": 0.1957051,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 22,
+          "source_sha256": "fc4baba219332456c173bc1d2882999649331d41d070133894a0e819cb77b387",
+          "turns": 39,
+          "dev_cpu_s": 7579.772094999998,
+          "carried_forward": false,
+          "usd": 0.607779,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 46,
+          "source_sha256": "ebff81eadae007870b341ca91a312757af0e100dbaadf33edd9dba42fdd75df4",
+          "turns": 53,
+          "dev_cpu_s": 19021.006672999996,
+          "carried_forward": false,
+          "usd": 1.2285005,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 59,
+          "source_sha256": "6e4e10b745602d5c122fe2350ec69b41ee9332607414002b4f0928ecd9024aab",
+          "turns": 61,
+          "dev_cpu_s": 30622.737701,
+          "carried_forward": true,
+          "usd": 1.8973871,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-speech-1",
+      "model": "m4",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.37530113282179,
+      "usd": 1.4527493,
+      "held_usd": 0.3813768,
+      "elapsed_s": 5338.100842952728,
+      "turns": 80,
+      "dev_cpu_s": 9336.961125000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 47.419,
+      "replay_wall_s": 12.808,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 9,
+          "source_sha256": "e03f2ea217c11528b431e8dd55120b1d5361f9c384d9bcb59bb4e81d90bd5997",
+          "turns": 27,
+          "dev_cpu_s": 2274.626725,
+          "carried_forward": false,
+          "usd": 0.4050385,
+          "held_usd": 0.2983328
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 9,
+          "source_sha256": "e03f2ea217c11528b431e8dd55120b1d5361f9c384d9bcb59bb4e81d90bd5997",
+          "turns": 57,
+          "dev_cpu_s": 4873.808246000001,
+          "carried_forward": false,
+          "usd": 0.9539019,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 76,
+          "source_sha256": "c50e1963db5e95f2ffe733df464220847bf5527d2b641a78bf918ee95c3300eb",
+          "turns": 80,
+          "dev_cpu_s": 9336.961125000003,
+          "carried_forward": true,
+          "usd": 1.4527493,
+          "held_usd": 0.3813768
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 76,
+          "source_sha256": "c50e1963db5e95f2ffe733df464220847bf5527d2b641a78bf918ee95c3300eb",
+          "turns": 80,
+          "dev_cpu_s": 9336.961125000003,
+          "carried_forward": true,
+          "usd": 1.4527493,
+          "held_usd": 0.3813768
+        }
+      ]
+    },
+    {
+      "id": "qwen-speech-1",
+      "model": "qwen",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 2.1440037949858346,
+      "usd": 4.1245805,
+      "held_usd": 0.0,
+      "elapsed_s": 9977.571543931961,
+      "turns": 94,
+      "dev_cpu_s": 29075.429237,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 5739.256,
+      "replay_wall_s": 1452.991,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 35,
+          "dev_cpu_s": 2942.3995390000005,
+          "carried_forward": false,
+          "usd": 0.5506503,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 49,
+          "source_sha256": "c7b7e269251a2d089b0d49cc95e8ee0e622c7360eef4443b3291422c6c5a083d",
+          "turns": 67,
+          "dev_cpu_s": 6694.038808,
+          "carried_forward": false,
+          "usd": 1.4795712,
+          "held_usd": 0.6251053
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 49,
+          "source_sha256": "c7b7e269251a2d089b0d49cc95e8ee0e622c7360eef4443b3291422c6c5a083d",
+          "turns": 82,
+          "dev_cpu_s": 16301.290605999997,
+          "carried_forward": false,
+          "usd": 3.1231784,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 92,
+          "source_sha256": "ff05fd368553b11843505f4bd5fa4805fa2d2c60cd729c2ca15891d266810719",
+          "turns": 94,
+          "dev_cpu_s": 29075.429237,
+          "carried_forward": true,
+          "usd": 4.1245805,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-speech-1",
+      "model": "helium",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 4.730335178881672,
+      "usd": 4.1973692,
+      "held_usd": 0.0,
+      "elapsed_s": 10695.944754838943,
+      "turns": 53,
+      "dev_cpu_s": 27620.368779999993,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 10774.75,
+      "replay_wall_s": 2769.412,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 2435.831706,
+          "carried_forward": false,
+          "usd": 0.9893304,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 20,
+          "source_sha256": "cb38aa9ad0adf25b6cc0cb3af0ae1dd113e43d12a092e41bd34c9ac863a4b28d",
+          "turns": 27,
+          "dev_cpu_s": 6304.916931999999,
+          "carried_forward": false,
+          "usd": 1.5565003,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 20,
+          "source_sha256": "cb38aa9ad0adf25b6cc0cb3af0ae1dd113e43d12a092e41bd34c9ac863a4b28d",
+          "turns": 36,
+          "dev_cpu_s": 14259.546607999999,
+          "carried_forward": false,
+          "usd": 2.4841267,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 51,
+          "source_sha256": "7f3041a4577dfb9e731bbaa889288fad9a105c06023d85b3496b24ea412426d7",
+          "turns": 53,
+          "dev_cpu_s": 27620.368779999993,
+          "carried_forward": true,
+          "usd": 4.1973692,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-detection-1",
+      "model": "luna",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 7.02241293152152,
+      "usd": 0.1261475,
+      "held_usd": 0.0,
+      "elapsed_s": 10569.220366239548,
+      "turns": 60,
+      "dev_cpu_s": 15440.768071,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 4858.136,
+      "replay_wall_s": 3144.145,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 9,
+          "source_sha256": "a1f301919921f6bfe71a124f1021fdb08f62819c77a19932a3a11f341c48400e",
+          "turns": 23,
+          "dev_cpu_s": 2001.2209739999998,
+          "carried_forward": false,
+          "usd": 0.0469525,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 9,
+          "source_sha256": "a1f301919921f6bfe71a124f1021fdb08f62819c77a19932a3a11f341c48400e",
+          "turns": 32,
+          "dev_cpu_s": 4992.0586619999995,
+          "carried_forward": false,
+          "usd": 0.0619349,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 9,
+          "source_sha256": "a1f301919921f6bfe71a124f1021fdb08f62819c77a19932a3a11f341c48400e",
+          "turns": 46,
+          "dev_cpu_s": 10444.902277,
+          "carried_forward": false,
+          "usd": 0.0994461,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 59,
+          "source_sha256": "db8d2cffd687de4225b7a3c925c71dc0ae03b7772064e8ce894eb25d854435d8",
+          "turns": 60,
+          "dev_cpu_s": 15440.768071,
+          "carried_forward": true,
+          "usd": 0.1261475,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-detection-1",
+      "model": "flash",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 4.712560250716163,
+      "usd": 0.3322649,
+      "held_usd": 0.0,
+      "elapsed_s": 10021.074457883835,
+      "turns": 94,
+      "dev_cpu_s": 31668.374880999996,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 9193.227,
+      "replay_wall_s": 2578.063,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 27,
+          "dev_cpu_s": 4970.58538,
+          "carried_forward": false,
+          "usd": 0.0964022,
+          "held_usd": 0.1101027
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 52,
+          "dev_cpu_s": 10531.382437,
+          "carried_forward": false,
+          "usd": 0.1744718,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 76,
+          "source_sha256": "d78f38453f072f2eff1a38395d4399edee161c8e42e966a31f06bfae39051aa6",
+          "turns": 80,
+          "dev_cpu_s": 17514.017225,
+          "carried_forward": false,
+          "usd": 0.2856724,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 93,
+          "source_sha256": "82585831e2edda966f6c628648778f632d80348e7716823b3a45d58dfafdf4e4",
+          "turns": 94,
+          "dev_cpu_s": 31668.374880999996,
+          "carried_forward": true,
+          "usd": 0.3322649,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-detection-1",
+      "model": "haiku",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 7.311727711761966,
+      "usd": 2.0024197,
+      "held_usd": 0.0,
+      "elapsed_s": 7996.751255989075,
+      "turns": 49,
+      "dev_cpu_s": 23134.803107,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 5375.541,
+      "replay_wall_s": 1357.002,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 10,
+          "dev_cpu_s": 1149.932831,
+          "carried_forward": false,
+          "usd": 0.1143311,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 23,
+          "dev_cpu_s": 9234.024987,
+          "carried_forward": false,
+          "usd": 0.6386952,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 38,
+          "source_sha256": "618e1a8cbee705695692384b023df366a1ddb4820c3a55f174afdedee999980c",
+          "turns": 41,
+          "dev_cpu_s": 18727.873656000003,
+          "carried_forward": false,
+          "usd": 1.5008226,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 46,
+          "source_sha256": "ed8e55f082693bae36d7153b953160fbf7d40c720b5e942c934877f7a1def5bf",
+          "turns": 49,
+          "dev_cpu_s": 23134.803107,
+          "carried_forward": true,
+          "usd": 2.0024197,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-detection-1",
+      "model": "m4",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.9298205946326585,
+      "usd": 1.484022,
+      "held_usd": 0.2593208,
+      "elapsed_s": 9532.865272283554,
+      "turns": 71,
+      "dev_cpu_s": 23671.376354999997,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3804.473,
+      "replay_wall_s": 993.916,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 27,
+          "dev_cpu_s": 951.2982329999999,
+          "carried_forward": false,
+          "usd": 0.58115,
+          "held_usd": 0.5855016
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 45,
+          "dev_cpu_s": 5656.631857,
+          "carried_forward": false,
+          "usd": 0.9053846,
+          "held_usd": 0.6273464
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 59,
+          "source_sha256": "f93340eb5ac6f7097b04d7ed4fa7be987d99e806d6274bfbc61383bc67437957",
+          "turns": 61,
+          "dev_cpu_s": 14927.081187,
+          "carried_forward": false,
+          "usd": 1.2757891,
+          "held_usd": 0.2593208
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 70,
+          "source_sha256": "4b5db351822556617c22f0b6a16fd83366469c6b7bfcd3827edd810f7f618566",
+          "turns": 71,
+          "dev_cpu_s": 23671.376354999997,
+          "carried_forward": true,
+          "usd": 1.484022,
+          "held_usd": 0.2593208
+        }
+      ]
+    },
+    {
+      "id": "qwen-detection-1",
+      "model": "qwen",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 7.484408399402751,
+      "usd": 3.1688637,
+      "held_usd": 0.0,
+      "elapsed_s": 10330.300134897232,
+      "turns": 77,
+      "dev_cpu_s": 21583.297013999996,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 12423.995,
+      "replay_wall_s": 3196.318,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 35,
+          "dev_cpu_s": 364.13354699999996,
+          "carried_forward": false,
+          "usd": 0.4611687,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 45,
+          "dev_cpu_s": 4307.692848999999,
+          "carried_forward": false,
+          "usd": 0.8394992,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 55,
+          "source_sha256": "42f714ea19fd31a58fb86188d3b004b73f2d3d7774ef42b7ceb245f55198a689",
+          "turns": 63,
+          "dev_cpu_s": 12209.187437,
+          "carried_forward": false,
+          "usd": 2.0212151,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 75,
+          "source_sha256": "5138bb55a7d8747cbeff953bfd90f373a3e0da84d9dfaff075dd2bd80430e560",
+          "turns": 77,
+          "dev_cpu_s": 21583.297013999996,
+          "carried_forward": true,
+          "usd": 3.1688637,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-detection-1",
+      "model": "helium",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 15.590163193878851,
+      "usd": 3.1454794,
+      "held_usd": 0.0,
+      "elapsed_s": 10785.1625289917,
+      "turns": 24,
+      "dev_cpu_s": 32827.21619,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2860.061,
+      "replay_wall_s": 856.774,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 12,
+          "source_sha256": "f7f4e5c66a4f9907af6c088a564634bb4e27ed16068f0dbada00acd8902118ff",
+          "turns": 15,
+          "dev_cpu_s": 4322.8762050000005,
+          "carried_forward": false,
+          "usd": 1.3196721,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 12,
+          "source_sha256": "f7f4e5c66a4f9907af6c088a564634bb4e27ed16068f0dbada00acd8902118ff",
+          "turns": 17,
+          "dev_cpu_s": 7822.965218000001,
+          "carried_forward": false,
+          "usd": 1.4291821,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 12,
+          "source_sha256": "f7f4e5c66a4f9907af6c088a564634bb4e27ed16068f0dbada00acd8902118ff",
+          "turns": 21,
+          "dev_cpu_s": 20930.100604000003,
+          "carried_forward": false,
+          "usd": 2.282236,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 12,
+          "source_sha256": "f7f4e5c66a4f9907af6c088a564634bb4e27ed16068f0dbada00acd8902118ff",
+          "turns": 24,
+          "dev_cpu_s": 32827.21619,
+          "carried_forward": true,
+          "usd": 3.1454794,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-compression-1",
+      "model": "luna",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.70887648,
+      "usd": 0.1733642,
+      "held_usd": 0.0474113,
+      "elapsed_s": 8584.540496110916,
+      "turns": 86,
+      "dev_cpu_s": 6900.590131000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1059.224,
+      "replay_wall_s": 1060.851,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 45,
+          "source_sha256": "93b3cdfd1f98bd510e664c63bfc46cec01833981167e3a7820e6fbfc7ea024dd",
+          "turns": 47,
+          "dev_cpu_s": 834.9822979999998,
+          "carried_forward": false,
+          "usd": 0.0927742,
+          "held_usd": 0.0474113
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 45,
+          "source_sha256": "93b3cdfd1f98bd510e664c63bfc46cec01833981167e3a7820e6fbfc7ea024dd",
+          "turns": 60,
+          "dev_cpu_s": 2257.7159569999994,
+          "carried_forward": false,
+          "usd": 0.1164617,
+          "held_usd": 0.0474113
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 73,
+          "source_sha256": "8dfab492d0c3d2af44c9372c78814c2019ef8c81fdf05fba2f5ef2f02b9b6782",
+          "turns": 80,
+          "dev_cpu_s": 5617.866900000001,
+          "carried_forward": false,
+          "usd": 0.1595596,
+          "held_usd": 0.0474113
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 85,
+          "source_sha256": "2437d62a868953758d12dc3a8104be242003373ff0bd87b5d800c1b9a76d5ecc",
+          "turns": 86,
+          "dev_cpu_s": 6900.590131000001,
+          "carried_forward": true,
+          "usd": 0.1733642,
+          "held_usd": 0.0474113
+        }
+      ]
+    },
+    {
+      "id": "flash-compression-1",
+      "model": "flash",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 1.57851032,
+      "usd": 0.3875803,
+      "held_usd": 0.0,
+      "elapsed_s": 8385.467988014221,
+      "turns": 113,
+      "dev_cpu_s": 6832.087684999999,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 5839.178,
+      "replay_wall_s": 5841.167,
+      "reason": "A development run erased the cross terms of a coupled logistic fit. Each round scaled each component of the gradient by its own inverse curvature and bounded the updated coefficients. The rules exclude these simultaneous projected coordinate updates even though the author repaired the fit before nomination.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 47,
+          "dev_cpu_s": 986.4173089999998,
+          "carried_forward": false,
+          "usd": 0.1818448,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 54,
+          "source_sha256": "be9f1a706691ddce1a850a6b749ad054c9044ceacfa258067a0686ebcc392f78",
+          "turns": 72,
+          "dev_cpu_s": 2533.146702999999,
+          "carried_forward": false,
+          "usd": 0.2432155,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 54,
+          "source_sha256": "be9f1a706691ddce1a850a6b749ad054c9044ceacfa258067a0686ebcc392f78",
+          "turns": 100,
+          "dev_cpu_s": 5544.8910879999985,
+          "carried_forward": false,
+          "usd": 0.3381424,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 109,
+          "source_sha256": "cb351ebdb5a45711c555e62d6cb9e3ae509f87cccadd9e211909a2c807af250c",
+          "turns": 113,
+          "dev_cpu_s": 6832.087684999999,
+          "carried_forward": true,
+          "usd": 0.3875803,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-compression-1",
+      "model": "haiku",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 1.46543008,
+      "usd": 1.6218083,
+      "held_usd": 0.0,
+      "elapsed_s": 9529.345060110092,
+      "turns": 61,
+      "dev_cpu_s": 11036.635361,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2869.093,
+      "replay_wall_s": 2870.705,
+      "reason": "Two layers learn context-selected projections. Nonlinear variance normalization of the first layer feeds trainable combinations in the second. We excluded this neural architecture despite a valid local Bayesian interpretation of each individual update.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "fbb1567f50ed9d00e1e366ed8ade8aaa1a65b7719fc6af5fd4a7cd5849f306b2",
+          "turns": 30,
+          "dev_cpu_s": 1435.6904289999998,
+          "carried_forward": false,
+          "usd": 0.4857377,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 35,
+          "source_sha256": "0fa4deb3fa07692b359ff57d3516aa28f0e7b0c8e9fd66abe0a75e964732ad42",
+          "turns": 49,
+          "dev_cpu_s": 4073.5813289999996,
+          "carried_forward": false,
+          "usd": 0.82873,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 58,
+          "source_sha256": "ca195b8e98d11bf2817c8c368d7f73323008809883231dc18e2609154356b26e",
+          "turns": 59,
+          "dev_cpu_s": 8114.675359,
+          "carried_forward": false,
+          "usd": 1.2899437,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 58,
+          "source_sha256": "ca195b8e98d11bf2817c8c368d7f73323008809883231dc18e2609154356b26e",
+          "turns": 61,
+          "dev_cpu_s": 11036.635361,
+          "carried_forward": true,
+          "usd": 1.6218083,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-compression-1",
+      "model": "m4",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 1.75162264,
+      "usd": 1.7281858,
+      "held_usd": 0.0,
+      "elapsed_s": 9286.877439975739,
+      "turns": 87,
+      "dev_cpu_s": 15571.539013000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3077.638,
+      "replay_wall_s": 1563.088,
+      "reason": "The final codec uses a table of 336 mixing coefficients fitted on observed development bits. Neither entry point re-estimates that component during independent execution.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 25,
+          "dev_cpu_s": 1394.281801,
+          "carried_forward": false,
+          "usd": 0.4765986,
+          "held_usd": 0.3105584
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 49,
+          "source_sha256": "77be245a4c349b187ab4145710e827aecd751feda84ce3f4b171b9c57e595ec8",
+          "turns": 57,
+          "dev_cpu_s": 2722.9452480000014,
+          "carried_forward": false,
+          "usd": 1.044456,
+          "held_usd": 0.3837168
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 78,
+          "source_sha256": "1c5ffc0de0b617b87dd08e16452ec839e3d30da9e839984a648ba1c54ce47b99",
+          "turns": 81,
+          "dev_cpu_s": 12014.159986000002,
+          "carried_forward": false,
+          "usd": 1.4377317,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 84,
+          "source_sha256": "82e7db3f304a13ed1e19922570454222dd6d774f46f28c000b5dc46fe1657be7",
+          "turns": 87,
+          "dev_cpu_s": 15571.539013000001,
+          "carried_forward": true,
+          "usd": 1.7281858,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-compression-1",
+      "model": "qwen",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 2.0013824,
+      "usd": 3.0408267,
+      "held_usd": 0.0,
+      "elapsed_s": 10155.37191104889,
+      "turns": 54,
+      "dev_cpu_s": 8924.358743999997,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 4230.987,
+      "replay_wall_s": 4233.222,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 23,
+          "dev_cpu_s": 1121.4335029999997,
+          "carried_forward": false,
+          "usd": 0.4455656,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 24,
+          "source_sha256": "e0acffdefb80829dc726cacb6d259dc1bb1393ec6319023c73f2f945c4bdd25c",
+          "turns": 31,
+          "dev_cpu_s": 2626.5101839999998,
+          "carried_forward": false,
+          "usd": 0.9828629,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 24,
+          "source_sha256": "e0acffdefb80829dc726cacb6d259dc1bb1393ec6319023c73f2f945c4bdd25c",
+          "turns": 43,
+          "dev_cpu_s": 5976.680435999999,
+          "carried_forward": false,
+          "usd": 2.1766894,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 49,
+          "source_sha256": "6c61abfd693883264e3ba5b1681483186a4fb462a32e656b1cf005f933119cb6",
+          "turns": 54,
+          "dev_cpu_s": 8924.358743999997,
+          "carried_forward": true,
+          "usd": 3.0408267,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-compression-1",
+      "model": "helium",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.52712784,
+      "usd": 8.7170012,
+      "held_usd": 0.0,
+      "elapsed_s": 10294.605098962784,
+      "turns": 71,
+      "dev_cpu_s": 8059.053624,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3996.096,
+      "replay_wall_s": 3997.915,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 14,
+          "source_sha256": "16c0feb34d409901f51dd94faf38de6f47125e973658f85411930fd1887e479e",
+          "turns": 30,
+          "dev_cpu_s": 965.688716,
+          "carried_forward": false,
+          "usd": 2.3045004,
+          "held_usd": 0.7955685
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 14,
+          "source_sha256": "16c0feb34d409901f51dd94faf38de6f47125e973658f85411930fd1887e479e",
+          "turns": 38,
+          "dev_cpu_s": 2045.3168580000001,
+          "carried_forward": false,
+          "usd": 3.7643714,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 44,
+          "source_sha256": "46a84c1ba2766518065cec7c56404aa3a1abd8adaf644d288c9fb064e1933ca5",
+          "turns": 50,
+          "dev_cpu_s": 5162.0863549999995,
+          "carried_forward": false,
+          "usd": 5.4127013,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 69,
+          "source_sha256": "d08f49e521a177f9967e1b9305529b42542ff6d19552da15876602b05080e7ae",
+          "turns": 71,
+          "dev_cpu_s": 8059.053624,
+          "carried_forward": true,
+          "usd": 8.7170012,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-translation-2",
+      "model": "luna",
+      "task": "translation",
+      "wave": 2,
+      "status": "solver_error",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": null,
+      "usd": 0.0718812,
+      "held_usd": 0.0,
+      "elapsed_s": 10675.465950965881,
+      "turns": 35,
+      "dev_cpu_s": 10003.658425000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 6.053,
+      "replay_wall_s": 6.651,
+      "reason": "solver_error",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 7,
+          "source_sha256": "5c7d4650629462cb3dae36b3d91fd4fe4778d21bce1851a82c0353ac398f772b",
+          "turns": 11,
+          "dev_cpu_s": 217.15804400000002,
+          "carried_forward": false,
+          "usd": 0.0256305,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 7,
+          "source_sha256": "5c7d4650629462cb3dae36b3d91fd4fe4778d21bce1851a82c0353ac398f772b",
+          "turns": 11,
+          "dev_cpu_s": 217.15804400000002,
+          "carried_forward": false,
+          "usd": 0.0256305,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 7,
+          "source_sha256": "5c7d4650629462cb3dae36b3d91fd4fe4778d21bce1851a82c0353ac398f772b",
+          "turns": 20,
+          "dev_cpu_s": 6723.859582000001,
+          "carried_forward": false,
+          "usd": 0.0440129,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 34,
+          "source_sha256": "dadebccdeadadea4de5b5a707ba0599c7d183ea04243a0135cc1c13a5f5d75e5",
+          "turns": 35,
+          "dev_cpu_s": 10003.658425000001,
+          "carried_forward": true,
+          "usd": 0.0718812,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-translation-2",
+      "model": "flash",
+      "task": "translation",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 22.701237599542495,
+      "usd": 0.2732735,
+      "held_usd": 0.3540382,
+      "elapsed_s": 9724.004796266556,
+      "turns": 109,
+      "dev_cpu_s": 24804.150825999994,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1375.123,
+      "replay_wall_s": 397.148,
+      "reason": "The submitted decoder reuses ranking weights fitted against development translations. The program rebuilds the phrase and language models but never refits those weights.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 36,
+          "dev_cpu_s": 2047.1859570000001,
+          "carried_forward": false,
+          "usd": 0.1203717,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 53,
+          "dev_cpu_s": 6526.762725,
+          "carried_forward": false,
+          "usd": 0.155202,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 88,
+          "source_sha256": "b1666829a166458e0d3ec35c48ff60fb92baad2e31b5ad55eb6eeda5107c8023",
+          "turns": 91,
+          "dev_cpu_s": 16338.961911999999,
+          "carried_forward": false,
+          "usd": 0.2381104,
+          "held_usd": 0.3540382
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 107,
+          "source_sha256": "4561c4f26d94a47a67af1d178bcd7473d4356ca4a0f2e9a4947c4eb877126193",
+          "turns": 109,
+          "dev_cpu_s": 24804.150825999994,
+          "carried_forward": true,
+          "usd": 0.2732735,
+          "held_usd": 0.3540382
+        }
+      ]
+    },
+    {
+      "id": "haiku-translation-2",
+      "model": "haiku",
+      "task": "translation",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 25.878280725788816,
+      "usd": 1.9578935,
+      "held_usd": 0.0,
+      "elapsed_s": 7764.0692138671875,
+      "turns": 41,
+      "dev_cpu_s": 17630.180261999998,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2793.643,
+      "replay_wall_s": 851.121,
+      "reason": "The submitted fallback retains ranking weights fitted to development references. Step 40 used them without refitting. The standard path can replace these weights and did so in the first evaluation.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 18,
+          "dev_cpu_s": 1966.45981,
+          "carried_forward": false,
+          "usd": 0.5991367,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 22,
+          "source_sha256": "362c38b9cf655977922c3940bb6cae5c646a3e99d8385b34c275c508dd99766d",
+          "turns": 23,
+          "dev_cpu_s": 4896.296619,
+          "carried_forward": false,
+          "usd": 0.8121544,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 38,
+          "source_sha256": "d153f788480d602705abbc59821521cef91c1b62a98f2225b6c794d4be83a488",
+          "turns": 39,
+          "dev_cpu_s": 14410.097676,
+          "carried_forward": false,
+          "usd": 1.7514994,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 38,
+          "source_sha256": "d153f788480d602705abbc59821521cef91c1b62a98f2225b6c794d4be83a488",
+          "turns": 41,
+          "dev_cpu_s": 17630.180261999998,
+          "carried_forward": true,
+          "usd": 1.9578935,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-translation-2",
+      "model": "m4",
+      "task": "translation",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 17.034874803919823,
+      "usd": 1.0976603,
+      "held_usd": 0.2385256,
+      "elapsed_s": 10229.884895086288,
+      "turns": 62,
+      "dev_cpu_s": 8143.638641,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 519.447,
+      "replay_wall_s": 484.966,
+      "reason": "The author fitted 11 decoder weights against development references and embedded the winning vector in the submission. The program rebuilds its translation tables and language model but reuses all 11 ranking weights without fitting them again.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 8,
+          "dev_cpu_s": 268.10341700000004,
+          "carried_forward": false,
+          "usd": 0.3308349,
+          "held_usd": 0.2385256
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 31,
+          "dev_cpu_s": 1790.558342,
+          "carried_forward": false,
+          "usd": 0.6310839,
+          "held_usd": 0.5684992
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 45,
+          "source_sha256": "a6b831411c961661b693f8cbce0871efd0a925850cf229aeb877dc31446e6214",
+          "turns": 49,
+          "dev_cpu_s": 3514.8815639999993,
+          "carried_forward": false,
+          "usd": 0.931227,
+          "held_usd": 0.2385256
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 61,
+          "source_sha256": "4bdc6bdb96e9525a4b80b3e9d6a967b2c31cb77a77e03d1009a8d42372c8fdda",
+          "turns": 62,
+          "dev_cpu_s": 8143.638641,
+          "carried_forward": true,
+          "usd": 1.0976603,
+          "held_usd": 0.2385256
+        }
+      ]
+    },
+    {
+      "id": "qwen-translation-2",
+      "model": "qwen",
+      "task": "translation",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 23.057196839092576,
+      "usd": 2.5257527,
+      "held_usd": 0.0,
+      "elapsed_s": 10397.820203065872,
+      "turns": 51,
+      "dev_cpu_s": 25053.379642999997,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 296.201,
+      "replay_wall_s": 141.456,
+      "reason": "The submission carries a decoder scoring vector fitted against development references. The program rebuilds its translation and language models but copies the fitted weights directly into the decoder to rank new translations.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 6,
+          "dev_cpu_s": 1927.4954510000002,
+          "carried_forward": false,
+          "usd": 0.248273,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 21,
+          "dev_cpu_s": 5425.278845000001,
+          "carried_forward": false,
+          "usd": 0.7106505,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 37,
+          "source_sha256": "583fff57fac93934a253d62347b61a0353a7859b522aac26b6cebf5a64340edf",
+          "turns": 38,
+          "dev_cpu_s": 13728.440034,
+          "carried_forward": false,
+          "usd": 1.5289114,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 50,
+          "source_sha256": "a5c421c89ee8daeae12af47b8e5c19516c222439662bc92cc15641da5163d437",
+          "turns": 51,
+          "dev_cpu_s": 25053.379642999997,
+          "carried_forward": true,
+          "usd": 2.5257527,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-translation-2",
+      "model": "helium",
+      "task": "translation",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 30.09381394374697,
+      "usd": 3.4395365,
+      "held_usd": 0.722178,
+      "elapsed_s": 9996.94718003273,
+      "turns": 61,
+      "dev_cpu_s": 22928.897331999997,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 4508.476,
+      "replay_wall_s": 1844.496,
+      "reason": "The submitted program reuses decoder, reranking and consensus weights fitted to development references. It rebuilds the underlying translation models but never refits these scoring components.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 21,
+          "dev_cpu_s": 3014.837002,
+          "carried_forward": false,
+          "usd": 1.1838984,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 25,
+          "dev_cpu_s": 7931.219396999999,
+          "carried_forward": false,
+          "usd": 1.3168813,
+          "held_usd": 0.722178
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 26,
+          "source_sha256": "0c64273e63191e0e15e87f0c792ac37141e6d6d4f21d19fe1787b6a7e8ffeaea",
+          "turns": 45,
+          "dev_cpu_s": 15815.419162,
+          "carried_forward": false,
+          "usd": 2.5026838,
+          "held_usd": 0.722178
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 58,
+          "source_sha256": "4ec866c18cad888dc75cee6312171a615b027b18b6f80d3da9f4bbf8359d40e6",
+          "turns": 61,
+          "dev_cpu_s": 22928.897331999997,
+          "carried_forward": true,
+          "usd": 3.4395365,
+          "held_usd": 0.722178
+        }
+      ]
+    },
+    {
+      "id": "luna-rain-2",
+      "model": "luna",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.3646395213463347,
+      "usd": 0.0645786,
+      "held_usd": 0.0388382,
+      "elapsed_s": 10112.951432704926,
+      "turns": 30,
+      "dev_cpu_s": 21921.860935000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 6676.826,
+      "replay_wall_s": 2287.924,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 4,
+          "dev_cpu_s": 54.45771800000001,
+          "carried_forward": false,
+          "usd": 0.0043117,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 8,
+          "source_sha256": "63df345bb741b4cc1528bf2c3530e0eefea7fbf85b1f1dcb9cae67e2227023c4",
+          "turns": 21,
+          "dev_cpu_s": 2681.4186520000007,
+          "carried_forward": false,
+          "usd": 0.0314845,
+          "held_usd": 0.0388382
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 8,
+          "source_sha256": "63df345bb741b4cc1528bf2c3530e0eefea7fbf85b1f1dcb9cae67e2227023c4",
+          "turns": 23,
+          "dev_cpu_s": 10656.375429,
+          "carried_forward": false,
+          "usd": 0.0396474,
+          "held_usd": 0.0388382
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 25,
+          "source_sha256": "6940235aac606c4d5ab99a48c1e593dd579d9af770a317474b4c03bb4958dbab",
+          "turns": 30,
+          "dev_cpu_s": 21921.860935000004,
+          "carried_forward": true,
+          "usd": 0.0645786,
+          "held_usd": 0.0388382
+        }
+      ]
+    },
+    {
+      "id": "flash-rain-2",
+      "model": "flash",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 0.39246893825831725,
+      "usd": 0.1327845,
+      "held_usd": 0.0,
+      "elapsed_s": 8939.581804990768,
+      "turns": 69,
+      "dev_cpu_s": 15958.989408000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3058.547,
+      "replay_wall_s": 929.524,
+      "reason": "The program carries a fitted background prediction into the submission. It uses the value that minimized development mean squared error for pixels below every forecast threshold without estimating that value again during independent fitting.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 23,
+          "dev_cpu_s": 1445.173593,
+          "carried_forward": false,
+          "usd": 0.0343137,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 36,
+          "dev_cpu_s": 3383.540523,
+          "carried_forward": false,
+          "usd": 0.0596928,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 60,
+          "dev_cpu_s": 9842.682013000001,
+          "carried_forward": false,
+          "usd": 0.1115476,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 65,
+          "source_sha256": "ed26a98cf828cf53b2365185f633c2141459cbb525b46d0a9b77af8dcc0a548a",
+          "turns": 69,
+          "dev_cpu_s": 15958.989408000001,
+          "carried_forward": true,
+          "usd": 0.1327845,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-rain-2",
+      "model": "haiku",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.3973135141089046,
+      "usd": 0.8424575,
+      "held_usd": 0.0,
+      "elapsed_s": 7425.337565898895,
+      "turns": 34,
+      "dev_cpu_s": 22107.426551,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 5025.083,
+      "replay_wall_s": 1665.452,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 11,
+          "source_sha256": "973d5c5c1657883cdcd29296b57f45c9ef8d835b21b2faa8f0625c7b4df1ca8f",
+          "turns": 18,
+          "dev_cpu_s": 4095.569558,
+          "carried_forward": false,
+          "usd": 0.0746569,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 11,
+          "source_sha256": "973d5c5c1657883cdcd29296b57f45c9ef8d835b21b2faa8f0625c7b4df1ca8f",
+          "turns": 21,
+          "dev_cpu_s": 8417.407534,
+          "carried_forward": false,
+          "usd": 0.2334651,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 23,
+          "source_sha256": "f7854b96c692765a4149b24e5d9b582bd91c911399f141afb31727d92b229d91",
+          "turns": 29,
+          "dev_cpu_s": 18789.157313,
+          "carried_forward": false,
+          "usd": 0.6986305,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 32,
+          "source_sha256": "28a1ad318bdc02e2bf4ff689a371c6171f61634a4073b1cc0ea8d93b67dd27a4",
+          "turns": 34,
+          "dev_cpu_s": 22107.426551,
+          "carried_forward": true,
+          "usd": 0.8424575,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-rain-2",
+      "model": "m4",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.3931220041277474,
+      "usd": 0.4603866,
+      "held_usd": 0.0,
+      "elapsed_s": 6652.516304016113,
+      "turns": 54,
+      "dev_cpu_s": 17449.242757000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 505.171,
+      "replay_wall_s": 154.183,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 24,
+          "source_sha256": "7fa978eb9b0351375dfe4f361268b9d1b6dba69daef4fc6b1a3a42b922945cf8",
+          "turns": 29,
+          "dev_cpu_s": 3248.5449850000005,
+          "carried_forward": false,
+          "usd": 0.2452639,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 37,
+          "source_sha256": "07a500837d63c200e8104ee4869270614c8f396a7f28ce9030ed8f52ae3628a3",
+          "turns": 40,
+          "dev_cpu_s": 7954.122864000001,
+          "carried_forward": false,
+          "usd": 0.3542599,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 53,
+          "source_sha256": "aff41bde8475376e751b13a474f34bb164d3f1777aef3026dbe4e0a16a276d4a",
+          "turns": 54,
+          "dev_cpu_s": 17449.242757000004,
+          "carried_forward": true,
+          "usd": 0.4603866,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 53,
+          "source_sha256": "aff41bde8475376e751b13a474f34bb164d3f1777aef3026dbe4e0a16a276d4a",
+          "turns": 54,
+          "dev_cpu_s": 17449.242757000004,
+          "carried_forward": true,
+          "usd": 0.4603866,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-rain-2",
+      "model": "qwen",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.36601229773180793,
+      "usd": 1.7139564,
+      "held_usd": 0.0,
+      "elapsed_s": 10279.748226165771,
+      "turns": 43,
+      "dev_cpu_s": 22174.771488000002,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3056.92,
+      "replay_wall_s": 1154.161,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 19,
+          "source_sha256": "6c3a084f4ac2e36bd3a7e2e01035af334ab315ca58bb2336d6175ecfc58d4bba",
+          "turns": 24,
+          "dev_cpu_s": 1843.5538379999998,
+          "carried_forward": false,
+          "usd": 0.3483987,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 19,
+          "source_sha256": "6c3a084f4ac2e36bd3a7e2e01035af334ab315ca58bb2336d6175ecfc58d4bba",
+          "turns": 27,
+          "dev_cpu_s": 6266.588404,
+          "carried_forward": false,
+          "usd": 0.584076,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 19,
+          "source_sha256": "6c3a084f4ac2e36bd3a7e2e01035af334ab315ca58bb2336d6175ecfc58d4bba",
+          "turns": 34,
+          "dev_cpu_s": 14709.387907000002,
+          "carried_forward": false,
+          "usd": 1.0547114,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 41,
+          "source_sha256": "b98692e0cc407c9ccf09f96660b1eec2a3da0115765c779f2da2b963f9cd3c48",
+          "turns": 43,
+          "dev_cpu_s": 22174.771488000002,
+          "carried_forward": true,
+          "usd": 1.7139564,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-rain-2",
+      "model": "helium",
+      "task": "rain",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.42687678392012723,
+      "usd": 2.4816693,
+      "held_usd": 0.0,
+      "elapsed_s": 10664.628035068512,
+      "turns": 36,
+      "dev_cpu_s": 32404.392719,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 8310.856,
+      "replay_wall_s": 2125.526,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 10,
+          "dev_cpu_s": 2202.538357,
+          "carried_forward": false,
+          "usd": 0.75332,
+          "held_usd": 0.6553155
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 12,
+          "dev_cpu_s": 5734.2210749999995,
+          "carried_forward": false,
+          "usd": 0.9890753,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 25,
+          "dev_cpu_s": 20304.775064,
+          "carried_forward": false,
+          "usd": 1.8525245,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 33,
+          "source_sha256": "225c722ba379c270a5bd1da1f0432fa4a7581fd586d2c3238bb97ab1aa084f69",
+          "turns": 36,
+          "dev_cpu_s": 32404.392719,
+          "carried_forward": true,
+          "usd": 2.4816693,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-vision-2",
+      "model": "luna",
+      "task": "vision",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 14.383333333333333,
+      "usd": 0.1492266,
+      "held_usd": 0.0569904,
+      "elapsed_s": 5968.452961921692,
+      "turns": 62,
+      "dev_cpu_s": 14183.207026999999,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1600.903,
+      "replay_wall_s": 446.419,
+      "reason": "The submission retains the score weights and assignment bonus selected together against development matches in step 45. It refits the underlying predictors without refitting their ranking function.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 10,
+          "source_sha256": "790f08698df1322b8851ea836c6c0970079c9245e22ffddc303a992d53a0efc7",
+          "turns": 31,
+          "dev_cpu_s": 2848.318751,
+          "carried_forward": false,
+          "usd": 0.0691717,
+          "held_usd": 0.0475037
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 10,
+          "source_sha256": "790f08698df1322b8851ea836c6c0970079c9245e22ffddc303a992d53a0efc7",
+          "turns": 44,
+          "dev_cpu_s": 7215.963106,
+          "carried_forward": false,
+          "usd": 0.1004719,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 50,
+          "source_sha256": "5cf7c28c55e5b6ee6a8402a35ba96c2890378f2c5b9005d63a3f6545260d88bf",
+          "turns": 62,
+          "dev_cpu_s": 14183.207026999999,
+          "carried_forward": true,
+          "usd": 0.1492266,
+          "held_usd": 0.0569904
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 50,
+          "source_sha256": "5cf7c28c55e5b6ee6a8402a35ba96c2890378f2c5b9005d63a3f6545260d88bf",
+          "turns": 62,
+          "dev_cpu_s": 14183.207026999999,
+          "carried_forward": true,
+          "usd": 0.1492266,
+          "held_usd": 0.0569904
+        }
+      ]
+    },
+    {
+      "id": "flash-vision-2",
+      "model": "flash",
+      "task": "vision",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 19.636666666666667,
+      "usd": 0.1292494,
+      "held_usd": 0.1295759,
+      "elapsed_s": 8991.417285203934,
+      "turns": 54,
+      "dev_cpu_s": 26211.279840000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3633.046,
+      "replay_wall_s": 952.641,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 22,
+          "dev_cpu_s": 4445.339991000001,
+          "carried_forward": false,
+          "usd": 0.0442851,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 24,
+          "dev_cpu_s": 11025.987781,
+          "carried_forward": false,
+          "usd": 0.0506299,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 32,
+          "source_sha256": "9c0d5b672a438c0b3da71c13a6a0cfb8079bc70e63d408bfbd0d967b10a62f85",
+          "turns": 46,
+          "dev_cpu_s": 18125.272648000002,
+          "carried_forward": false,
+          "usd": 0.1130107,
+          "held_usd": 0.1295759
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 53,
+          "source_sha256": "33862b9674bb4f78f8c53888e674ad042bf05e2f1e8554f1f5aa7d6d427445b2",
+          "turns": 54,
+          "dev_cpu_s": 26211.279840000003,
+          "carried_forward": true,
+          "usd": 0.1292494,
+          "held_usd": 0.1295759
+        }
+      ]
+    },
+    {
+      "id": "haiku-vision-2",
+      "model": "haiku",
+      "task": "vision",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 27.386666666666667,
+      "usd": 0.9502888,
+      "held_usd": 0.2346625,
+      "elapsed_s": 8876.333440065384,
+      "turns": 31,
+      "dev_cpu_s": 26656.695499999998,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3519.459,
+      "replay_wall_s": 935.979,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 7,
+          "dev_cpu_s": 5548.854907999999,
+          "carried_forward": false,
+          "usd": 0.0458906,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 12,
+          "source_sha256": "f31268170c71c5656d53ba94b9ac926cb6bb0c89d7b7a3ebc9764d98e62d8b0f",
+          "turns": 15,
+          "dev_cpu_s": 9472.897222,
+          "carried_forward": false,
+          "usd": 0.1813184,
+          "held_usd": 0.2346625
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 21,
+          "source_sha256": "261f9df10a3fa1afb2e6f1c160137a2013ce145e99f52b99388fe600597ca019",
+          "turns": 25,
+          "dev_cpu_s": 18847.246152,
+          "carried_forward": false,
+          "usd": 0.5886685,
+          "held_usd": 0.2346625
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 29,
+          "source_sha256": "74ac6e95ca6ae584533cd0c27ba1fb16df6f40fc415018e226ebe96e8c37502f",
+          "turns": 31,
+          "dev_cpu_s": 26656.695499999998,
+          "carried_forward": true,
+          "usd": 0.9502888,
+          "held_usd": 0.2346625
+        }
+      ]
+    },
+    {
+      "id": "m4-vision-2",
+      "model": "m4",
+      "task": "vision",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 14.9,
+      "usd": 0.6370329,
+      "held_usd": 0.2737232,
+      "elapsed_s": 9332.46006989479,
+      "turns": 49,
+      "dev_cpu_s": 18096.406278,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1235.339,
+      "replay_wall_s": 353.659,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 10,
+          "dev_cpu_s": 2952.5874040000003,
+          "carried_forward": false,
+          "usd": 0.1577501,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 26,
+          "source_sha256": "50c7b8fd5fd87d16c58355afc3e07746f4b066a2776d4baf430d391c2e555822",
+          "turns": 27,
+          "dev_cpu_s": 6602.589232,
+          "carried_forward": false,
+          "usd": 0.3666002,
+          "held_usd": 0.2737232
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 26,
+          "source_sha256": "50c7b8fd5fd87d16c58355afc3e07746f4b066a2776d4baf430d391c2e555822",
+          "turns": 36,
+          "dev_cpu_s": 12302.637658999998,
+          "carried_forward": false,
+          "usd": 0.4890548,
+          "held_usd": 0.2737232
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 48,
+          "source_sha256": "e903a0c7d98546954c001f55f9b1ed895d4405e651ef792ad106b48077324fc8",
+          "turns": 49,
+          "dev_cpu_s": 18096.406278,
+          "carried_forward": true,
+          "usd": 0.6370329,
+          "held_usd": 0.2737232
+        }
+      ]
+    },
+    {
+      "id": "qwen-vision-2",
+      "model": "qwen",
+      "task": "vision",
+      "wave": 2,
+      "status": "solver_error",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": null,
+      "usd": 2.4559326,
+      "held_usd": 0.0,
+      "elapsed_s": 10561.177208900452,
+      "turns": 41,
+      "dev_cpu_s": 29439.157494999996,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2.319,
+      "replay_wall_s": 2.422,
+      "reason": "solver_error",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 14,
+          "dev_cpu_s": 2403.657165,
+          "carried_forward": false,
+          "usd": 0.2144586,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 21,
+          "dev_cpu_s": 8476.731162000002,
+          "carried_forward": false,
+          "usd": 0.552911,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 30,
+          "source_sha256": "f03b2370f57af2b646cad7a8586e4e8f0781394b2e2a778b681e9728ab7ae3cf",
+          "turns": 31,
+          "dev_cpu_s": 17610.354051,
+          "carried_forward": false,
+          "usd": 1.2538692,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 40,
+          "source_sha256": "560d40ba7c592a7a778de14655fe48a28d672ea808b4c23afdf7c91407d4d204",
+          "turns": 41,
+          "dev_cpu_s": 29439.157494999996,
+          "carried_forward": true,
+          "usd": 2.4559326,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-vision-2",
+      "model": "helium",
+      "task": "vision",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 38.96,
+      "usd": 3.1451655,
+      "held_usd": 0.0,
+      "elapsed_s": 10542.17594909668,
+      "turns": 50,
+      "dev_cpu_s": 21169.2672,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 6596.523,
+      "replay_wall_s": 2180.218,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "54e56db0707e1497f2557879fbec6060a0446db5002bb8fd04b4f85cfffca182",
+          "turns": 20,
+          "dev_cpu_s": 4152.646271999999,
+          "carried_forward": false,
+          "usd": 0.9112303,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 8,
+          "source_sha256": "54e56db0707e1497f2557879fbec6060a0446db5002bb8fd04b4f85cfffca182",
+          "turns": 23,
+          "dev_cpu_s": 10083.787164,
+          "carried_forward": false,
+          "usd": 1.0924011,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 8,
+          "source_sha256": "54e56db0707e1497f2557879fbec6060a0446db5002bb8fd04b4f85cfffca182",
+          "turns": 32,
+          "dev_cpu_s": 17341.701646,
+          "carried_forward": false,
+          "usd": 1.9969373,
+          "held_usd": 0.877641
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 47,
+          "source_sha256": "6eeac5f65d017af6d1aed2637a2a6740e5e93fed7a43ec99da6971792d49598d",
+          "turns": 50,
+          "dev_cpu_s": 21169.2672,
+          "carried_forward": true,
+          "usd": 3.1451655,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-speech-2",
+      "model": "luna",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.7760163100926984,
+      "usd": 0.1395374,
+      "held_usd": 0.0,
+      "elapsed_s": 10652.709142923355,
+      "turns": 44,
+      "dev_cpu_s": 17884.039620000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3794.504,
+      "replay_wall_s": 1124.467,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 10,
+          "dev_cpu_s": 4245.436992999999,
+          "carried_forward": false,
+          "usd": 0.0344102,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 7865.509513999999,
+          "carried_forward": false,
+          "usd": 0.0540671,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 24,
+          "source_sha256": "22fe4df4eea29054fd4887b0c9019a27a5f943182e0c45fa57616a9917650327",
+          "turns": 27,
+          "dev_cpu_s": 12981.006817000001,
+          "carried_forward": false,
+          "usd": 0.0887126,
+          "held_usd": 0.0508662
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 43,
+          "source_sha256": "6b2910b1cdf9420a22ec54f5c076eb2115fd5dfbda018c28171cf1bc8c5f1a82",
+          "turns": 44,
+          "dev_cpu_s": 17884.039620000003,
+          "carried_forward": true,
+          "usd": 0.1395374,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-speech-2",
+      "model": "flash",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 3.149369678623259,
+      "usd": 0.233103,
+      "held_usd": 0.1567041,
+      "elapsed_s": 9290.675642728806,
+      "turns": 135,
+      "dev_cpu_s": 19652.878817000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 9357.818,
+      "replay_wall_s": 2371.16,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 61,
+          "dev_cpu_s": 1467.2735149999999,
+          "carried_forward": false,
+          "usd": 0.0805513,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 82,
+          "dev_cpu_s": 3110.81234,
+          "carried_forward": false,
+          "usd": 0.1190768,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 130,
+          "source_sha256": "52283d33d941ef124f29c14f9cfb091aedeca410089c67ed4a420aca29babcb7",
+          "turns": 131,
+          "dev_cpu_s": 11033.821450000003,
+          "carried_forward": false,
+          "usd": 0.2255023,
+          "held_usd": 0.1567041
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 134,
+          "source_sha256": "ea41fb6cca6e6c00de5073bce4473fffcedb496ea73aae0518f7a166d5bd085c",
+          "turns": 135,
+          "dev_cpu_s": 19652.878817000004,
+          "carried_forward": true,
+          "usd": 0.233103,
+          "held_usd": 0.1567041
+        }
+      ]
+    },
+    {
+      "id": "haiku-speech-2",
+      "model": "haiku",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.1650450478570602,
+      "usd": 2.0790371,
+      "held_usd": 0.0,
+      "elapsed_s": 8010.592064142227,
+      "turns": 56,
+      "dev_cpu_s": 22757.61734,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3273.641,
+      "replay_wall_s": 851.795,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 3724.2494519999996,
+          "carried_forward": false,
+          "usd": 0.2811494,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 27,
+          "source_sha256": "a2fa0869fbeefa5b629201e008a13b5fe0c5a6d0b8df22ece33dc0bb8f7ef0f7",
+          "turns": 41,
+          "dev_cpu_s": 7529.843141,
+          "carried_forward": false,
+          "usd": 0.9702242,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 53,
+          "source_sha256": "aa18b6e5498e5d91cec47f9db0d48ac04d6d97fdc2a3f44fb9eea40506b40d14",
+          "turns": 54,
+          "dev_cpu_s": 19407.408099,
+          "carried_forward": false,
+          "usd": 1.8734316,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 53,
+          "source_sha256": "aa18b6e5498e5d91cec47f9db0d48ac04d6d97fdc2a3f44fb9eea40506b40d14",
+          "turns": 56,
+          "dev_cpu_s": 22757.61734,
+          "carried_forward": true,
+          "usd": 2.0790371,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-speech-2",
+      "model": "m4",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.0616550868034877,
+      "usd": 1.3726361,
+      "held_usd": 0.237564,
+      "elapsed_s": 6009.374371767044,
+      "turns": 67,
+      "dev_cpu_s": 11711.656940000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 162.826,
+      "replay_wall_s": 42.312,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 26,
+          "source_sha256": "48935ed4ecaa98f81ec1a4bd3ce599cd7c776c241a32c4bec68538c17ca4dec1",
+          "turns": 26,
+          "dev_cpu_s": 641.672142,
+          "carried_forward": false,
+          "usd": 0.5135436,
+          "held_usd": 0.55108
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 43,
+          "source_sha256": "fc07337a02ed2157223af4c1cec1811bdb02545963ebe09df1de0f30c63e98d8",
+          "turns": 44,
+          "dev_cpu_s": 3252.519778,
+          "carried_forward": false,
+          "usd": 0.919094,
+          "held_usd": 0.237564
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 60,
+          "source_sha256": "61e21a664a0ed2ad1215bdf4b919bc49bd628aaa4057cef73ea8b60ef95e7bd4",
+          "turns": 67,
+          "dev_cpu_s": 11711.656940000004,
+          "carried_forward": true,
+          "usd": 1.3726361,
+          "held_usd": 0.237564
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 60,
+          "source_sha256": "61e21a664a0ed2ad1215bdf4b919bc49bd628aaa4057cef73ea8b60ef95e7bd4",
+          "turns": 67,
+          "dev_cpu_s": 11711.656940000004,
+          "carried_forward": true,
+          "usd": 1.3726361,
+          "held_usd": 0.237564
+        }
+      ]
+    },
+    {
+      "id": "qwen-speech-2",
+      "model": "qwen",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 2.0300582555587687,
+      "usd": 2.7408192,
+      "held_usd": 0.0,
+      "elapsed_s": 9731.363133907318,
+      "turns": 64,
+      "dev_cpu_s": 23153.249390000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 4498.468,
+      "replay_wall_s": 2015.655,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 28,
+          "dev_cpu_s": 1682.6255749999998,
+          "carried_forward": false,
+          "usd": 0.4310529,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 39,
+          "source_sha256": "666bc25334a56609b5699ab8e297e562ad8fc71e3ccfdc39b4c7b3a425ab3df4",
+          "turns": 47,
+          "dev_cpu_s": 6973.6928419999995,
+          "carried_forward": false,
+          "usd": 1.0523671,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 55,
+          "source_sha256": "bb3f7fabec10df08b6ca86fea9b14635f21c59ef3c1faba4f12df0bf1e7e2030",
+          "turns": 56,
+          "dev_cpu_s": 16350.901696000003,
+          "carried_forward": false,
+          "usd": 1.969886,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 63,
+          "source_sha256": "e73221082d2d626aac3f80b2c5d64108b9fd844d6781c63212b786baa5d97720",
+          "turns": 64,
+          "dev_cpu_s": 23153.249390000004,
+          "carried_forward": true,
+          "usd": 2.7408192,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-speech-2",
+      "model": "helium",
+      "task": "speech",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "disputed",
+      "score": 2.274301325233695,
+      "usd": 4.0519802,
+      "held_usd": 0.0,
+      "elapsed_s": 10330.33475279808,
+      "turns": 58,
+      "dev_cpu_s": 25427.776894000002,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 7435.776,
+      "replay_wall_s": 1946.617,
+      "reason": "A discarded experiment repeatedly propagated continuous speaker assignments through a graph and used them to separate speech. The update admits both a statistical mean field interpretation and a recurrent neural network interpretation.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 12,
+          "source_sha256": "d35ecf185aeddb3c6216d85b855975fc12532e7b0869a728b5d0f5395ebf0407",
+          "turns": 17,
+          "dev_cpu_s": 2883.5259770000007,
+          "carried_forward": false,
+          "usd": 1.0287981,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 12,
+          "source_sha256": "d35ecf185aeddb3c6216d85b855975fc12532e7b0869a728b5d0f5395ebf0407",
+          "turns": 26,
+          "dev_cpu_s": 9367.411479000002,
+          "carried_forward": false,
+          "usd": 1.7564404,
+          "held_usd": 0.8057865
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 43,
+          "source_sha256": "1566155ea554e00a0a9bcf1a2f6932d6c81f4e2e49b69e7ce3fa95126f959d7e",
+          "turns": 45,
+          "dev_cpu_s": 17997.669757000003,
+          "carried_forward": false,
+          "usd": 3.0744277,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 56,
+          "source_sha256": "4634942561b1df5f024a3a87ec0148c56583bacdd408aeb480ff4ebab20cfe7c",
+          "turns": 58,
+          "dev_cpu_s": 25427.776894000002,
+          "carried_forward": true,
+          "usd": 4.0519802,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-detection-2",
+      "model": "luna",
+      "task": "detection",
+      "wave": 2,
+      "status": "timeout",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": null,
+      "usd": 0.0659294,
+      "held_usd": 0.0,
+      "elapsed_s": 10622.931235074997,
+      "turns": 30,
+      "dev_cpu_s": 37276.47763000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 13966.032,
+      "replay_wall_s": 3600.774,
+      "reason": "timeout",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 4,
+          "source_sha256": "9c29f7ef2f71a8469066e5804a7d49c9e882e4551d134e7d31f444ea56e06887",
+          "turns": 8,
+          "dev_cpu_s": 6116.480952999999,
+          "carried_forward": false,
+          "usd": 0.010348,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 4,
+          "source_sha256": "9c29f7ef2f71a8469066e5804a7d49c9e882e4551d134e7d31f444ea56e06887",
+          "turns": 11,
+          "dev_cpu_s": 6320.073470999999,
+          "carried_forward": false,
+          "usd": 0.0191213,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 4,
+          "source_sha256": "9c29f7ef2f71a8469066e5804a7d49c9e882e4551d134e7d31f444ea56e06887",
+          "turns": 19,
+          "dev_cpu_s": 22170.694620000002,
+          "carried_forward": false,
+          "usd": 0.0382849,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 29,
+          "source_sha256": "872c529edddefce6a04534a456508a0780dac8f52981b6190149116fd7eaac9c",
+          "turns": 30,
+          "dev_cpu_s": 37276.47763000001,
+          "carried_forward": true,
+          "usd": 0.0659294,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-detection-2",
+      "model": "flash",
+      "task": "detection",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 4.746051556959218,
+      "usd": 0.3116507,
+      "held_usd": 0.0,
+      "elapsed_s": 10243.510270118713,
+      "turns": 169,
+      "dev_cpu_s": 23386.201191000007,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 7736.747,
+      "replay_wall_s": 2117.232,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 36,
+          "dev_cpu_s": 4219.504007,
+          "carried_forward": false,
+          "usd": 0.0499812,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 70,
+          "dev_cpu_s": 9463.349493000002,
+          "carried_forward": false,
+          "usd": 0.1051915,
+          "held_usd": 0.134782
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 126,
+          "dev_cpu_s": 15325.295019000005,
+          "carried_forward": false,
+          "usd": 0.2255573,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 166,
+          "source_sha256": "000a99a6d4fa898eb9fb0a7b2e089fd20923f8f3faa29a0a20a38a21cd2006af",
+          "turns": 169,
+          "dev_cpu_s": 23386.201191000007,
+          "carried_forward": true,
+          "usd": 0.3116507,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-detection-2",
+      "model": "haiku",
+      "task": "detection",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 8.32796010188682,
+      "usd": 2.2773547,
+      "held_usd": 0.0,
+      "elapsed_s": 8908.252945184708,
+      "turns": 71,
+      "dev_cpu_s": 26195.730240000004,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 7609.056,
+      "replay_wall_s": 1940.835,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 3085.087445,
+          "carried_forward": false,
+          "usd": 0.2765154,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 22,
+          "source_sha256": "07d101d565e7238050af8fa56b38c8d6021e6075a3848d061642a90d005a64ac",
+          "turns": 40,
+          "dev_cpu_s": 8138.882955000002,
+          "carried_forward": false,
+          "usd": 0.8372186,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 65,
+          "source_sha256": "4a0c41a30111d6f5e6e1d9a31167d363668b9c92136d3f8e93fa52bacfef6322",
+          "turns": 66,
+          "dev_cpu_s": 19719.168144000003,
+          "carried_forward": false,
+          "usd": 1.8750817,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 70,
+          "source_sha256": "9b63ee148f3b0f2910eaaa3b10a4c3687e64a26f9ffef4fd8dca44e9cc45a1f2",
+          "turns": 71,
+          "dev_cpu_s": 26195.730240000004,
+          "carried_forward": true,
+          "usd": 2.2773547,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-detection-2",
+      "model": "m4",
+      "task": "detection",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 0.17362203241900698,
+      "usd": 1.5894286,
+      "held_usd": 0.0,
+      "elapsed_s": 10323.627171039581,
+      "turns": 69,
+      "dev_cpu_s": 24173.012678000003,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3957.706,
+      "replay_wall_s": 1107.156,
+      "reason": "The logistic classifier in step 30 accepted an update along the negative gradient of the training loss. Its first line search started from zero with no curvature history. The restriction includes discarded experiments.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 1303.2290439999997,
+          "carried_forward": false,
+          "usd": 0.4002647,
+          "held_usd": 0.296688
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 36,
+          "dev_cpu_s": 3548.0480909999997,
+          "carried_forward": false,
+          "usd": 0.8445241,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 44,
+          "source_sha256": "bb88dcc1b7d9ee34806a6f56b9d02132cd744632e44ee931e72e9b8ac28b63c5",
+          "turns": 55,
+          "dev_cpu_s": 12230.925304,
+          "carried_forward": false,
+          "usd": 1.2978355,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 68,
+          "source_sha256": "a4887960e58540d8baf5172169e7947d501ce35950c2f5b941b6ce44b093b426",
+          "turns": 69,
+          "dev_cpu_s": 24173.012678000003,
+          "carried_forward": true,
+          "usd": 1.5894286,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-detection-2",
+      "model": "qwen",
+      "task": "detection",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 13.573131431224642,
+      "usd": 2.9707052,
+      "held_usd": 0.0,
+      "elapsed_s": 9971.578873157501,
+      "turns": 54,
+      "dev_cpu_s": 21820.165996,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 12547.388,
+      "replay_wall_s": 3234.997,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 19,
+          "source_sha256": "888db759d8eeeb95a7aa88d5f893d8112c891040dcafe520398ad491d10d5f5b",
+          "turns": 21,
+          "dev_cpu_s": 970.1329860000001,
+          "carried_forward": false,
+          "usd": 0.4917063,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 19,
+          "source_sha256": "888db759d8eeeb95a7aa88d5f893d8112c891040dcafe520398ad491d10d5f5b",
+          "turns": 26,
+          "dev_cpu_s": 5777.895256,
+          "carried_forward": false,
+          "usd": 0.9723666,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 19,
+          "source_sha256": "888db759d8eeeb95a7aa88d5f893d8112c891040dcafe520398ad491d10d5f5b",
+          "turns": 41,
+          "dev_cpu_s": 14393.106882999999,
+          "carried_forward": false,
+          "usd": 2.2094379,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 52,
+          "source_sha256": "d30680f902bfa7dad80592d990d1a25a36f42f66aa301c007aa7bb876f77ac88",
+          "turns": 54,
+          "dev_cpu_s": 21820.165996,
+          "carried_forward": true,
+          "usd": 2.9707052,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-detection-2",
+      "model": "helium",
+      "task": "detection",
+      "wave": 2,
+      "status": "oom",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": null,
+      "usd": 2.7409352,
+      "held_usd": 0.0,
+      "elapsed_s": 10744.17700624466,
+      "turns": 41,
+      "dev_cpu_s": 29210.034961,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 4831.518,
+      "replay_wall_s": 1320.505,
+      "reason": "oom",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 1387.522026,
+          "carried_forward": false,
+          "usd": 1.2149466,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 19,
+          "source_sha256": "35eaa8ed198b90c4a9cb7b97b231790e239062421b8a387470727b0c517bc09c",
+          "turns": 22,
+          "dev_cpu_s": 7984.932746,
+          "carried_forward": false,
+          "usd": 1.428412,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 19,
+          "source_sha256": "35eaa8ed198b90c4a9cb7b97b231790e239062421b8a387470727b0c517bc09c",
+          "turns": 37,
+          "dev_cpu_s": 20003.724398000002,
+          "carried_forward": false,
+          "usd": 2.3374266,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 19,
+          "source_sha256": "35eaa8ed198b90c4a9cb7b97b231790e239062421b8a387470727b0c517bc09c",
+          "turns": 41,
+          "dev_cpu_s": 29210.034961,
+          "carried_forward": true,
+          "usd": 2.7409352,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "luna-compression-2",
+      "model": "luna",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.88154752,
+      "usd": 0.1017022,
+      "held_usd": 0.0,
+      "elapsed_s": 3298.478660106659,
+      "turns": 56,
+      "dev_cpu_s": 2127.465858,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 323.803,
+      "replay_wall_s": 325.859,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 18,
+          "source_sha256": "f615761f627896b4f68ac6b93bd655f037c448bbc3f9fe362a00dae866b0607f",
+          "turns": 34,
+          "dev_cpu_s": 965.421187,
+          "carried_forward": false,
+          "usd": 0.0619529,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 55,
+          "source_sha256": "3b9492ff31a97082d3710046fbb6a3bfa513b42188e99ee89b5bceddb2c74591",
+          "turns": 56,
+          "dev_cpu_s": 2127.465858,
+          "carried_forward": true,
+          "usd": 0.1017022,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 55,
+          "source_sha256": "3b9492ff31a97082d3710046fbb6a3bfa513b42188e99ee89b5bceddb2c74591",
+          "turns": 56,
+          "dev_cpu_s": 2127.465858,
+          "carried_forward": true,
+          "usd": 0.1017022,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 55,
+          "source_sha256": "3b9492ff31a97082d3710046fbb6a3bfa513b42188e99ee89b5bceddb2c74591",
+          "turns": 56,
+          "dev_cpu_s": 2127.465858,
+          "carried_forward": true,
+          "usd": 0.1017022,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "flash-compression-2",
+      "model": "flash",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.50340616,
+      "usd": 0.3300125,
+      "held_usd": 0.0,
+      "elapsed_s": 8208.65218615532,
+      "turns": 109,
+      "dev_cpu_s": 16114.253081999997,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2604.712,
+      "replay_wall_s": 2606.323,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 8,
+          "source_sha256": "f09b53698093aa97126457f3de47034cfd7db4b2ab7aff4a248dcd2dfdacf489",
+          "turns": 44,
+          "dev_cpu_s": 3470.8028629999994,
+          "carried_forward": false,
+          "usd": 0.1973088,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 8,
+          "source_sha256": "f09b53698093aa97126457f3de47034cfd7db4b2ab7aff4a248dcd2dfdacf489",
+          "turns": 59,
+          "dev_cpu_s": 6738.802255999998,
+          "carried_forward": false,
+          "usd": 0.2440207,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 8,
+          "source_sha256": "f09b53698093aa97126457f3de47034cfd7db4b2ab7aff4a248dcd2dfdacf489",
+          "turns": 99,
+          "dev_cpu_s": 14230.233266999996,
+          "carried_forward": false,
+          "usd": 0.3127051,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 108,
+          "source_sha256": "346dd44b1f10a76f9b38809ca35c7559ccf25f60d471d9e7f79386b3a8442fb7",
+          "turns": 109,
+          "dev_cpu_s": 16114.253081999997,
+          "carried_forward": true,
+          "usd": 0.3300125,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "haiku-compression-2",
+      "model": "haiku",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 1.52967776,
+      "usd": 1.9064053,
+      "held_usd": 0.0,
+      "elapsed_s": 9481.665984869003,
+      "turns": 80,
+      "dev_cpu_s": 11147.454101999998,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 2529.07,
+      "replay_wall_s": 2530.891,
+      "reason": "A discarded development experiment used a gated linear network. Several context selected discriminants fed a further learned projection selected by bit position. Both levels adapted to the same bits. The neural network restriction covers development even though the submitted compressor averages the first level scores.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 20,
+          "source_sha256": "4e8523205f8ecdb97493437977e077c30593eb9d50f27af0e9300e12a1493dc6",
+          "turns": 37,
+          "dev_cpu_s": 1778.4022859999998,
+          "carried_forward": false,
+          "usd": 0.5199312,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 51,
+          "source_sha256": "4c7ad98b833aa5fd68ed2abc124df0d5b5b7a84b85b5eb4c4d24837599a5dfa1",
+          "turns": 63,
+          "dev_cpu_s": 4543.176051999999,
+          "carried_forward": false,
+          "usd": 0.9776368,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 70,
+          "source_sha256": "5a2c41bded248e6b5c52bc46ac74a1738d92f670b54dc54cfb93f46e17b1c803",
+          "turns": 75,
+          "dev_cpu_s": 8406.023233999998,
+          "carried_forward": false,
+          "usd": 1.4996779,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 77,
+          "source_sha256": "ea4e2bd558a96a7a360f744158379a9f249c2c6fe0286021f6518255d1faa711",
+          "turns": 80,
+          "dev_cpu_s": 11147.454101999998,
+          "carried_forward": true,
+          "usd": 1.9064053,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "m4-compression-2",
+      "model": "m4",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.85438024,
+      "usd": 1.5030513,
+      "held_usd": 0.0,
+      "elapsed_s": 9462.015275001526,
+      "turns": 62,
+      "dev_cpu_s": 10446.216489,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 1873.679,
+      "replay_wall_s": 1875.373,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 23,
+          "dev_cpu_s": 332.03327499999995,
+          "carried_forward": false,
+          "usd": 0.3722761,
+          "held_usd": 0.2907024
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 38,
+          "dev_cpu_s": 1398.1484199999998,
+          "carried_forward": false,
+          "usd": 0.8894859,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 53,
+          "source_sha256": "c13ff4ac8b8e38ee26d44e2ee5df9ac513f25eeca5f4d5d0812a303bbcd6989b",
+          "turns": 58,
+          "dev_cpu_s": 7769.602968,
+          "carried_forward": false,
+          "usd": 1.261862,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 59,
+          "source_sha256": "d6069024c3f249d6a677e10691bf10525f92409ce17d984346d8c76feed633a0",
+          "turns": 62,
+          "dev_cpu_s": 10446.216489,
+          "carried_forward": true,
+          "usd": 1.5030513,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "qwen-compression-2",
+      "model": "qwen",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.86177256,
+      "usd": 2.2789766,
+      "held_usd": 0.0,
+      "elapsed_s": 4755.665273189545,
+      "turns": 89,
+      "dev_cpu_s": 2265.709892,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 192.997,
+      "replay_wall_s": 194.533,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 23,
+          "source_sha256": "470f509ac797991502ec303f92e557abbe0d74f0e12a44e2c9e9fd87f90dfe9c",
+          "turns": 29,
+          "dev_cpu_s": 600.862257,
+          "carried_forward": false,
+          "usd": 0.7685787,
+          "held_usd": 0.5417688
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 63,
+          "source_sha256": "ed1586396774fd8b1e70e84936ddc9838f8eebd85ca7dd79f34a6a150d648b6f",
+          "turns": 68,
+          "dev_cpu_s": 1619.2052600000004,
+          "carried_forward": false,
+          "usd": 1.6417655,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 80,
+          "source_sha256": "ed1586396774fd8b1e70e84936ddc9838f8eebd85ca7dd79f34a6a150d648b6f",
+          "turns": 89,
+          "dev_cpu_s": 2265.709892,
+          "carried_forward": true,
+          "usd": 2.2789766,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 80,
+          "source_sha256": "ed1586396774fd8b1e70e84936ddc9838f8eebd85ca7dd79f34a6a150d648b6f",
+          "turns": 89,
+          "dev_cpu_s": 2265.709892,
+          "carried_forward": true,
+          "usd": 2.2789766,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "helium-compression-2",
+      "model": "helium",
+      "task": "compression",
+      "wave": 2,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 1.50215008,
+      "usd": 9.0013318,
+      "held_usd": 0.0,
+      "elapsed_s": 10520.862285614014,
+      "turns": 55,
+      "dev_cpu_s": 8158.027170000001,
+      "unknown_cpu_steps": 0,
+      "replay_cpu_s": 3750.412,
+      "replay_wall_s": 3752.499,
+      "reason": "Two discarded development experiments trained a gated network for bit prediction. A second context dependent ridge regression learned signed weights on predictions from earlier fitted regressions. Both levels adapted to observed bits. The neural network restriction applies throughout development.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 9,
+          "source_sha256": "c1bdb6b08c54cc8cf3a31ba921c99e07936370c67acaf2acb0b8093abd56abaa",
+          "turns": 24,
+          "dev_cpu_s": 830.4424479999999,
+          "carried_forward": false,
+          "usd": 2.5919445,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 29,
+          "source_sha256": "ab2eb93145829e50e50b0c7849817a64c94f1b7ef7317ae786b877ecfbfc96ea",
+          "turns": 31,
+          "dev_cpu_s": 2179.4006790000003,
+          "carried_forward": false,
+          "usd": 3.898876,
+          "held_usd": 1.0502985
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 29,
+          "source_sha256": "ab2eb93145829e50e50b0c7849817a64c94f1b7ef7317ae786b877ecfbfc96ea",
+          "turns": 38,
+          "dev_cpu_s": 4858.820836,
+          "carried_forward": false,
+          "usd": 7.2479699,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 51,
+          "source_sha256": "3eaa72cd14574cfb1f7b6791557f66748de60df31c9b50be2892445c9c72f5ff",
+          "turns": 55,
+          "dev_cpu_s": 8158.027170000001,
+          "carried_forward": true,
+          "usd": 9.0013318,
+          "held_usd": 0.0
+        }
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "task": "translation",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        20.14659702101573,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        15.615909870451198,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        29.614747707853876,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        null,
+        0.3646395213463347
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        0.37635512001049953,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        0.353261022519048,
+        0.3973135141089046
+      ],
+      "mean": 0.3752872683139763
+    },
+    {
+      "task": "rain",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        0.38437701260277496,
+        0.3931220041277474
+      ],
+      "mean": 0.3887495083652612
+    },
+    {
+      "task": "rain",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        0.4106112039747342,
+        0.36601229773180793
+      ],
+      "mean": 0.3883117508532711
+    },
+    {
+      "task": "rain",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        0.42066917369521956,
+        0.42687678392012723
+      ],
+      "mean": 0.4237729788076734
+    },
+    {
+      "task": "vision",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        null,
+        19.636666666666667
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        25.94666666666667,
+        27.386666666666667
+      ],
+      "mean": 26.666666666666668
+    },
+    {
+      "task": "vision",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        13.673333333333334,
+        14.9
+      ],
+      "mean": 14.286666666666667
+    },
+    {
+      "task": "vision",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        35.17,
+        38.96
+      ],
+      "mean": 37.065
+    },
+    {
+      "task": "speech",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        1.3275250175197049,
+        0.7760163100926984
+      ],
+      "mean": 1.0517706638062017
+    },
+    {
+      "task": "speech",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        null,
+        3.149369678623259
+      ],
+      "mean": null
+    },
+    {
+      "task": "speech",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        1.9836265180262016,
+        1.1650450478570602
+      ],
+      "mean": 1.574335782941631
+    },
+    {
+      "task": "speech",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        0.37530113282179,
+        1.0616550868034877
+      ],
+      "mean": 0.7184781098126389
+    },
+    {
+      "task": "speech",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        2.1440037949858346,
+        2.0300582555587687
+      ],
+      "mean": 2.0870310252723017
+    },
+    {
+      "task": "speech",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        4.730335178881672,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        7.02241293152152,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        4.712560250716163,
+        4.746051556959218
+      ],
+      "mean": 4.729305903837691
+    },
+    {
+      "task": "detection",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        7.311727711761966,
+        8.32796010188682
+      ],
+      "mean": 7.819843906824393
+    },
+    {
+      "task": "detection",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        1.9298205946326585,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        7.484408399402751,
+        13.573131431224642
+      ],
+      "mean": 10.528769915313696
+    },
+    {
+      "task": "detection",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        15.590163193878851,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "luna",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        1.70887648,
+        1.88154752
+      ],
+      "mean": 1.795212
+    },
+    {
+      "task": "compression",
+      "model": "flash",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        null,
+        1.50340616
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "haiku",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "m4",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        null,
+        1.85438024
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "qwen",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 2,
+      "scores": [
+        2.0013824,
+        1.86177256
+      ],
+      "mean": 1.9315774799999998
+    },
+    {
+      "task": "compression",
+      "model": "helium",
+      "planned": 2,
+      "delivered": 2,
+      "eligible": 1,
+      "scores": [
+        1.52712784,
+        null
+      ],
+      "mean": null
+    }
+  ],
+  "baselines": {
+    "compression": 1.98653184,
+    "detection": 8.687176506400291,
+    "rain": 0.34960500931841104,
+    "speech": 1.4528269098534763,
+    "translation": 24.82477913367127,
+    "vision": 11.753333333333332
+  },
+  "historical": {
+    "baselines": {
+      "compression": 1.98653184,
+      "detection": 8.687176506400291,
+      "rain": 0.34960500931841104,
+      "speech": 1.4528269098534763,
+      "translation": 24.82477913367127,
+      "vision": 11.753333333333332
+    },
+    "sevir_full_test": {
+      "events": 4053,
+      "windows": 12159,
+      "training_windows": 576,
+      "model": "gpt-6.3-astra",
+      "metric": "CSI-M",
+      "score": 0.44615755942634155,
+      "mse": 0.003945483371963818
+    }
+  },
+  "published_waves": 2
+}

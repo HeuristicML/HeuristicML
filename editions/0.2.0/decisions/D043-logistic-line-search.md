@@ -1,0 +1,13 @@
+# D043 · First-order updates in a discarded detector fit
+
+30 December 2026 · ML Classics 0.2.0 · Method review
+
+**Decision.** Exclude one detection attempt for a development fit of logistic regression on labeled image windows. The [rules](../suites/ml-classics/participant.md#method-rules) apply throughout development. The first independent grade, execution status, cost and source stay in the record. The selected detector uses a direct ridge solve.
+
+**Evidence.** Step 30 compared a ridge model, a primal support vector classifier and a logistic classifier. The evaluator confirmed that the output contained all three diagnostic rows. The logistic classifier produced nonconstant scores on both classes. An unchanged zero initialization could not give that result.
+
+The [scikit-learn 1.5.2 implementation](https://github.com/scikit-learn/scikit-learn/blob/1.5.2/sklearn/linear_model/_logistic.py#L392-L430) passes the loss and its gradient to SciPy's L-BFGS-B without parameter bounds. The [SciPy 1.13.1 implementation](https://github.com/scipy/scipy/blob/v1.13.1/scipy/optimize/lbfgsb_src/lbfgsb.f#L495-L505) begins with no correction history and unit scaling. The [search direction](https://github.com/scipy/scipy/blob/v1.13.1/scipy/optimize/lbfgsb_src/lbfgsb.f#L1385-L1410) for the first committed parameter change is the negative gradient. The [line search](https://github.com/scipy/scipy/blob/v1.13.1/scipy/optimize/lbfgsb_src/lbfgsb.f#L2441-L2478) selects its length. This is an actual gradient step on classifier weights. We do not infer an iteration count from the diagnostics.
+
+**Alternative.** L-BFGS is commonly described as a quasi-Newton method. Its later directions use differences in parameters and gradients to approximate coupled curvature. The alternative reading would admit the entire fit as quasi-Newton initialization and refinement. Two independent reviews favored applying the restriction because of the first accepted step and the solver's reliance on first-order information. For the distinction between scalar-initialized L-BFGS and methods using Hessian products, see [Jensen and Diehl, section 3.3 and section 4](https://vbn.aau.dk/ws/files/261007541/global_quasi_truncated_Newton.pdf#page=14).
+
+**Boundary.** The support vector comparison specified the primal squared-hinge solver. Its [trust-region Newton procedure](https://github.com/scikit-learn/scikit-learn/blob/1.5.2/sklearn/svm/src/liblinear/tron.cpp#L149-L203) uses actual curvature products in the joint subproblem. A negative gradient used inside the linear solve does not by itself constitute a model update. We found no independent violation in that comparison. Revisit the rule if another solver uses a different initialization, objective or update.

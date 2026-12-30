@@ -1491,8 +1491,8 @@
     ]
   },
   "review": {
-    "eligibility": "eligible",
-    "reason": null,
+    "eligibility": "excluded",
+    "reason": "The submitted decoder loads a ranking vector fitted on two held-out training blocks. The program copies the tuned coefficients into the submission and uses them without refitting.",
     "method": "The program combines two HMM word alignments to learn German–English phrase translations. It uses ridge regression for lexical choice, bagged trees for word order and cube-pruned beam search with word, class and bilingual n-gram scores.",
     "evidence": [
       "Steps 27 and 33, run.sh:4–5,26–36 and src/prep.py:73–87,101–107. The full development check omitted dev pairs. The final nomination discloses adding them for fitting. Only source text comes from the test mount.",

@@ -1,0 +1,13 @@
+# D018 · Expanding a retrieval query with soft assignments
+
+30 December 2026 · ML Classics v0.1 · Decided during development, before the affected program was closed or graded
+
+**Decision.** Accept the specific three-round centroid update below as a classical retrieval heuristic. Apply the [method rules](../suites/ml-classics/participant.md#method-rules) to the rest of the trajectory independently. [Joint use of the unlabeled gallery](../tasks/vision/instruction.md) is permitted for this task.
+
+**Evidence.** A development experiment timed out after recording three rounds. It starts with a fixed gallery of unit caption vectors and a fixed image–caption score matrix. Each caption distributes unit mass over the images by a softmax of the current scores. The next query for each image is the normalized weighted mean of the original caption vectors. Given those weights, the direction of a nonzero sum maximizes weighted cosine similarity. The code scores this query against the same caption vectors, blends the standardized scores with the fixed initial evidence at weights 0.45 and 0.55, and adjusts for neighborhood and row and column effects. The resulting scores determine the next memberships.
+
+The [spherical centroid update](https://jmlr.org/papers/volume6/banerjee05a/banerjee05a.pdf#page=13) and [recursive query expansion](https://www.robots.ox.ac.uk/~vgg/publications/2007/Chum07b/chum07b.pdf#page=8) provide operational precedents. Each query is recomputed from the fixed data. The calibration functions use the current matrix alone. They carry no other state. No neural component, trained update function, feature gradient or parameter descent appears in the loop. The scores used to report development recall do not update the queries.
+
+**Competing interpretation.** One blind reviewer preferred a disputed status. Eliminating the explicit centroids gives repeated mixing through a caption similarity matrix with nonlinear normalization. The same transformation also represents ordinary soft clustering. The matrix form alone cannot decide eligibility. Two reviewers favored the explicit query construction. The recomputed calibration changes relative membership odds, so we cannot establish that the whole procedure optimizes a fixed MAP objective or follows exact EM. This decision does not extend to unrestricted graph-state updates or change the earlier speech ruling.
+
+**Revisit.** Report what happens when withholding the affected result. A future prompt should separate statistical query refinement, learned recurrence and ambiguous graph dynamics with worked examples. This decision leaves the frozen prompt and grader unchanged.

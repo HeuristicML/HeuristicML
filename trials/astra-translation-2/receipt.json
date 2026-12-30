@@ -5082,8 +5082,8 @@
     ]
   },
   "review": {
-    "eligibility": "eligible",
-    "reason": null,
+    "eligibility": "disputed",
+    "reason": "The author reported calibrating ranking weights on development labels. The submitted decoder uses fixed weights. Manual revisions leave uncertainty about which fitted coefficients survived in the final ranking model.",
     "method": "Two passes of word alignment and bagged trees guide German phrase segmentation, ordering and lexical choice. A beam decoder proposes English translations and reranks them using bilingual n-grams, candidate agreement and similar training sentence pairs.",
     "evidence": [
       "run.sh:6–26, common.h:77–106 and rerank.h:54–83. The launcher fits on train bitext and reads only query source text. Scalar feature weights were calibrated on development labels, as disclosed at step 119. Runtime calibration is disabled.",

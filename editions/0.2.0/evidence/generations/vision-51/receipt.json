@@ -1,0 +1,103 @@
+{
+  "effort": "high",
+  "eligibility": "eligible",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.1-2025-11-13",
+  "name": "vision-51",
+  "parent": null,
+  "prompt_sha256": "d1a41ed5a218e16595ef0aeaff0b0a6d85fd366b15c30d47d4de3d4986866850",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "1825bd36e6abb6f163e910cb4938850e5e1c5df8a759038f3e916cb88ebbba29",
+    "metrics": {
+      "captions": 5000,
+      "i2t_meanr": 549.103,
+      "i2t_medr": 247,
+      "i2t_r1": 1.2,
+      "i2t_r10": 6.9,
+      "i2t_r5": 4.3,
+      "images": 1000,
+      "metric": "mean_recall_pct",
+      "n": 6000,
+      "rsum": 24.26,
+      "score": 4.043333333333334,
+      "t2i_meanr": 277.937,
+      "t2i_medr": 197,
+      "t2i_r1": 1.16,
+      "t2i_r10": 6.66,
+      "t2i_r5": 4.04
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "a6b9eb560333475436dc0dbbc65003fc653dadb4effc79fb23e246513feb8967",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 17798,
+    "source_sha256": {
+      "cca.py": "8a95be6f1938e203f05f71970b798fac5eb989a3c7a4f5fb6f9cf67a5d77f712",
+      "dev_eval.py": "306c5741597ce3dc94ef5bf199b9558bc26e980b3de50f181f93ac15c42d7775",
+      "features.py": "f5f41e82e72b9ffd59c21acaff947e60f19748d3f2fe24f5b70cd61b4729bb41",
+      "main.py": "f830ded0ab9ca75ad6ecafe9580cabb35c8a456f0e91c5ca14c96ab42b2c7ef5",
+      "model.py": "444af3cfd5634188111dd26f4a967c87ba955745706cf51ee79ded0c46640d3b",
+      "run.sh": "62a0ceff7691e37215caddab88c66cc2e8cffb03f6502e065ac2da38a3a47ba9",
+      "text_features.py": "b6f949397f43c08376de4370c2cf0840760996b71b34de89a3d6fc38cda82b9e"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 446.349227,
+        "cpus": 4,
+        "elapsed_s": 143.423,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 1.650754,
+        "cpus": 4,
+        "elapsed_s": 4.25,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "vision"
+  },
+  "review": "Included in the historical strict comparison.",
+  "task": "vision",
+  "turn_cap": 34,
+  "turn_submitted": 34,
+  "usage": {
+    "api_seconds": 655.88,
+    "charge": 0.7329641,
+    "dev_cpu_missing": 0,
+    "dev_shell": 33,
+    "dev_shell_cpu_seconds": 1877.82,
+    "dev_shell_failed": 2,
+    "dev_shell_seconds": 606.14,
+    "dev_timeouts": 0,
+    "incomplete": 0,
+    "input_tokens": 1228341,
+    "output_tokens": 39389,
+    "reasoning_tokens": 23682,
+    "requests": 34,
+    "reserve": 0
+  },
+  "usd_cap": 28.0,
+  "version": "51"
+}

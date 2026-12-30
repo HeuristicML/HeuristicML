@@ -1,0 +1,30 @@
+{
+  "score": 22.99892215709603,
+  "metric": "BLEU",
+  "n": 6750,
+  "signature": "nrefs:1|case:lc|eff:no|tok:none|smooth:none|version:2.5.1",
+  "precisions": [
+    60.050938805212134,
+    29.531128917578073,
+    16.421641066346908,
+    9.607569328821812
+  ],
+  "matched": [
+    79221,
+    36965,
+    19447,
+    10733
+  ],
+  "total": [
+    131923,
+    125173,
+    118423,
+    111714
+  ],
+  "brevity_penalty": 1.0,
+  "hyp_len": 131923,
+  "ref_len": 131156,
+  "chrf": 49.13433264148584,
+  "chrf_signature": "nrefs:1|case:lc|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+  "exact": 143
+}

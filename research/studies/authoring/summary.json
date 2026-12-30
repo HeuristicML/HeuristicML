@@ -4,9 +4,11 @@
       "starts": 12,
       "delivered": 12,
       "scored": 12,
-      "eligible_scored": 12,
+      "eligible_scored": 9,
       "eligibility": {
-        "eligible": 12
+        "disputed": 1,
+        "eligible": 9,
+        "excluded": 2
       },
       "outcome": {
         "scored": 12
@@ -103,10 +105,10 @@
       "starts": 12,
       "delivered": 10,
       "scored": 10,
-      "eligible_scored": 9,
+      "eligible_scored": 7,
       "eligibility": {
-        "eligible": 9,
-        "excluded": 1,
+        "eligible": 7,
+        "excluded": 3,
         "unavailable": 2
       },
       "outcome": {
@@ -445,10 +447,11 @@
     "starts": 36,
     "delivered": 34,
     "scored": 32,
-    "eligible_scored": 31,
+    "eligible_scored": 26,
     "eligibility": {
-      "eligible": 33,
-      "excluded": 1,
+      "disputed": 1,
+      "eligible": 28,
+      "excluded": 5,
       "unavailable": 2
     },
     "outcome": {
@@ -692,9 +695,10 @@
       "starts": 18,
       "delivered": 17,
       "scored": 16,
-      "eligible_scored": 16,
+      "eligible_scored": 13,
       "eligibility": {
-        "eligible": 17,
+        "eligible": 14,
+        "excluded": 3,
         "unavailable": 1
       },
       "outcome": {
@@ -894,10 +898,11 @@
       "starts": 18,
       "delivered": 17,
       "scored": 16,
-      "eligible_scored": 15,
+      "eligible_scored": 13,
       "eligibility": {
-        "eligible": 16,
-        "excluded": 1,
+        "disputed": 1,
+        "eligible": 14,
+        "excluded": 2,
         "unavailable": 1
       },
       "outcome": {
@@ -1048,16 +1053,16 @@
   "repeat_measurements": {
     "translation": {
       "astra": {
-        "qualifying": 2,
-        "second_minus_first": -0.22976001553220016,
-        "absolute_gap": 0.22976001553220016,
-        "mean": 32.85691977161375
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
       },
       "opus": {
-        "qualifying": 2,
-        "second_minus_first": -1.6695066971321246,
-        "absolute_gap": 1.6695066971321246,
-        "mean": 31.057439857105194
+        "qualifying": 0,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
       },
       "carbon": {
         "qualifying": 2,
@@ -1108,10 +1113,10 @@
     },
     "speech": {
       "astra": {
-        "qualifying": 2,
-        "second_minus_first": -0.4338061931787003,
-        "absolute_gap": 0.4338061931787003,
-        "mean": 10.173624504804215
+        "qualifying": 1,
+        "second_minus_first": null,
+        "absolute_gap": null,
+        "mean": null
       },
       "opus": {
         "qualifying": 1,
@@ -1169,41 +1174,41 @@
   },
   "individual_review_sensitivity": {
     "astra-translation-1": {
-      "action": "withhold",
+      "action": "admit",
       "native_score": 32.97179977937985,
       "observed": {
-        "qualifying": 2,
+        "qualifying": 0,
         "scores": [
-          32.97179977937985,
-          32.74203976384765
+          null,
+          null
         ],
-        "mean": 32.85691977161375
+        "mean": null
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          null,
-          32.74203976384765
+          32.97179977937985,
+          null
         ],
         "mean": null
       }
     },
     "opus-translation-1": {
-      "action": "withhold",
+      "action": "admit",
       "native_score": 31.892193205671255,
       "observed": {
-        "qualifying": 2,
+        "qualifying": 0,
         "scores": [
-          31.892193205671255,
-          30.22268650853913
+          null,
+          null
         ],
-        "mean": 31.057439857105194
+        "mean": null
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          null,
-          30.22268650853913
+          31.892193205671255,
+          null
         ],
         "mean": null
       }
@@ -1349,23 +1354,23 @@
       }
     },
     "astra-speech-1": {
-      "action": "withhold",
+      "action": "admit",
       "native_score": 10.390527601393565,
       "observed": {
-        "qualifying": 2,
-        "scores": [
-          10.390527601393565,
-          9.956721408214865
-        ],
-        "mean": 10.173624504804215
-      },
-      "alternative": {
         "qualifying": 1,
         "scores": [
           null,
           9.956721408214865
         ],
         "mean": null
+      },
+      "alternative": {
+        "qualifying": 2,
+        "scores": [
+          10.390527601393565,
+          9.956721408214865
+        ],
+        "mean": 10.173624504804215
       }
     },
     "opus-speech-1": {
@@ -1489,41 +1494,41 @@
       }
     },
     "astra-translation-2": {
-      "action": "withhold",
+      "action": "admit",
       "native_score": 32.74203976384765,
       "observed": {
-        "qualifying": 2,
+        "qualifying": 0,
         "scores": [
-          32.97179977937985,
-          32.74203976384765
+          null,
+          null
         ],
-        "mean": 32.85691977161375
+        "mean": null
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          32.97179977937985,
-          null
+          null,
+          32.74203976384765
         ],
         "mean": null
       }
     },
     "opus-translation-2": {
-      "action": "withhold",
+      "action": "admit",
       "native_score": 30.22268650853913,
       "observed": {
-        "qualifying": 2,
+        "qualifying": 0,
         "scores": [
-          31.892193205671255,
-          30.22268650853913
+          null,
+          null
         ],
-        "mean": 31.057439857105194
+        "mean": null
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          31.892193205671255,
-          null
+          null,
+          30.22268650853913
         ],
         "mean": null
       }
@@ -1672,17 +1677,17 @@
       "action": "withhold",
       "native_score": 9.956721408214865,
       "observed": {
-        "qualifying": 2,
-        "scores": [
-          10.390527601393565,
-          9.956721408214865
-        ],
-        "mean": 10.173624504804215
-      },
-      "alternative": {
         "qualifying": 1,
         "scores": [
-          10.390527601393565,
+          null,
+          9.956721408214865
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
           null
         ],
         "mean": null

@@ -1,0 +1,61 @@
+name: Verify ML Classics
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify every attempt in the published waves
+        run: |
+          python3 -B evidence/verify.py
+          python3 -B verify.py
+          python3 -B research/studies/reproductions/verify.py
+          python3 -B research/studies/authoring/summarize.py --check research/studies/authoring/summary.json
+          python3 -B research/studies/authoring/catalogue.py --check
+      - name: Test release coverage and the controller
+        run: |
+          python3 -B -m unittest discover -s tests -v
+          git diff --exit-code
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build locked CPU image
+        run: docker build -t hlbench:1 .
+      - name: Check sandbox and six adapters on synthetic data
+        run: |
+          HL_DOCKER_TEST=1 python3 -B -m unittest discover -s tests -v
+          docker run --rm --network none -v "$PWD/tasks:/bench/tasks:ro" hlbench:1 \
+            bash -ec 'for task in /bench/tasks/*/; do (cd "$task" && python -B -m unittest discover -s . -v); done'
+      - name: Exercise a complete key-free submission
+        run: python3 -B examples/participant/demo.py --out "$RUNNER_TEMP/demo"
+      - name: Check paired radar aggregates
+        run: |
+          docker run --rm --network none -v "$PWD:/bench:ro" -w /bench hlbench:1 \
+            python -B research/studies/refit/neural/summarize.py
+          docker run --rm --network none -v "$PWD:/bench:ro" -w /bench hlbench:1 \
+            python -B research/studies/refit/analysis/compare.py --check research/studies/refit/analysis/summary.json --receipts research/studies/refit/neural/receipts
