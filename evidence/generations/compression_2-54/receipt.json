@@ -1,0 +1,102 @@
+{
+  "effort": "xhigh",
+  "eligibility": "eligible",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.4-2026-03-05",
+  "name": "compression_2-54",
+  "parent": null,
+  "prompt_sha256": "5f77ec3380aaf92bcc3c095a8d1b82c894b674f1327dacd147496e7286869e28",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:8ce0c4b7bad2a0939d3fe311e30f1f12b491b0ba335fe1f2daa1b99894588503",
+    "manifest_sha256": "e29f9f925427a25dba40f535cddf776d8137f45d6c10e23e505608496639ae32",
+    "metrics": {
+      "archive_bytes": 23382653,
+      "bits_per_byte_with_submission": 1.87135928,
+      "exact_match": true,
+      "input_bytes": 100000000,
+      "metric": "bits_per_byte",
+      "n": 1,
+      "score": 1.87061224,
+      "submission_bytes": 9338
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "3373832e840a73448d1273b6b2a128bea24fa97b3fe13ded586851e44cbe1874",
+    "solver_image": "sha256:8ce0c4b7bad2a0939d3fe311e30f1f12b491b0ba335fe1f2daa1b99894588503",
+    "source_bytes": 9338,
+    "source_sha256": {
+      "codec.py": "daca625ad2469789d2cae7fa912be3d9d55eddc150e361d1501fa22f63c9614e",
+      "decode.sh": "9c3ee7f61879b8f682d3d0d1bbcee063431e4985075c86352f38686e0cc928a1",
+      "encode.sh": "059819b5bd94f38149764471e0bb99e426367ebf8028247b1419b8dc29aa4851"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 187.20789,
+        "cpus": 4,
+        "elapsed_s": 187.873,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "encode",
+        "timeout": false
+      },
+      {
+        "cpu_s": 15.084264,
+        "cpus": 4,
+        "elapsed_s": 17.339,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "decode",
+        "timeout": false
+      },
+      {
+        "cpu_s": 0.866734,
+        "cpus": 4,
+        "elapsed_s": 2.596,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "compression"
+  },
+  "review": "Fresh replacement after the earlier unsubmitted attempt. Its extra cost is itemized separately.",
+  "task": "compression",
+  "turn_cap": 30,
+  "turn_submitted": 30,
+  "usage": {
+    "api_seconds": 730.34,
+    "charge": 1.1613195,
+    "dev_cpu_missing": 2,
+    "dev_shell": 29,
+    "dev_shell_cpu_seconds": 2418.74,
+    "dev_shell_failed": 4,
+    "dev_shell_seconds": 4282.54,
+    "dev_timeouts": 2,
+    "incomplete": 0,
+    "input_tokens": 849513,
+    "output_tokens": 52687,
+    "reasoning_tokens": 27259,
+    "requests": 30,
+    "reserve": 0
+  },
+  "usd_cap": 18.0,
+  "version": "54"
+}

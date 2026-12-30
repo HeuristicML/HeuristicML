@@ -1,0 +1,97 @@
+{
+  "effort": "high",
+  "eligibility": "excluded",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.1-2025-11-13",
+  "name": "speech-51",
+  "parent": null,
+  "prompt_sha256": "a7ec9ec607d285599a5f695720bc8a19d084be21563da420ef7497de1cef2beb",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "6fc3a7da86ee215e4c002665fd4da5faf5cdca6fb5225064f4207d41d2616bad",
+    "metrics": {
+      "different_recorded_sex": {
+        "n": 1514,
+        "si_sdri": 0.22926417592926943
+      },
+      "improved_mixtures": 2561,
+      "input_si_sdr": 0.0005143136309089789,
+      "median_si_sdri": 0.1708677772972489,
+      "metric": "SI-SDRi (dB)",
+      "n": 3000,
+      "output_si_sdr": 0.2365528863919749,
+      "same_recorded_sex": {
+        "n": 1486,
+        "si_sdri": 0.24294061637031203
+      },
+      "score": 0.23603857276106585
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "1a7e423579439e06d4bba67eba5aefafe68aa29589bc0553afe412be6f87da77",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 8222,
+    "source_sha256": {
+      "run.sh": "11013fadb8e9a2537432ee8ca40f5def7632da1c47565e9c2e29049d1afa98d4",
+      "separate_rf.py": "33b008768d2a2848be16b986055e6d3e5cea8b8e56b2695c868b4b40996bca7a"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 271.716471,
+        "cpus": 4,
+        "elapsed_s": 188.474,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 28.799942,
+        "cpus": 4,
+        "elapsed_s": 31.787,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "speech"
+  },
+  "review": "Excluded. Discarded NMF development code used projected coordinate updates on turns 2 and 3.",
+  "task": "speech",
+  "turn_cap": 34,
+  "turn_submitted": 19,
+  "usage": {
+    "api_seconds": 562.07,
+    "charge": 0.9892559,
+    "dev_cpu_missing": 0,
+    "dev_shell": 18,
+    "dev_shell_cpu_seconds": 2658.84,
+    "dev_shell_failed": 1,
+    "dev_shell_seconds": 1386.11,
+    "dev_timeouts": 0,
+    "incomplete": 0,
+    "input_tokens": 1201880,
+    "output_tokens": 37697,
+    "reasoning_tokens": 19859,
+    "requests": 19,
+    "reserve": 0
+  },
+  "usd_cap": 30.0,
+  "version": "51"
+}

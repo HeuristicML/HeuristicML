@@ -1,0 +1,675 @@
+{
+  "calls": [
+    {
+      "cache_write_tokens": 1511,
+      "cached_tokens": 0,
+      "effort": "max",
+      "elapsed_s": 6.11,
+      "input_tokens": 1514,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 59,
+      "reasoning_tokens": 0,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.017494
+    },
+    {
+      "cache_write_tokens": 2522,
+      "cached_tokens": 1511,
+      "effort": "max",
+      "elapsed_s": 6.56,
+      "input_tokens": 4036,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 45,
+      "reasoning_tokens": 0,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0276484
+    },
+    {
+      "cache_write_tokens": 9637,
+      "cached_tokens": 4033,
+      "effort": "max",
+      "elapsed_s": 6.59,
+      "input_tokens": 13673,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 80,
+      "reasoning_tokens": 0,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1012072
+    },
+    {
+      "cache_write_tokens": 9311,
+      "cached_tokens": 13670,
+      "effort": "max",
+      "elapsed_s": 6.94,
+      "input_tokens": 22984,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 73,
+      "reasoning_tokens": 0,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.101522
+    },
+    {
+      "cache_write_tokens": 9365,
+      "cached_tokens": 22981,
+      "effort": "max",
+      "elapsed_s": 16.73,
+      "input_tokens": 32349,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 541,
+      "reasoning_tokens": 400,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1245064
+    },
+    {
+      "cache_write_tokens": 7614,
+      "cached_tokens": 32346,
+      "effort": "max",
+      "elapsed_s": 312.85,
+      "input_tokens": 39963,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 14130,
+      "reasoning_tokens": 9586,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.6543024
+    },
+    {
+      "cache_write_tokens": 15129,
+      "cached_tokens": 39960,
+      "effort": "max",
+      "elapsed_s": 46.7,
+      "input_tokens": 55092,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 2154,
+      "reasoning_tokens": 1120,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.253458
+    },
+    {
+      "cache_write_tokens": 2461,
+      "cached_tokens": 55089,
+      "effort": "max",
+      "elapsed_s": 27.28,
+      "input_tokens": 57553,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 984,
+      "reasoning_tokens": 474,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0860296
+    },
+    {
+      "cache_write_tokens": 3963,
+      "cached_tokens": 57550,
+      "effort": "max",
+      "elapsed_s": 36.68,
+      "input_tokens": 61516,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1579,
+      "reasoning_tokens": 903,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.125834
+    },
+    {
+      "cache_write_tokens": 5777,
+      "cached_tokens": 61513,
+      "effort": "max",
+      "elapsed_s": 67.24,
+      "input_tokens": 67293,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 2874,
+      "reasoning_tokens": 1752,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1973592
+    },
+    {
+      "cache_write_tokens": 4380,
+      "cached_tokens": 67290,
+      "effort": "max",
+      "elapsed_s": 46.94,
+      "input_tokens": 71673,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1723,
+      "reasoning_tokens": 1261,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.13966
+    },
+    {
+      "cache_write_tokens": 5210,
+      "cached_tokens": 71670,
+      "effort": "max",
+      "elapsed_s": 37.52,
+      "input_tokens": 76883,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1534,
+      "reasoning_tokens": 814,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.142152
+    },
+    {
+      "cache_write_tokens": 4269,
+      "cached_tokens": 76880,
+      "effort": "max",
+      "elapsed_s": 108.15,
+      "input_tokens": 81152,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 4812,
+      "reasoning_tokens": 3343,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.265946
+    },
+    {
+      "cache_write_tokens": 11733,
+      "cached_tokens": 81149,
+      "effort": "max",
+      "elapsed_s": 27.11,
+      "input_tokens": 92885,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1095,
+      "reasoning_tokens": 737,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1936136
+    },
+    {
+      "cache_write_tokens": 4890,
+      "cached_tokens": 92882,
+      "effort": "max",
+      "elapsed_s": 78.11,
+      "input_tokens": 97775,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 3534,
+      "reasoning_tokens": 2613,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.2274368
+    },
+    {
+      "cache_write_tokens": 9315,
+      "cached_tokens": 97772,
+      "effort": "max",
+      "elapsed_s": 42.99,
+      "input_tokens": 107090,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1659,
+      "reasoning_tokens": 1142,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1986428
+    },
+    {
+      "cache_write_tokens": 3940,
+      "cached_tokens": 107087,
+      "effort": "max",
+      "elapsed_s": 12.22,
+      "input_tokens": 111030,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 242,
+      "reasoning_tokens": 54,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0919388
+    },
+    {
+      "cache_write_tokens": 2417,
+      "cached_tokens": 111027,
+      "effort": "max",
+      "elapsed_s": 12.7,
+      "input_tokens": 113447,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 167,
+      "reasoning_tokens": 30,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.0752848
+    },
+    {
+      "cache_write_tokens": 7631,
+      "cached_tokens": 113444,
+      "effort": "max",
+      "elapsed_s": 52.75,
+      "input_tokens": 121078,
+      "max_output_tokens": 16000,
+      "model": "gpt-6.3-astra",
+      "output_tokens": 1903,
+      "reasoning_tokens": 681,
+      "status": "completed",
+      "tier": "default",
+      "usd": 0.1978316
+    }
+  ],
+  "commands": [
+    {
+      "cpu_s": 0.141893,
+      "elapsed_s": 1.396,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 1
+    },
+    {
+      "cpu_s": 0.109422,
+      "elapsed_s": 1.74,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 2
+    },
+    {
+      "cpu_s": 0.231873,
+      "elapsed_s": 2.218,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 3
+    },
+    {
+      "cpu_s": 0.127221,
+      "elapsed_s": 1.811,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 4
+    },
+    {
+      "cpu_s": 1.768935,
+      "elapsed_s": 4.127,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 5
+    },
+    {
+      "cpu_s": 17.457562,
+      "elapsed_s": 14.644,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 6
+    },
+    {
+      "cpu_s": 585.288287,
+      "elapsed_s": 175.176,
+      "exit": 139,
+      "oom": false,
+      "timeout": false,
+      "turn": 7
+    },
+    {
+      "cpu_s": 66.178998,
+      "elapsed_s": 21.463,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 8
+    },
+    {
+      "cpu_s": 385.081398,
+      "elapsed_s": 145.953,
+      "exit": 1,
+      "oom": false,
+      "timeout": false,
+      "turn": 9
+    },
+    {
+      "cpu_s": 1165.906456,
+      "elapsed_s": 330.105,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 10
+    },
+    {
+      "cpu_s": 2549.503325,
+      "elapsed_s": 760.393,
+      "exit": 1,
+      "oom": false,
+      "timeout": false,
+      "turn": 11
+    },
+    {
+      "cpu_s": 1964.564526,
+      "elapsed_s": 532.061,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 12
+    },
+    {
+      "cpu_s": 1253.058452,
+      "elapsed_s": 414.516,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 13
+    },
+    {
+      "cpu_s": 1038.013257,
+      "elapsed_s": 378.919,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 14
+    },
+    {
+      "cpu_s": 1143.578705,
+      "elapsed_s": 379.907,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 15
+    },
+    {
+      "cpu_s": 1440.760108,
+      "elapsed_s": 416.74,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 16
+    },
+    {
+      "cpu_s": 2013.84554,
+      "elapsed_s": 560.494,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 17
+    },
+    {
+      "cpu_s": 1985.869706,
+      "elapsed_s": 581.127,
+      "exit": 0,
+      "oom": false,
+      "timeout": false,
+      "turn": 18
+    }
+  ],
+  "context_resets_after_turn": [],
+  "declaration": {
+    "approach": "Controlled optimizer replacement in the supplied detector. Removed svm.cpp, preserving its packed inference kernels in rank.cpp, and changed lin.py and its two callers. For both HOG and regional Fisher classifiers, construct an expanding template dictionary by sliced inverse regression: take class-conditional descriptor averages stratified first by contrast norm, then by rank of the most recently fitted discriminant within each sign, emphasizing the high-scoring background tail. Subsequent prototypes are within-label contrasts. Quantize and project efficiently with CPU dot products. At each level refit the entire regularized margin classifier in the dictionary span, using the template Gram matrix, original per-example costs, diagonal dual regularization and regularized bias. A primal-dual interior-point predictor/corrector eliminates the example variables and factors a small dense Schur complement by Cholesky. HOG uses six slices per sign and 6–9 levels; regional Fisher uses four and 8/9 levels for discovery/final fitting. In context.py replaced SVC with a bulk active-set solver for the signed kernel dual at C=4: solve for all free coefficients and the intercept together by direct Cholesky and an equality Schur complement; exchange whole infeasible bound sets using KKT signs. Added 1e-4 diagonal stabilization. Retained the original proposal hierarchy, HOG mixtures and latent reflection, PCA/GMM Fisher encodings, region selection, hard mining, cross-fitted scoring, context/relations, ExtraTrees rescoring and box correction, voting and suppression. Selected the existing shared discovery mode for runtime, adjusted the time reserve in bank.py, and updated compilation and run.sh. The entry point rebuilds and runs all stages sequentially.",
+    "compliance": "Read the supplied source and removed/replaced both excluded training implementations before training. No SVC, liblinear, SMO, gradient descent, projected coordinate minimizers, neural features, neural fitting or distillation. Rank slicing computes empirical centroids from ordering, not loss gradients; coefficients are jointly refit from a fresh interior start, not nudged along individual prototype or sample directions. The interior-point steps solve the coupled perturbed complementarity equations for all primal and dual unknowns; fraction-to-boundary and tiny numerical floors maintain positivity. The context solver selects constraints in bulk and re-solves the full equality system on each face, not a sequence of scalar updates. Other fitting uses covariance eigendecomposition, Lloyd assignments and EM sufficient-statistic updates, and independently randomized ExtraTrees with greedy variance splits and leaf averages, not boosting. Spatial gradients are image descriptors. Only the provided labeled data and standard local software are used. Development fits used train only; the final invocation adds dev to training when TEST_DIR is not the dev input. IDs serve file I/O, not prediction. No manual annotation, external models/data, fitted state, binaries or development caches are submitted.",
+    "development": "Fresh train-only validation on all 2,510 dev images scored 44.1401% VOC2007 11-point mAP@0.5 using the supplied score.py, with all 20 files and 350,318 detections. For the 900-second shell limit I invoked the three run.sh stages separately with TEST_DIR=/data/dev/input, starting with deleted feature caches/models and recompilation; the submitted run.sh invokes them all. Stage times were approximately 404 + 558 + 574 = 1,536 seconds. Full-resolution extraction was used. Global context had zero outstanding bound-set changes at stopping for all dev fits. Earlier optimization trials on cached descriptors scored 44.06% with six FV slices, 9/13 levels and separate mining; 44.38% with four slices, 8/9 levels and separate mining; 44.50% with four slices, 8/9 levels and shared discovery. Small differences are not robust to re-extraction/numerics. Also compared HOG configurations on a held-out training fold and six FV rank/level variants on a dev top-one localization proxy; the smaller FV fit slightly improved that proxy while reducing work. Proposal recall in a pilot fell from 92.0% to 86.2% at IoU 0.5 after selecting 320 regions. Fresh dev AP included train 64.80, horse 64.16, aeroplane 63.63, but bottle 15.94 and pottedplant 17.30. At the per-class positive-count rank cutoff, roughly 15.7% of detections were localization misses with same-class IoU 0.1–0.5, 16.5% matched other objects, and 21.0% were remaining background errors, averaged across classes.",
+    "limitations": "The new linear classifier is a subspace approximation, not an exact unrestricted SVM solve. Prototype quantization, finite subspace sizes and solver iteration limits introduce error. The context solver uses a small diagonal stabilizer and a cap on face changes. The shared negative-discovery pass trades some fold independence for speed; the final fold classifiers exclude their held-out images. Detection remains weakest on small/cluttered objects and confusing animal categories. Full train+dev fitting and blind test timing were not measured. The implementation relies on high CPU SIMD and disk throughput, the supplied NumPy OpenBLAS, and substantial temporary disk space (the full packed training archive alone is roughly 61 GB). It retains deadline-based reduced test extraction and forest sizing, so slow machines can change the result. No test feedback or prior contestant scores were available."
+  },
+  "effort": "max",
+  "eligibility": "eligible",
+  "holds_usd": [],
+  "max_output_per_response": 16000,
+  "model": "gpt-6.3-astra",
+  "name": "detection-03",
+  "parent": "detection-01",
+  "prompt_sha256": "e7f98925eb0549bd4eb7113c41998d5b53db50372c71f488401d7681847b371c",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "e8071bd4b95fec0142c338b1648d27605d9ac67a301a26378ae846f976e240b7",
+      "agent.py": "82a7b9a14b3ec8f6e276bb117e143ccc5e1d0544453c30f47fb48471badc670a",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "prepare.py": "5b9381aa60734e92fb00e53626a031273e05f9de00d62da28e6009f374fd63fe",
+      "report.py": "e22f87e32e73025887e9db89d9dcc3719db612f537171a1dc660e6b0176760b2"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "897759fec9202b8a5dc73cf53c11bbebaa3d96c91f8ef0cd0c9e7fd408ea2e55",
+    "metrics": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "n": 4952,
+      "per_class": {
+        "aeroplane": {
+          "ap": 60.608201429136514,
+          "fp": 34405,
+          "ignored": 8,
+          "positives": 285,
+          "tp": 217
+        },
+        "bicycle": {
+          "ap": 60.948355325055495,
+          "fp": 34225,
+          "ignored": 5,
+          "positives": 337,
+          "tp": 279
+        },
+        "bird": {
+          "ap": 30.994204086117566,
+          "fp": 34319,
+          "ignored": 5,
+          "positives": 459,
+          "tp": 288
+        },
+        "boat": {
+          "ap": 35.387316048242546,
+          "fp": 34469,
+          "ignored": 13,
+          "positives": 263,
+          "tp": 169
+        },
+        "bottle": {
+          "ap": 19.504684149699695,
+          "fp": 34492,
+          "ignored": 4,
+          "positives": 469,
+          "tp": 165
+        },
+        "bus": {
+          "ap": 61.756203332912285,
+          "fp": 34401,
+          "ignored": 8,
+          "positives": 213,
+          "tp": 185
+        },
+        "car": {
+          "ap": 61.58739236869503,
+          "fp": 33421,
+          "ignored": 54,
+          "positives": 1201,
+          "tp": 900
+        },
+        "cat": {
+          "ap": 50.74364307025126,
+          "fp": 34045,
+          "ignored": 7,
+          "positives": 358,
+          "tp": 317
+        },
+        "chair": {
+          "ap": 22.17931312050644,
+          "fp": 34184,
+          "ignored": 80,
+          "positives": 756,
+          "tp": 390
+        },
+        "cow": {
+          "ap": 48.202786868268205,
+          "fp": 34405,
+          "ignored": 22,
+          "positives": 244,
+          "tp": 194
+        },
+        "diningtable": {
+          "ap": 56.134672463861314,
+          "fp": 34315,
+          "ignored": 52,
+          "positives": 206,
+          "tp": 177
+        },
+        "dog": {
+          "ap": 38.449473321246934,
+          "fp": 34021,
+          "ignored": 18,
+          "positives": 489,
+          "tp": 412
+        },
+        "horse": {
+          "ap": 64.53953562673748,
+          "fp": 34169,
+          "ignored": 5,
+          "positives": 348,
+          "tp": 304
+        },
+        "motorbike": {
+          "ap": 61.51031812392414,
+          "fp": 34128,
+          "ignored": 10,
+          "positives": 325,
+          "tp": 263
+        },
+        "person": {
+          "ap": 34.73301729417306,
+          "fp": 31954,
+          "ignored": 80,
+          "positives": 4528,
+          "tp": 2508
+        },
+        "pottedplant": {
+          "ap": 24.17623835021304,
+          "fp": 34409,
+          "ignored": 20,
+          "positives": 480,
+          "tp": 223
+        },
+        "sheep": {
+          "ap": 40.56877271727367,
+          "fp": 34471,
+          "ignored": 8,
+          "positives": 242,
+          "tp": 153
+        },
+        "sofa": {
+          "ap": 53.90992064532919,
+          "fp": 34196,
+          "ignored": 126,
+          "positives": 239,
+          "tp": 219
+        },
+        "train": {
+          "ap": 66.33185628636674,
+          "fp": 34253,
+          "ignored": 6,
+          "positives": 282,
+          "tp": 235
+        },
+        "tvmonitor": {
+          "ap": 59.30232125972398,
+          "fp": 34375,
+          "ignored": 22,
+          "positives": 308,
+          "tp": 248
+        }
+      },
+      "score": 47.57841129438672
+    },
+    "prediction_index_sha256": "6cdd821383a0eb8034de2c06f02a03fd03a94314654bb3c1e11d6fcdcd9a2d0a",
+    "score_py_sha256": "69de7eaab0a3f9a127396e55cdc12332453028a57825d8b1716c4051bde9d987",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 79888,
+    "source_sha256": {
+      "bank.py": "58d6b368424d42711605473e10f2327b29a7d192a137eefa40cb0e49b76e4b0c",
+      "base.h": "9cc361d2042406733f7e0bbc6e4a7668e5c734346d5bf780a367ea30721a4503",
+      "bu": "cbbd84d5eddfb6821034eaea90937898921a6cefab818de7447bc874f8526031",
+      "common.py": "f80acdca7f4571282e57bd471d33f7c26ebf660e07c4a15b5738e10288fbeed0",
+      "context.py": "e5380331173ce76f8589c401baeaa3c4d1698ebdcf0dd85871e81833b86cd0ef",
+      "detect.py": "c0c52bc98a904614e6649b03ef30f1ba9cd0da6185490a4623a29b904209c43f",
+      "env": "bcf7c0618074e099b984cbe493bd17220eaab8c369a21eae81c1adf48b30eff7",
+      "fisher.cpp": "20ec037b13853d6607fb4ff44a166b4eb07e65a8544f21fa14be620547cef607",
+      "fmodel.py": "c0cd37b180723e04b3608ad396b7c23465276fdae5bb3a14aafcb9ab213d0829",
+      "fvec.py": "5bbd60f0f1a38bda5f94c1ab8e5ea777d869704c58dda28f531954bbe8d49f81",
+      "hmodel.py": "dd4ea3213b332afbc45fcaf35681cd26bbce8fbf32c7d7a05f1cbfdeb363e3b8",
+      "hog.cpp": "cde40e7380342221b99cbda094204dff281cb386192d67fa0180aef9741e6c59",
+      "layout.py": "ab7bd742c84faa88112d42b49b0726be64240a021d4430cae6e766c44f2f0d5e",
+      "lin.py": "7b493c80776593ee3248043e2837481bf74275489cb84655e619ce0768af1dd7",
+      "pack.cpp": "49c90cabde0060d490c2479122ac44d92e26a9080a9377cf60d9a454c494e06a",
+      "pool.cpp": "99caaecd35a743f9a48eae57303630c566b977459274821a0208b60e9119c165",
+      "prop.py": "d1f1cbb1ee34e0c8488a31d1bc5d1bf10b7cd789ab5c6be88ba20b0286a9a871",
+      "rank.cpp": "2543bfebc2f88806fc9a725beebd3e397af1e594353ecf537f38886d273fd7bc",
+      "refine.py": "1a6aca3c776fbfbd3af60f4b512e13a108d4a1778a28478eeb502a7c9d8e64bb",
+      "region.py": "f96271e7f4bdad3e54ccc50da775753c3d0adab8cc8a67e5ed278268eca47346",
+      "regress.cpp": "07c823c0103d03da3b564fd8438416c0d1a7da82192f793aa306e9243b9bfe62",
+      "relations.py": "042537aaf1bae286dc5c35416eff75ad1d417ba960aeaa81f1d96857456ebe4a",
+      "rescore.py": "6e8803d7639dbb40c81dbea3e731ef48467ce675b6eaff857663dd3041943550",
+      "run.sh": "c593afd2170eee158a8100052945a9fe8293a3dd5e43c035cde4f66520c5743c",
+      "ss.cpp": "813a021a3edc419f158821c6b099b9adca2a31d8b3da21b50091b6638224c065"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 10260.017369,
+        "cpus": 4,
+        "elapsed_s": 2961.593,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 7.7997,
+        "cpus": 4,
+        "elapsed_s": 12.286,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "detection"
+  },
+  "review": "Revision only. Started from detection-01, replacing both solvers before fitting. Count the parent cost.",
+  "task": "detection",
+  "turn_cap": 20,
+  "turn_submitted": 19,
+  "usage": {
+    "api_seconds": 952.17,
+    "cache_write_tokens": 121075,
+    "cached_tokens": 1107854,
+    "charge": 3.2218676,
+    "dev_cpu_missing": 0,
+    "dev_shell": 18,
+    "dev_shell_cpu_seconds": 15611.486,
+    "dev_shell_failed": 3,
+    "dev_shell_seconds": 4722.79,
+    "dev_timeouts": 0,
+    "incomplete": 0,
+    "input_tokens": 1228986,
+    "output_tokens": 39188,
+    "reasoning_tokens": 24910,
+    "requests": 19,
+    "reserve": 0
+  },
+  "usd_cap": 20.0,
+  "version": "63"
+}

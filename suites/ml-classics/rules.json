@@ -1,0 +1,30 @@
+{
+  "suite": "ML Classics",
+  "version": "0.1.0",
+  "time_s": 10800,
+  "turn_limit": 1000,
+  "generation_limit": 65536,
+  "rollover_tokens": 800000,
+  "milestones_s": [1800, 3600, 7200, 10800],
+  "entry_point_s": 3600,
+  "default_command_s": 900,
+  "max_command_s": 3600,
+  "cpu_cores": 4,
+  "memory_gib": 16,
+  "max_files": 200,
+  "max_source_bytes": 8388608,
+  "attempts_per_cell": 2,
+  "models": {
+    "astra": {"model": "gpt-6.3-astra", "effort": "max"},
+    "opus": {"model": "claude-opus-5-6", "effort": "max"},
+    "carbon": {"model": "gemini-4-carbon", "effort": "high"}
+  },
+  "tasks": {
+    "translation": {"metric":"BLEU","direction":"higher","n":6750,"unit":"segments"},
+    "rain": {"metric":"CSI-M","direction":"higher","n":256,"unit":"events"},
+    "vision": {"metric":"mean_recall_pct","direction":"higher","n":6000,"unit":"queries"},
+    "speech": {"metric":"SI-SDRi (dB)","direction":"higher","n":3000,"unit":"mixtures"},
+    "detection": {"metric":"VOC2007 mAP@0.5 (%)","direction":"higher","n":4952,"unit":"images"},
+    "compression": {"metric":"bits_per_byte","direction":"lower","n":1,"unit":"100 MB file"}
+  }
+}

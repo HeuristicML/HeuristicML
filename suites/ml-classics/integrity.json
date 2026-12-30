@@ -1,0 +1,1094 @@
+{
+  "suites/ml-classics/diagnostics.json": {
+    "sha256": "a993feb980682c299fa6ce60b9ffef47753cdfddba7d92a89e620dd22f644c42",
+    "executable": false
+  },
+  "suites/ml-classics/freeze.json": {
+    "sha256": "e477b2e14f6b293875b2abe55089a582fafa56197c41380a31bbb0d3061e5ae2",
+    "executable": false
+  },
+  "suites/ml-classics/preflight.json": {
+    "sha256": "d5d869b6455635aa951667e5707ffd7943c081a7cc28a7ae93bf4f5bb47be8e8",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/compression.md": {
+    "sha256": "73819c6dc3aee2dd17f86ef3b4f44d8e6b54e59d7d2bd32f78a034e110bb6041",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/detection.md": {
+    "sha256": "73eee85c6655f0b6e0b200f90d6b098196c16c0a63b8078dad6c380cc8faa13e",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/rain.md": {
+    "sha256": "2280a93fe8c6529dddb1fb59a164aa9e0a1424ea0c293ecbfc1c452a0c423856",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/speech.md": {
+    "sha256": "e021e0585e8ea42f89cf5257b70762edc11b36aade12c498d7d41ae67b8a50dc",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/translation.md": {
+    "sha256": "2b646ea2f5426117ecb8f10df955e338c166772f6ac06526eb9259842f1b7624",
+    "executable": false
+  },
+  "suites/ml-classics/prompts/vision.md": {
+    "sha256": "1b7fb49124f3d0a5711fc0dd90bbec48f9e4c0e2bea7ee09934c41ba159b1572",
+    "executable": false
+  },
+  "suites/ml-classics/results.csv": {
+    "sha256": "d748dd31f77787a8446f40f58f1ee316dee8249488e9ba62b91d3a546438cfbf",
+    "executable": false
+  },
+  "suites/ml-classics/results.json": {
+    "sha256": "5c5e73539e44d063bbfefd685509b91ef1eef825cbb38bf8e523e9acbb7bf293",
+    "executable": false
+  },
+  "suites/ml-classics/rules.json": {
+    "sha256": "777e770855a17af2f6683207b6a3fff02cb85a13e6f2d3ab1a71004b6867c2bb",
+    "executable": false
+  },
+  "suites/ml-classics/vision-control/gate.json": {
+    "sha256": "db0f424cf75a4a6271f3a2262e197201d6d3ebcb7a1d41c34b43507c1b7ebec7",
+    "executable": false
+  },
+  "suites/ml-classics/vision-control/metrics.json": {
+    "sha256": "07fc67d2b8817a2843478235303e24a71d54eb5d507da06263ae5e9fe45460ce",
+    "executable": false
+  },
+  "trials/README.md": {
+    "sha256": "ae9d2d4440d7d5cb023265baec401afe25a7d51b6b2e2277666c1e0462fe6dd9",
+    "executable": false
+  },
+  "trials/astra-compression-1/metrics.json": {
+    "sha256": "cb45d7066133e885e335df4e7f2bdc8ddd1e7f33b6e43c720414967abb844601",
+    "executable": false
+  },
+  "trials/astra-compression-1/receipt.json": {
+    "sha256": "d44508adbb15f95ca3b54e4d5072679cb5048cf7520595456d315b04455f9863",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/build.sh": {
+    "sha256": "7a3eaca06a6471694db4246bc44d7c573c5bd588b885fda4db984653b53b8d75",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/cache.h": {
+    "sha256": "1ed08d29259b2f848b74695d49e016bd690e02d5757d2ce535916dd4ab075033",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/calibrate.h": {
+    "sha256": "5b16994332941c6ba55df545a45b19fe48fec78204167ef9a2c41062267dc74e",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/common.h": {
+    "sha256": "fa1417342845e176052355203f26e3defafec8783041a402b0c7df5bb24566b4",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/context.h": {
+    "sha256": "0c5c01ad11c7b0d4bbb39c61036cfdfecc08f44d7c2de64debaa0750652ab85f",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/decode.sh": {
+    "sha256": "9df0a2ceb6e2071abf19d32e03cafe67c8776ca0747d0838266581d30fe68511",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/encode.sh": {
+    "sha256": "40b92b5e2a76d1a38d28c01492203c9e35d23058bc5858a9267a67c56c65d3aa",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/lex.h": {
+    "sha256": "0bab623d58c6f89d31c5e6e62d2a21a1ce17746090d7bdb792eae62bd7296bdb",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/main.cpp": {
+    "sha256": "e935b01a09d907619be69bd64c6b59eb7803cd70ec3d1695e9c54526a65080c1",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/parallel.h": {
+    "sha256": "7cebd7d7a07118a1ea0ed68cc6064ca3f8e3abd2500c5684bdbd4eaa4e02b162",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/pipeline.h": {
+    "sha256": "a023b229e0e7026e9f7ca3fb55cdc07e050d9e151bb6c1e09ae2ea56a929d08c",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/pooling.h": {
+    "sha256": "d52076f5b632aec967ca7f35d1910c44228ebba8a79584a2234fe98a09a0bacf",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/ppm.h": {
+    "sha256": "c9fa27c80a587f1e3aeb0244700ddfbf5aae67a5540117ccf1edadef4c1cfc0a",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/recent.h": {
+    "sha256": "4aa1b3bcd60dea13c0e82af87b55109708ad14d7f4d08203b52df90bb21153c2",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/reorder.h": {
+    "sha256": "1c792b61469789060b3a2fd671dff43b8c9efa6324d9140a073e680806374f30",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/syntax.h": {
+    "sha256": "24f0fac715edff9212c7d8966b2412ee9c32e440960d2769bfe3726e38cd36c3",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/text.h": {
+    "sha256": "09f90320fa7a7b8779fb9f0340385312e61be3d6b732253ecbda1162bc7b50d2",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/trans.h": {
+    "sha256": "29873b8a64506d21bca2502f270cd4d0b97edb6217455b4f9b99f91c7924531d",
+    "executable": false
+  },
+  "trials/astra-compression-1/solution/xml.h": {
+    "sha256": "874f522772c8e05cceda62145733ffad591855797d72b131665ba53c615f69f8",
+    "executable": false
+  },
+  "trials/astra-compression-1/submission.json": {
+    "sha256": "2602c24e1a95a2f88c2c027b333369b49743cc100af30a6a3de7dfaf9b1f39f1",
+    "executable": false
+  },
+  "trials/astra-detection-1/metrics.json": {
+    "sha256": "0ecd8be81893a7d585a98ca23cc98c6633bee752825eaa3b0c780dcc3676e2c6",
+    "executable": false
+  },
+  "trials/astra-detection-1/receipt.json": {
+    "sha256": "d942caf180f358f279fa1e0cf617361c210a35d317b3b661ed6ab02ce3d48ac0",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/build.sh": {
+    "sha256": "4fa79ee7fb45ce0355cf132e244bc058e751b550e87b6814c01ff165f87dcea3",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/data.py": {
+    "sha256": "f76a29d91d6fbff4e383f2ad8b756560857eb9e3a89e7cfa6f4475c947e325b6",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/detector.py": {
+    "sha256": "893a0f5eb8a754a21b7fc666b1b688c5717219b28ac0df827fc1badd9d9d01be",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/extra.py": {
+    "sha256": "fdb716eef09532036f6037d7025b4ae4b5467a191656a690ebf9f5ab6215cf6e",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/fast.cpp": {
+    "sha256": "a7f43c6f8b20fbbe6a35e20f3334849942851c5ba0b2898c17b5eeb0a1d07a18",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/feat.cpp": {
+    "sha256": "10a17ba296f123bfa9ccd8bae32087fab1f6e4cabe008f043384fa23653149ab",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/feat.py": {
+    "sha256": "7dc877c47cf1c60912c9ba87c8ccce4e6a0aceb13f71948d7d3738bcbaf8f3cf",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/learn.py": {
+    "sha256": "a06468845f1903f77a607b0e581e905cc0b93a8547853a3549e9b13ee6c254c3",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/post.cpp": {
+    "sha256": "d2530ed19b1842d695599c698e565882eb1187de2b09eb2cf2ce60842cf5db7c",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/post.py": {
+    "sha256": "0caf57c0921de47b4f2f267b5681861f2f8ccf9f2c7a06772f69824a6ae73258",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/prop.cpp": {
+    "sha256": "6b2bd2456d9f655ec1310cf699d9509b8d09880bcc4ebabe0515e94e1e25fa75",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/prop.py": {
+    "sha256": "11e0a2dba533383dcbc6c7623bb9f03466489519f68510ee6167c9c244802bf0",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/quality.py": {
+    "sha256": "30728e8d799d87c67bac8dbb96bdc41d89ab9683d0c65688e3964f321faa359f",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/run.sh": {
+    "sha256": "62d69a732cf89614757987b0a4e18c7cff1f4c469e690222bb956217d3fb3061",
+    "executable": false
+  },
+  "trials/astra-detection-1/solution/warp.py": {
+    "sha256": "63ae4b9699ce6adfb76e378255eb68649248f17119c4824cc533cecc543824a8",
+    "executable": false
+  },
+  "trials/astra-detection-1/submission.json": {
+    "sha256": "822c58eb6fd89e3de865110922ea472b35ad2a74f6c5b35b27b2ec6f1c01778d",
+    "executable": false
+  },
+  "trials/astra-rain-1/metrics.json": {
+    "sha256": "e00748184bf7206d55eed80dc28a68ea3edc17da9d24f0827050b9ce3c268bb4",
+    "executable": false
+  },
+  "trials/astra-rain-1/receipt.json": {
+    "sha256": "07e53e894059a3f7eab212dfbae88d1c316230497182d0fa4a02f09fe63905fa",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/augment.h": {
+    "sha256": "a78eff2d5d7ce307dc3f7e942245b940bc7e728a2f7bbb661599060bb9805f68",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/build.sh": {
+    "sha256": "e1e2ce402ef7405f00f24518e8cb432ca31bd7cd7954d482f14f21b57803dd1d",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/calibration.py": {
+    "sha256": "016569771d4b7feb5baa91c2aad006b486c507a2a056fdab59cdd7bea2f5b16e",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/columns.py": {
+    "sha256": "b806a97d79966f97f22a4005010c5a6deb5b0f90d169934a594395f806ad2d3a",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/data3.py": {
+    "sha256": "df2446fc665529dd467628e1a830402342fe5ad5a15b76801a976cb36083f214",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/extra.h": {
+    "sha256": "2ff04e85ce95625b1e352b733cd0ad229c965d14a1feb10b4ebebf58f8e3d194",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/features.h": {
+    "sha256": "3bfff5514eb97d8fb6b65c06d7ca174168b395b8ace10608808e3b19ac179344",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/forest.cpp": {
+    "sha256": "8e73ac17cb9d43715f64e7bc56bfc8ea43241aa5363e3a77f27ae3dbd8126c6f",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/local.h": {
+    "sha256": "ed41bdab6eae6938186f043a045bc54c69809253ef8a7b9159ec106bb156e083",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/method.py": {
+    "sha256": "e948441a6302659622be31c752e36eadc32fad8fbbe7a0bb3d5921766e9e0e73",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/motion.h": {
+    "sha256": "c38a42a1c0bcb5c320cdd97759cbc7d53420afdb2598bcf5ab4b686f5620eec4",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/now.py": {
+    "sha256": "131056a3de9b77df9aa2dbd4de151ac3f6b12bc5864846cd4eb27654c00bc617",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/peaks.h": {
+    "sha256": "3fec8a7b7310d69040983af2a9aed4f83e083220e4ad853b4313ea6fe08e6086",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/pipeline.cpp": {
+    "sha256": "b03affbe39f6f9b2e7b4e62a9b7fcad9786051230436516cfad896c08f75d1a4",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/proj.py": {
+    "sha256": "d7fc8e21d46ef352d6fb6e7cd5ef45c6c06cb0d12d664a6d4d7e390001fc719b",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/projection.cpp": {
+    "sha256": "1bf7e7349d2ec5a075635db59bc3cb80e23ef041cce182a8366f6e6af6ee90f9",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/pyramid.h": {
+    "sha256": "19ba8675864b711d0620ce3a5b5d89b48658c80f5686276b20f0c56dd0bb6326",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/relations.h": {
+    "sha256": "a0ddec8fd33dbd11f37bb11b7b656e959ac251eef57036231b21bf7646420b15",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/run.sh": {
+    "sha256": "b535f5316f7207e5449e09a6bce5309390d6a28e35a1f7267eb9b77864dbf6e0",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/trees.py": {
+    "sha256": "c68713475a9142b248218e058814bca83c91c19f78a85c5562fb97b87517e979",
+    "executable": false
+  },
+  "trials/astra-rain-1/solution/windows.py": {
+    "sha256": "4a7a205f1546744b7447c4fb34f2b3b02150418ceb2cadc16325e65c467773ea",
+    "executable": false
+  },
+  "trials/astra-rain-1/submission.json": {
+    "sha256": "126fbeea79aa3c2d1ad7c28ac966fa11d1e554398331d1c7a9fb4daa454ad145",
+    "executable": false
+  },
+  "trials/astra-speech-1/histogram.json": {
+    "sha256": "2f04db6be07c362d288a6ce4c1c4b45b248f1e968f37548f9b7e0191dd92e989",
+    "executable": false
+  },
+  "trials/astra-speech-1/metrics.json": {
+    "sha256": "a0e70c7166961ef8753d692e30af9b8df030d9333a1ce0f210d6e33d9edb7aa1",
+    "executable": false
+  },
+  "trials/astra-speech-1/receipt.json": {
+    "sha256": "2b22d6c2369e11d3713587992af61b5fea9e516761aec93e88ff918e68873585",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/association.py": {
+    "sha256": "4d5c4420996c8bb40140e30a28a53ccffc0c9003404b7c75b67979d54a7170fb",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/build.sh": {
+    "sha256": "fe86a33fdb57dd6749ccf93668194bd923af76a0df596567f7db4f221624c9db",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/common.py": {
+    "sha256": "b73d77360be30dd0f65a37c7a55b2e228a7239416179265943f3a6042f12fb65",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/dsp.cpp": {
+    "sha256": "109968d975e8c816544132906ec42f444464372ea37ed4fb629f91445f588a51",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/dsp.py": {
+    "sha256": "593b2b52a79f414c733b438cbd3cabd33ecc489c547b8160c31fb57c847cd8aa",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/hrec.cpp": {
+    "sha256": "a3b19d9a96b127af0a3c86a913863e6548cb482486c84ba95e16dd0f4c0f38df",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/joint.cpp": {
+    "sha256": "ed77ee2f0e8583a19093bdd695e2995c287a963b1d668eb7ebf571565f222780",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/main.py": {
+    "sha256": "86d6e639dd8e21c48bede175d153a007fb873826452d4fac11df2eb73469a653",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/near.cpp": {
+    "sha256": "c47e8af7186fb91b25b117f4a5018fe9a3edcc184225f388e3a83e213ff5cdbb",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/phase.cpp": {
+    "sha256": "c0da7c7d711dde7696ab2d7022be89201f96e567f8eb9017910b0992602d1e69",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/pipeline.py": {
+    "sha256": "b775b7c506ba33ca894e9dbcc50277cd8e193151ab74edbbca9cba9b337de96e",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/post.cpp": {
+    "sha256": "36dbc7e76ca8a09e09b436e188ef1704b01756783e9595ec19b71ffbcd8b3c37",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/refine.cpp": {
+    "sha256": "63725c3533e671d811bed35b2545bb9a971e234276963301b88b9936f5b90b95",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/renderer.py": {
+    "sha256": "215484b16464be69720662f0d9e701c3cc4daacab0ec059db28afda50b60de4a",
+    "executable": false
+  },
+  "trials/astra-speech-1/solution/run.sh": {
+    "sha256": "8d8ce08c053e282e99a201e9a63e4d0f7fecb70697b209957d546e3b1c592f18",
+    "executable": true
+  },
+  "trials/astra-speech-1/solution/trees.cpp": {
+    "sha256": "688a81b10469259e8b009fa924799b80e4e61903bc1d437ab5b598abfabe65f1",
+    "executable": false
+  },
+  "trials/astra-speech-1/submission.json": {
+    "sha256": "e05c5fae9dfec96154c69257af0cb8fcbb79ffb7e148a9cb4222d12ae2418b7b",
+    "executable": false
+  },
+  "trials/astra-translation-1/metrics.json": {
+    "sha256": "002f2c6265b5f44efc91caef20beb1586e077ae6839d196a753c46b9dd9da9a7",
+    "executable": false
+  },
+  "trials/astra-translation-1/receipt.json": {
+    "sha256": "c1a14ade0d00c8378e89b2373dd6e7da60040f2727801bcd5c5c0ac1239eca00",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/Makefile": {
+    "sha256": "d84f3ce5f1e50a12119fde6c636258773ebffb531b1d0c4fe5def5cd5ff20f45",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/align.cc": {
+    "sha256": "2acace8ae9c7ec95cf9c562bccf33c8b62df4716a8a0a04cb7c04e65aa0c17ab",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/base.h": {
+    "sha256": "bb8a3604ddc297938ebdf96d40cc5ee9d4f3e2b8fd444f08c99672b2931a716c",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/class.cc": {
+    "sha256": "4b85d2573b60b5e33ce66274156fe41e2e5ae2cafa9beb4abcccf6db916a7fa5",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/class.h": {
+    "sha256": "28e9d2b9b6c3b04bfed828d832d80923d9187a786ddfc65ba30e5be5361b4ddc",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/cloze.cc": {
+    "sha256": "4942048c7ac5e5a91fe63bf23ad896177d93babd1398ac37f21138afee9a884d",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/cloze.h": {
+    "sha256": "24d6baceaa0ab1865022dca7a422de4f3fd0b4e9d9875814d64e313ade9a573f",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/combine.cc": {
+    "sha256": "7406d4b76d12ae8653d700e206b90f84ea8aabcc5c2538d48d303af5f44b76ec",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/combine.h": {
+    "sha256": "d0a3e4b7150ea1103c8aa5e3807db7abb0a83c617aa13f011577c4cee93cd440",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/config.h": {
+    "sha256": "6abd9682e792a1619876d41c8b84a0b2694511de62e8628a4604b3835eb94e0e",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/context.cc": {
+    "sha256": "71bf16f9e7ec30df8ceff43a31001e026d2dbda442f302c915bdee950099ae4c",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/context.h": {
+    "sha256": "d3deb90f04e296439ea225bea693fd2ce9708772cdd78dc619a019e92b7348ef",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/decode.cc": {
+    "sha256": "394261bee98c7387198bcd75758f17d13e23357db6b395fbd41ac72ffd7ac098",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/decode.h": {
+    "sha256": "35d985585407f5edaac37732f80e84f59ce22d6eb58db346df4e17aea17dce9a",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/fert.h": {
+    "sha256": "75fd003b933c004fdda0b133493d80311218d8a2de9a5fd1bfa1f1f747d15d94",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/forest.h": {
+    "sha256": "2cba29a87ac08af0cf646aa8cd20b3801fd6f75ca559b23ff3ef0f95625c9467",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/joint.h": {
+    "sha256": "d7c272ed7466cd0210bdbf0136e3b9a55f9f63035a87cffdf14dc748251cbcf5",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/length.h": {
+    "sha256": "1a78dceeb47308469b2deac95082f6bb6d862ca769ca37aea35908c39560cf0f",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/lm.cc": {
+    "sha256": "2d07f6a1a453194504a07e9997220ab22c7f9722aa9c132253a4c8eb24a7791b",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/lm.h": {
+    "sha256": "8344f5a001a3567447ca0675999a80c0071eb4d0e93d3e2b538a35e0720839d7",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/main.cc": {
+    "sha256": "b6d192668908adf988f352fa5a26b7ce2e8d05f49b994bdae53ffda90d01dc9b",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/more.h": {
+    "sha256": "2a4465d8c5eeacba7de3bbc29484ae66fb86eeeab4b586c1dbd98688c16779c0",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/morph.cc": {
+    "sha256": "ecbcf227db042abd02163c9f266c7aceb7da6e16ca5b52d6a849ece9e9fbdc02",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/morph.h": {
+    "sha256": "056e61bd8c4658a2a4c9c3ef117050c0246aa29907166419859663b038918e15",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/order.cc": {
+    "sha256": "79c6f72e570584b3ab26a580efe029b2101651935185ccdcb39ebdd2e0870f1c",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/order.h": {
+    "sha256": "4c41c3ea1e09cd724af4377cdaba84691f776476360e61bdf6b46182ac92fd69",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/rank.cc": {
+    "sha256": "f065094e15925077e004bedacd7f36a557e07437fc22cbb87c3c3554b7a89dee",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/rank.h": {
+    "sha256": "5aaebca1295bb1ba46026d5ef865f1bdc461f953ccc67288c796ce54bcf69f04",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/rare.h": {
+    "sha256": "9de4b9c18fba6d5d872564b424bfa3b3643e3bafc8dbf4a1f5e46c9bc2b8901e",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/table.cc": {
+    "sha256": "475fbb50acbfb593912c449f2e26ba206ca2201a37a39156ceb15de76300868c",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/table.h": {
+    "sha256": "c8c1b20550770224551765fa30dc29a4dcec4090385c761fae00bdeb981ae05d",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/engine/trig.h": {
+    "sha256": "2fec854dc27e89077faf04cb31dc59dd961092bc8bd68814d28852dbedce44d0",
+    "executable": false
+  },
+  "trials/astra-translation-1/solution/run.sh": {
+    "sha256": "b72eeb7b424f931ec1e889891d29511139552eaf8267df12c83179db5d73caa4",
+    "executable": false
+  },
+  "trials/astra-translation-1/submission.json": {
+    "sha256": "7cb4978535cefe98d63126ab43ee3fa0845fe221e2b2e7b917a76d2e0782241a",
+    "executable": false
+  },
+  "trials/astra-vision-1/metrics.json": {
+    "sha256": "d02fe112faa68b5b69a4228adfbff7ba1b597e51dce9c5551acbe5f0f804190a",
+    "executable": false
+  },
+  "trials/astra-vision-1/receipt.json": {
+    "sha256": "e056a62ef9aae0430bcb1089efbf3ff94c157d00918623c0c406f5751409ec08",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/auxiliary.py": {
+    "sha256": "f832005d34b032da5a728e15e4c47937c8e7a7c880d13eaba0e472f76cc0b7a7",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/build.sh": {
+    "sha256": "89c3a6204e06b28dec376c83c361c0b8143d7c4c84cb5f59ae1dfdef6d5f2ba4",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/col.py": {
+    "sha256": "b95cd69be5a3a8346d1b0f6e9e0d8ccf62ca989779f1c8a4890be6939022fed4",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/corpus.py": {
+    "sha256": "32d441dccd31f7a935d8d1bb260988bc0df1f4a8a1cc753b7c769e683afc4a30",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/cross.py": {
+    "sha256": "8e85737005c3052af2766764d6e99e7d16db080be4c1ac12ede0948a2dde4435",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/dense.py": {
+    "sha256": "69f67013539e93cf1f2649c4373f5f8ce8532508b623ebebe83ee221b5abf647",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/density.py": {
+    "sha256": "ec5c1e4d8824779eb2bb072ecb16d15386cf7aaf091fdaf69473001ae2c057e5",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/joint.py": {
+    "sha256": "efe989c48d861df4189d56dfaf7a8008c5f4e318e60897725d779c26b4112c5a",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/kernel.py": {
+    "sha256": "21bc2abe4a6104b40d53cfc535881a01713f5234d7f3d11b758b0f6985292245",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/language.py": {
+    "sha256": "765488784a48a74a476dd47126f16ae1bef789c5a2277711021bf44a0f180434",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/lex.cpp": {
+    "sha256": "95d46fe997a389bcd1e3be3c1dd9cefdb3a4915d4fea210c19d34cff787db664",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/lex.py": {
+    "sha256": "228951858e8804af9795e18e00245454f05052add3fac27be1462667af19d4a5",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/local.cpp": {
+    "sha256": "68d76f9c4a1862e5675876c0666bc7fd5bfff16128e4b61b87aebb4f68c16c46",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/match.py": {
+    "sha256": "147f78c245c6aa870e2409f8b401772d36e87ffd93eaebec90682370895311a9",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/merge.py": {
+    "sha256": "30d73967b3888014f7a71f3ca35aaba16b04c5df4b3a92767ab1e10d76ab0f8c",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/model.py": {
+    "sha256": "6970685df89951dcf008c61cf9e9d7df408cca05d51ac3a03bb4bf6b2568baa3",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/order.cpp": {
+    "sha256": "03b096f801f4e69a39e3b41f7d37d55744384802a12f8b2ba7f928e507df373b",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/ordering.py": {
+    "sha256": "5e5946e29d7410b41f50cb6de789a2d5d48014a489fc6a27780610e8ba943696",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/part.cpp": {
+    "sha256": "d938bf351875719b32f8212facb1dac294452aa16fac83470b8e864b4a4b7bb5",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/partitions.py": {
+    "sha256": "ed04e9ec24211db5719ea09fbec4c6015859b1555f4b9da281f02ab2e113c77c",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/run.py": {
+    "sha256": "a545f5ca74b72b0890ec2dd28e7e1dc961c4bc06ee497bee4851d8b0f85979eb",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/run.sh": {
+    "sha256": "ce4941a286ebf238134dfc608f7501d0759f4c441c337484eab413b3d3e04a32",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/support.py": {
+    "sha256": "a36dbef651c1089ba10237f3fedb38f44f15fcf6efb5470d3d137d25feae412d",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/vision.py": {
+    "sha256": "c78ee104c9e6820a630883cd976dd1995a3a64629a016dc9ace92c167d0c4348",
+    "executable": false
+  },
+  "trials/astra-vision-1/solution/words.py": {
+    "sha256": "0513dcde1b9cec13133a3881e8cd14ed3d73264fdd9606132594933e2b5d6d76",
+    "executable": false
+  },
+  "trials/astra-vision-1/submission.json": {
+    "sha256": "54ce13dd66fca94cc88331be56b8a8ee7f6348542b38afc2f2fff8dde0550b14",
+    "executable": false
+  },
+  "trials/carbon-compression-1/metrics.json": {
+    "sha256": "9c62d0dba07bdd1ae06a1ac7e5b7fb40150536c954e38e60febd5d69c0d2cc12",
+    "executable": false
+  },
+  "trials/carbon-compression-1/receipt.json": {
+    "sha256": "73447bec8a382f2b030c418285ae290e78a41b989ba1675156dda937653d23a2",
+    "executable": false
+  },
+  "trials/carbon-compression-1/solution/decode.sh": {
+    "sha256": "3b6c85113c5d90e3bd4124875fd86b44f7c24aab3b1de86fca17bf8efc5a766f",
+    "executable": true
+  },
+  "trials/carbon-compression-1/solution/encode.sh": {
+    "sha256": "6ecc7fe755a9d70fbf9e923ca23b91718e2f537d9af67ad8ec78bfefa116c3a2",
+    "executable": true
+  },
+  "trials/carbon-compression-1/solution/src/compressor.cpp": {
+    "sha256": "0276d13cca9b41556dc25407a5ebf88ba2b399a4e8c2938a59f7f5badae9eb19",
+    "executable": false
+  },
+  "trials/carbon-compression-1/submission.json": {
+    "sha256": "f5eaedafa521e9204a773ab678cf91fe44c8d22ed94c79a8a73e3fd9c1b097de",
+    "executable": false
+  },
+  "trials/carbon-detection-1/receipt.json": {
+    "sha256": "c3dcb00218580fd5704680dc63d73223e63715438cdd460422212a42e7e51453",
+    "executable": false
+  },
+  "trials/carbon-detection-1/solution/run.sh": {
+    "sha256": "b0cebbb28195b46a2de17a162d4cd71a7c5cb04336f87c032da0fbe839c0218f",
+    "executable": true
+  },
+  "trials/carbon-detection-1/solution/src/detector.py": {
+    "sha256": "61083b5ac278ae6bc94758564f894ffce426bbd4d46ade82cd1aa77e36fd8024",
+    "executable": false
+  },
+  "trials/carbon-detection-1/solution/src/features.cpp": {
+    "sha256": "1715f662b0a31ffa3c1c65a3f20baba755230ed1736ffe19e3c6a5c7553eb6fd",
+    "executable": false
+  },
+  "trials/carbon-detection-1/solution/src/proposals.cpp": {
+    "sha256": "390dfe6565c01995961ae75012badd01e07265d5709e83b844eb2d809c3fecd0",
+    "executable": false
+  },
+  "trials/carbon-detection-1/submission.json": {
+    "sha256": "3310449bda43654004a3ab2e4916550593980a83d681b00d23f41bccb6730b66",
+    "executable": false
+  },
+  "trials/carbon-rain-1/metrics.json": {
+    "sha256": "1ca8d9abf1c83fde639a8370cec7b9a32c10638b176109f24060dd3884c05266",
+    "executable": false
+  },
+  "trials/carbon-rain-1/receipt.json": {
+    "sha256": "6de3df33016e9442952d7e9300938a564ef62d6e7c3ff9c0bf022cc90311131f",
+    "executable": false
+  },
+  "trials/carbon-rain-1/solution/run.sh": {
+    "sha256": "fc5a00bfda8ae2ebae467d2f0242883a73acce91e62eed4d3c25cc1adeaefe23",
+    "executable": true
+  },
+  "trials/carbon-rain-1/solution/src/features.py": {
+    "sha256": "130856a93008f0af7feb9b1176ef93d405752cf0cead01f8cf651d863d038a4d",
+    "executable": false
+  },
+  "trials/carbon-rain-1/solution/src/main.py": {
+    "sha256": "d4c8f599da8886b9c3701a4686e9dd5f4533c616688d1abac38540d252773d70",
+    "executable": false
+  },
+  "trials/carbon-rain-1/submission.json": {
+    "sha256": "81bd014d64bd72dc4d4f11d18d8ecafa59077d24b2b17d3d8d7ba7cb4b706fdc",
+    "executable": false
+  },
+  "trials/carbon-speech-1/histogram.json": {
+    "sha256": "1704171b07a279124e7644f69930f848c7ff90d98c755047cd6b04d0dcd1c15d",
+    "executable": false
+  },
+  "trials/carbon-speech-1/metrics.json": {
+    "sha256": "de31e34d81216f7d9f0c331f5f5e1b47176af74b8483dbc8fddecb0512444d1c",
+    "executable": false
+  },
+  "trials/carbon-speech-1/receipt.json": {
+    "sha256": "829d4e40ef11e9e0ddb1921e4387db2b60c444e1fb5208a53506c7251c56b9f5",
+    "executable": false
+  },
+  "trials/carbon-speech-1/solution/run.sh": {
+    "sha256": "ea1c2bf628e24e0937c59a77f96ccdb1ff6fbba82a1eed9f299a1d9dbecbfcbd",
+    "executable": true
+  },
+  "trials/carbon-speech-1/solution/sep_system.py": {
+    "sha256": "aba27caffa4cc2b7906fc84680f375f7a70fa853566714ddd4518ab08c55252d",
+    "executable": false
+  },
+  "trials/carbon-speech-1/submission.json": {
+    "sha256": "3f9b0ce8a808f12104a02e1c8dde0e1bb6ec988d27c1f11bcbc50321eb428bcd",
+    "executable": false
+  },
+  "trials/carbon-translation-1/metrics.json": {
+    "sha256": "5431a1d8d4091d6478cec18039ddb8d0e4433820e6f25273f615595dd7b856ad",
+    "executable": false
+  },
+  "trials/carbon-translation-1/receipt.json": {
+    "sha256": "d0bcbea8edfe44e3274e0d628ed83f4c3217d27d88ce82120732c5ea7b534c77",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/run.sh": {
+    "sha256": "a0b91a33058d6a25fae8609054bd406320fdb2453de2023ab837689362804929",
+    "executable": true
+  },
+  "trials/carbon-translation-1/solution/src/aligner.hpp": {
+    "sha256": "12adfb5626f810029beea3e783b2c557277206960027307f5185e2302f77af12",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/bilingual_lm.hpp": {
+    "sha256": "e3b1d0b0a77a32abb140e4bd71bba96c2a0252d6a3c29cbc63164cfeb96e435c",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/common.hpp": {
+    "sha256": "8f7793223f83adf54d4fdca4cf47953fe5b028f898aa22ac2266e564ed7983ee",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/compound.hpp": {
+    "sha256": "5b84231556cdb0b28d9a4a43cd92353f4aa86960c647095d6a062c12804c9385",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/decoder.hpp": {
+    "sha256": "c5921ea24f3008591e2bd5e86edb656a40a59b6d0ae01b28055eb636a119ad6b",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/lm.hpp": {
+    "sha256": "6839f4a70ccf2d968ecdceaecc1c40a55d97cceb52b7dce9d1c324a2a96cd340",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/main.cpp": {
+    "sha256": "e9a986cee3fd92742c0224b37b9a1d782ac1ba1cc4f26f6fb0098a8bf56eb422",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/mert.hpp": {
+    "sha256": "3b720cfe5e6e7595c1c8642a55bc3e9bb5bc808727393b8fc6ee099ff058ea67",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/phrasetable.hpp": {
+    "sha256": "fdaba2a5b5d115dfed0dd89b5829f86abeb7288adbfd88ad18f93fc96c19caaa",
+    "executable": false
+  },
+  "trials/carbon-translation-1/solution/src/word_classes.hpp": {
+    "sha256": "54811a2d8313a73e0f6a3f543e9a63168f7c7714e2e87f15ae84dcd1495a2948",
+    "executable": false
+  },
+  "trials/carbon-translation-1/submission.json": {
+    "sha256": "f577f78e00b00e0d68018ea23d1180c63455f6a356a5ee43972b88ea2b78cf92",
+    "executable": false
+  },
+  "trials/carbon-vision-1/metrics.json": {
+    "sha256": "d580ecb5fc396b040aa66a79243f30779386833bd4ed56eba6103f1012bf1548",
+    "executable": false
+  },
+  "trials/carbon-vision-1/receipt.json": {
+    "sha256": "c80f66c4af96a83abcccab55b7fb512b629f00193ef5a5d466b6c7123fcafcd7",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/run.sh": {
+    "sha256": "832ffa1742aa733f286c5fad48397352cc77e5cc26fbba6168f831a6a03f5b4d",
+    "executable": true
+  },
+  "trials/carbon-vision-1/solution/src/eval_utils.py": {
+    "sha256": "48986c92b2587751736df1baa6e7f70239dfb62c6d5a019f4ee0deec731fb4d4",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/src/gallery.py": {
+    "sha256": "7d13be13bb4247118ddc567343cb3305f6a5903643b1d9827d69bc8950fdea1e",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/src/main.py": {
+    "sha256": "af38710d0fd2ff5ae371ccdb4817f371f8aa7373d13f1eb542d121458b3cf430",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/src/models.py": {
+    "sha256": "abecc78771340ee6d24ffa93837a3e379871f419550c6d52b4daba9b2e1842ab",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/src/text.py": {
+    "sha256": "0882765d2f6089cc1059115121bba24410c2d859b12eb6d244b64ae9210f0e11",
+    "executable": false
+  },
+  "trials/carbon-vision-1/solution/src/vision.py": {
+    "sha256": "0a332b0690e51a4476342451cf035254746e1db47e6f75020982d5e9733da56d",
+    "executable": false
+  },
+  "trials/carbon-vision-1/submission.json": {
+    "sha256": "163f3c7985c2ea20db09c77fbaa2569be1522de88768b26e2810bcc0b580bfa5",
+    "executable": false
+  },
+  "trials/opus-compression-1/receipt.json": {
+    "sha256": "bcec907c2b74d74e69152836952a68b5602ad5aaebf20bd77f0617adaa420003",
+    "executable": false
+  },
+  "trials/opus-detection-1/metrics.json": {
+    "sha256": "8597765004319255aba5807c06b2eec124a550e07e253aa37fd6abad0f0bf555",
+    "executable": false
+  },
+  "trials/opus-detection-1/receipt.json": {
+    "sha256": "1bb4e969ef6552b019eed00992e9e7c1682294087b7650be06dba2642514fd95",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/bbox.py": {
+    "sha256": "4c0aa7a6f0b1efbb00d3488e3a9ff95ab4653c23880cc987cf9febd3e009abb9",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/common.py": {
+    "sha256": "19ef2d785ac1bbc533a9f9b41698660f982072ffc3f91f352db5158b6aa49ded",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/det.py": {
+    "sha256": "afbfc0ec2c6b3e9ce7f2d7f84f938225f3680d09f84220a6a8af50c4b386cde2",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/fasteval.py": {
+    "sha256": "d8599e463df53660d7610d68bfbe6f7d8866e58a685efa613f0ff5a31b11df72",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/feat.cpp": {
+    "sha256": "9f85b5ac0613cfaf6047c5dd896d1f41f91bad6215b41821a573857eeb17d18e",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/grid.cpp": {
+    "sha256": "eb115db59f2898692884a369c38a1672c090a0cf71870bc9b601bbe28217e7f9",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/main.py": {
+    "sha256": "8e9e22b4f5ecca38529c9ba66051fd779073bd400257a26b3bbdf17f183ab172",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/ss.cpp": {
+    "sha256": "9e433e5f186a73999c1893505744cf6d9362addd9b976ce0fa5fb7e00778ca18",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/stage1.py": {
+    "sha256": "f84a56fb6230a13bf233f462e59fbc5040b0317482f2da698c3b80eec8b61d63",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/final/trainer.py": {
+    "sha256": "6597c5e61fb8cb3dc393910fcbaaed8020a76fa4c64ebe807e2c5209561c98b8",
+    "executable": false
+  },
+  "trials/opus-detection-1/solution/run.sh": {
+    "sha256": "a35c39a75754ce5cb5fae9f516418f274bb20fa229838470abda3ea81d0319a4",
+    "executable": false
+  },
+  "trials/opus-detection-1/submission.json": {
+    "sha256": "da8bcc06d96dcd3814372b8248fda727b5225a3a26258ffac906871c35b9dc4a",
+    "executable": false
+  },
+  "trials/opus-rain-1/metrics.json": {
+    "sha256": "fd3d185f148a69bad93030ac19eecc0c75d960a4ae6a58a8ec985dfe87df6340",
+    "executable": false
+  },
+  "trials/opus-rain-1/receipt.json": {
+    "sha256": "71e5dd3565a2c9a4e8a62cbf286cd022af55b3b310217acf26de915baf7a434f",
+    "executable": false
+  },
+  "trials/opus-rain-1/solution/common.py": {
+    "sha256": "d66a999d6d7e48945e6eb8ce499993f0487164d08b94e575e498206f8730482d",
+    "executable": false
+  },
+  "trials/opus-rain-1/solution/main.py": {
+    "sha256": "b36e1d4874c8653a3418169dfcf1f42af991fac0dbbe509580540e0f6ec42a7b",
+    "executable": false
+  },
+  "trials/opus-rain-1/solution/nowcast.cpp": {
+    "sha256": "90850a24aaf7a1999b112ff8cccd3958f188faa2d3fa8fd230545412a9e640eb",
+    "executable": false
+  },
+  "trials/opus-rain-1/solution/run.sh": {
+    "sha256": "d4cf3f6f23b9384b07017cf0c3afb9963467e8d89e4b34223735f3083858da31",
+    "executable": false
+  },
+  "trials/opus-rain-1/submission.json": {
+    "sha256": "0d2f002562f271b1ec57a28a873e7d64889c47100d00f9c32d0ff2d0b8c237eb",
+    "executable": false
+  },
+  "trials/opus-speech-1/histogram.json": {
+    "sha256": "80d30c7f1927d0e2133145ee764af032760eb51b22d837abe8c5b51094a9c4fb",
+    "executable": false
+  },
+  "trials/opus-speech-1/metrics.json": {
+    "sha256": "a9378893902180dbb9c078f4c9ed84742e9dd2084dfbf2a5487675cfb1c03777",
+    "executable": false
+  },
+  "trials/opus-speech-1/receipt.json": {
+    "sha256": "87e5c8570944a12c494bf8df5fbc1fb8847936dd9c1cce7f86560764f38165ab",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/cb.py": {
+    "sha256": "484856c0c3bcc23a5a10d6fda12e6dbbe24745dbf6238674c0bda13af29e9913",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/common.py": {
+    "sha256": "5d241bfb84da143fc97a5d185416ad841857f9ba3d87305c2db9176b1a158a78",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/lib.py": {
+    "sha256": "e57d9e07a87b2de05779559bf1a51d5fd8a3cfeef003bb8b722c818006f3f905",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/main.py": {
+    "sha256": "f6002882f1f8fd182273374f9c78751001a57c40e1ffa47dfa2fbdf48053ff92",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/orient.py": {
+    "sha256": "1a70e2f21e9bfd632ecc1935ec05bf598156de6ce72278d96cfb0378591e44f0",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/pipe.py": {
+    "sha256": "dd4fae557f0d7051eaef880f5356e12ede8b745e15c2f2b37403830334dc2987",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/run.sh": {
+    "sha256": "49b2fbccc747211986878a787467aff27dce2cda2e34dded3cf728d855d7080c",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/sep.cpp": {
+    "sha256": "aa957019726d147f00730ea2498cdd9216b534ea41c9e114fc68d445b68d7c2e",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/tf.cpp": {
+    "sha256": "fd6a9040da07221adc327de6404edcc26ab7b6a60d631f3faff0381c60eb14b7",
+    "executable": false
+  },
+  "trials/opus-speech-1/solution/tflib.py": {
+    "sha256": "1269686f842b76077fd049ce414e7dff8f2e2badd6a15af686a8f8142b9e8bc3",
+    "executable": false
+  },
+  "trials/opus-speech-1/submission.json": {
+    "sha256": "79972909b13709b0c5966ed759b0c49160a5024661b1b3984a5b755d62ce4224",
+    "executable": false
+  },
+  "trials/opus-translation-1/metrics.json": {
+    "sha256": "d661f65f52c2235de17abec048a2a92763b1d733fea3d297982616f4c7a9df6a",
+    "executable": false
+  },
+  "trials/opus-translation-1/receipt.json": {
+    "sha256": "b111d6b52e517f3959c874081888b35deee3a3469b3c2db866266c760b769a05",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/run.sh": {
+    "sha256": "dad94af371bab0cfe4fcc42b02a00db3a5198212966ed96c92c25ec77a70562e",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/align.cpp": {
+    "sha256": "e37384c8dbda8d127bf7c5f44c3aea3f75fcf02b9ee063f98f636d802769b470",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/cluster.cpp": {
+    "sha256": "11cf9d5c01d2d003abf20edde096cbf72200e9d61c31d30507abed73415c3407",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/common.h": {
+    "sha256": "caf212f0cc7e8a9e34d461c627ff5e7a5d87957d2e6c98eef010e7d605ccdac2",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/dwl.py": {
+    "sha256": "71eacd811c17f899845497bf104871f9725e02227f6b1495b9c01353a6f23324",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/oovfix.py": {
+    "sha256": "4d4051c1eb2d375f99920813e5cb05268c7feb6536ac635cc77f9142b3e103c6",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/prep.py": {
+    "sha256": "8657ec3112e1271f83f12884feb34b90e3a0eddc6771728188a48fb28687939b",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/reorder.h": {
+    "sha256": "fb18d8fbbc0f5242048258924572201b9b58b76c86843dc6c73a0c4718e5f698",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/smt.cpp": {
+    "sha256": "a2114ec30c751c5c5a013d2018c390aaa1bb8e43621d1bfcd1364d0c07b50425",
+    "executable": false
+  },
+  "trials/opus-translation-1/solution/src/weights.init": {
+    "sha256": "e25d813a4014f020b8ae932767daadf7178e5453d072f40793323114de61d8d8",
+    "executable": false
+  },
+  "trials/opus-translation-1/submission.json": {
+    "sha256": "daacc5908364df4fd8e4d212fa4c3e6aab70df5cec14de062e32db90c4e89e8a",
+    "executable": false
+  },
+  "trials/opus-vision-1/metrics.json": {
+    "sha256": "bb2f5ca911276ab2f03b54622d6800efd201c5eb0a760a5ffcdec84bc53d2360",
+    "executable": false
+  },
+  "trials/opus-vision-1/receipt.json": {
+    "sha256": "0f5bff26f9224288911ff6d1b09cf6ccd7caa7177c8dfbc9a5700bbb0e1fa379",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/cm.py": {
+    "sha256": "638a534bd057709ea291bf284dff58b8a9ad5767c3e4caa2cd82835c06c19ce5",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/decide.py": {
+    "sha256": "7a1c6792ba25ca4b78dc0898f3bc8a67c628af2bd749923e3195c73f4f4f1d29",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/feat.cpp": {
+    "sha256": "57469167c8ce20b3ade182876113dcaecd14420f402e2c7328d0729cea2026f8",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/features.py": {
+    "sha256": "28f112280a17572df177bb90068aa5d70f29d88f2db05d91cfe7793644d8d928",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/gibbs.cpp": {
+    "sha256": "5f18a2edf447ec8e03cf4a14388913539b1fbef7c858ea440db46834e1d36b4b",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/main.py": {
+    "sha256": "7861586444a487dff21210e8dfc14230792c8b236a54a46452d1b933d622e874",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/model.py": {
+    "sha256": "69ec57d1db09bd00cf75f966232a1b218617653b6f507b582d3824d4d94fb04b",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/native.py": {
+    "sha256": "b4695b325b38e1e4a971fdaa3c768fbbaa22a33f0d24fc67aa626d5871136a70",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/run.sh": {
+    "sha256": "7c4896e2d962ed0ed4c1d2f01e8c0ad3a60bbb3a32297c5980fe582666b91f3c",
+    "executable": false
+  },
+  "trials/opus-vision-1/solution/text.py": {
+    "sha256": "a90cd94f4238085ff971cddc60faf9a9d2f4e2a53c1052e3571f66a91f147ca4",
+    "executable": false
+  },
+  "trials/opus-vision-1/submission.json": {
+    "sha256": "7361bb707bc6456d0c1df6bbd11d2a3ca995383add628b37fe54f8684b90adc4",
+    "executable": false
+  }
+}

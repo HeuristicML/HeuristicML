@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If this software supports your research, cite the repository and report the suite version, protocols and settings you used."
+type: software
+title: "HeuristicML: Replaying the History of Machine Learning with AI Agents"
+authors:
+  - name: "HeuristicML Contributors"
+version: "0.1.0-preview.1"
+repository-code: "https://github.com/HeuristicML/HeuristicML"
+url: "https://heuristicml.org/"
+license: Apache-2.0
+keywords:
+  - algorithm design
+  - machine learning
+  - coding agents
+  - benchmarks

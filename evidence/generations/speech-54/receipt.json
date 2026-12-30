@@ -1,0 +1,97 @@
+{
+  "effort": "xhigh",
+  "eligibility": "excluded",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.4-2026-03-05",
+  "name": "speech-54",
+  "parent": null,
+  "prompt_sha256": "a7ec9ec607d285599a5f695720bc8a19d084be21563da420ef7497de1cef2beb",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "6fc3a7da86ee215e4c002665fd4da5faf5cdca6fb5225064f4207d41d2616bad",
+    "metrics": {
+      "different_recorded_sex": {
+        "n": 1514,
+        "si_sdri": 0.619131944297096
+      },
+      "improved_mixtures": 2300,
+      "input_si_sdr": 0.0005143136309089789,
+      "median_si_sdri": 0.3468013092517752,
+      "metric": "SI-SDRi (dB)",
+      "n": 3000,
+      "output_si_sdr": 0.4267017741314042,
+      "same_recorded_sex": {
+        "n": 1486,
+        "si_sdri": 0.22960741442508908
+      },
+      "score": 0.42618746050049533
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "1a7e423579439e06d4bba67eba5aefafe68aa29589bc0553afe412be6f87da77",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 6771,
+    "source_sha256": {
+      "main.py": "5eb08291cc1131519282803ea758ed80bc2254b40296c023f8fb311f560e6bca",
+      "run.sh": "d140f07c4a6fcdbba057a12ce69d277b4fbaaa4ab6a3021c08baf19e2fb72d43"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 131.865504,
+        "cpus": 4,
+        "elapsed_s": 133.973,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 36.77343,
+        "cpus": 4,
+        "elapsed_s": 39.616,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "speech"
+  },
+  "review": "Excluded. Discarded KL-NMF on turn 13 used diagonally rescaled gradient updates.",
+  "task": "speech",
+  "turn_cap": 34,
+  "turn_submitted": 29,
+  "usage": {
+    "api_seconds": 823.47,
+    "charge": 1.578113,
+    "dev_cpu_missing": 1,
+    "dev_shell": 28,
+    "dev_shell_cpu_seconds": 5443.47,
+    "dev_shell_failed": 3,
+    "dev_shell_seconds": 5902.76,
+    "dev_timeouts": 1,
+    "incomplete": 0,
+    "input_tokens": 1487348,
+    "output_tokens": 66289,
+    "reasoning_tokens": 22354,
+    "requests": 29,
+    "reserve": 0
+  },
+  "usd_cap": 30.0,
+  "version": "54"
+}

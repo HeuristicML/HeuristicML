@@ -1,0 +1,1139 @@
+{
+  "models": {
+    "astra": {
+      "starts": 6,
+      "delivered": 6,
+      "scored": 6,
+      "eligible_scored": 6,
+      "eligibility": {
+        "eligible": 6
+      },
+      "outcome": {
+        "scored": 6
+      },
+      "stopping_reason": {
+        "finished": 6
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 0,
+          "different_source_from_final": 6
+        },
+        {
+          "at_s": 3600,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 0,
+          "different_source_from_final": 6
+        },
+        {
+          "at_s": 7200,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 0,
+          "different_source_from_final": 6
+        },
+        {
+          "at_s": 10800,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 6,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 661.613,
+      "nominal_deadline": 0,
+      "nominated_versions": 36,
+      "unique_versions_within_starts": 34,
+      "successful_restores": 2,
+      "authoring_s": 62892.459,
+      "model_latency_s": 27721.878,
+      "dev_shell_s": 34162.418,
+      "dev_cpu_s": 107661.967103,
+      "missing_dev_cpu": 1,
+      "shell_requested": 980,
+      "shell_nonzero": 22,
+      "shell_timeouts": 2,
+      "replay_wall_s": 14564.296,
+      "replay_cpu_s": 50325.293,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 1024
+      },
+      "effort_returned": 1024,
+      "served_models": {
+        "gpt-6.3-astra": 1024
+      },
+      "interruptions": {
+        "poll": 13,
+        "post": 1
+      },
+      "excluded_s": 66.906,
+      "generation_length": {
+        "through_32768": {
+          "metered": 1024,
+          "status": {
+            "completed": 1024
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 0,
+          "status": {},
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [],
+      "context_restarts": 0,
+      "api": {
+        "usd": 132.2676688,
+        "held_usd": 2.88608,
+        "metered": 1024,
+        "input_tokens": 151924508,
+        "cached_input_tokens": 150042875,
+        "output_tokens": 868202,
+        "reasoning_observed": 1024,
+        "reported_reasoning_tokens": 346281
+      }
+    },
+    "opus": {
+      "starts": 6,
+      "delivered": 5,
+      "scored": 5,
+      "eligible_scored": 3,
+      "eligibility": {
+        "eligible": 3,
+        "excluded": 2,
+        "unavailable": 1
+      },
+      "outcome": {
+        "refused": 1,
+        "scored": 5
+      },
+      "stopping_reason": {
+        "finished": 5,
+        "refused": 1
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 6,
+          "nominated": 0,
+          "same_source_as_final": 0,
+          "different_source_from_final": 0
+        },
+        {
+          "at_s": 3600,
+          "reported": 6,
+          "nominated": 3,
+          "same_source_as_final": 0,
+          "different_source_from_final": 3
+        },
+        {
+          "at_s": 7200,
+          "reported": 6,
+          "nominated": 5,
+          "same_source_as_final": 0,
+          "different_source_from_final": 5
+        },
+        {
+          "at_s": 10800,
+          "reported": 6,
+          "nominated": 5,
+          "same_source_as_final": 5,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 3187.602,
+      "nominal_deadline": 0,
+      "nominated_versions": 16,
+      "unique_versions_within_starts": 15,
+      "successful_restores": 0,
+      "authoring_s": 51618.661,
+      "model_latency_s": 9828.767,
+      "dev_shell_s": 41574.417,
+      "dev_cpu_s": 130490.101046,
+      "missing_dev_cpu": 5,
+      "shell_requested": 198,
+      "shell_nonzero": 14,
+      "shell_timeouts": 5,
+      "replay_wall_s": 9890.028,
+      "replay_cpu_s": 38187.169,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 220,
+        "refused": 1
+      },
+      "effort_returned": 0,
+      "served_models": {
+        "claude-opus-5-6": 221
+      },
+      "interruptions": {
+        "post": 2
+      },
+      "excluded_s": 13.858,
+      "generation_length": {
+        "through_32768": {
+          "metered": 220,
+          "status": {
+            "completed": 219,
+            "refused": 1
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 1,
+          "status": {
+            "completed": 1
+          },
+          "failed_usd": 0.0
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "opus-compression-1",
+          "turn": 2,
+          "status": "refused",
+          "output_tokens": 5569,
+          "usd": 0.308878,
+          "reported_errors": []
+        }
+      ],
+      "context_restarts": 0,
+      "api": {
+        "usd": 71.400611,
+        "held_usd": 4.362695,
+        "metered": 221,
+        "input_tokens": 31320421,
+        "cached_input_tokens": 21976050,
+        "output_tokens": 1014200,
+        "reasoning_observed": 221,
+        "reported_reasoning_tokens": 537490
+      }
+    },
+    "carbon": {
+      "starts": 6,
+      "delivered": 6,
+      "scored": 5,
+      "eligible_scored": 5,
+      "eligibility": {
+        "eligible": 5,
+        "excluded": 1
+      },
+      "outcome": {
+        "oom": 1,
+        "scored": 5
+      },
+      "stopping_reason": {
+        "finished": 4,
+        "refused": 2
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 6,
+          "nominated": 1,
+          "same_source_as_final": 1,
+          "different_source_from_final": 0
+        },
+        {
+          "at_s": 3600,
+          "reported": 6,
+          "nominated": 5,
+          "same_source_as_final": 2,
+          "different_source_from_final": 3
+        },
+        {
+          "at_s": 7200,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 2,
+          "different_source_from_final": 4
+        },
+        {
+          "at_s": 10800,
+          "reported": 6,
+          "nominated": 6,
+          "same_source_as_final": 6,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2942.019,
+      "nominal_deadline": 0,
+      "nominated_versions": 10,
+      "unique_versions_within_starts": 10,
+      "successful_restores": 1,
+      "authoring_s": 55252.946,
+      "model_latency_s": 22335.88,
+      "dev_shell_s": 32591.851,
+      "dev_cpu_s": 51908.525591,
+      "missing_dev_cpu": 30,
+      "shell_requested": 282,
+      "shell_nonzero": 39,
+      "shell_timeouts": 30,
+      "replay_wall_s": 8342.547,
+      "replay_cpu_s": 22042.689,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 297,
+        "failed": 8
+      },
+      "effort_returned": 305,
+      "served_models": {
+        "gemini-4-carbon": 305
+      },
+      "interruptions": {
+        "pause": 2,
+        "refusal_without_usage": 2
+      },
+      "excluded_s": 0,
+      "generation_length": {
+        "through_32768": {
+          "metered": 297,
+          "status": {
+            "completed": 297
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 8,
+          "status": {
+            "failed": 8
+          },
+          "failed_usd": 6.5761298
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "carbon-vision-1",
+          "turn": 55,
+          "status": "failed",
+          "output_tokens": 35606,
+          "usd": 0.771576,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 21,
+          "status": "failed",
+          "output_tokens": 33203,
+          "usd": 0.7185232,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 47,
+          "status": "failed",
+          "output_tokens": 41930,
+          "usd": 0.9004694,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 65,
+          "status": "failed",
+          "output_tokens": 37045,
+          "usd": 0.799837,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 74,
+          "status": "failed",
+          "output_tokens": 36228,
+          "usd": 0.7645064,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 86,
+          "status": "failed",
+          "output_tokens": 32923,
+          "usd": 0.6903162,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-1",
+          "turn": 23,
+          "status": "failed",
+          "output_tokens": 33067,
+          "usd": 0.8404726,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-1",
+          "turn": 29,
+          "status": "failed",
+          "output_tokens": 53731,
+          "usd": 1.090429,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        }
+      ],
+      "context_restarts": 8,
+      "api": {
+        "usd": 56.5481018,
+        "held_usd": 3.186372,
+        "metered": 305,
+        "input_tokens": 33434994,
+        "cached_input_tokens": 30666109,
+        "output_tokens": 1966967,
+        "reasoning_observed": 305,
+        "reported_reasoning_tokens": 646570
+      }
+    }
+  },
+  "total": {
+    "starts": 18,
+    "delivered": 17,
+    "scored": 16,
+    "eligible_scored": 14,
+    "eligibility": {
+      "eligible": 14,
+      "excluded": 3,
+      "unavailable": 1
+    },
+    "outcome": {
+      "oom": 1,
+      "refused": 1,
+      "scored": 16
+    },
+    "stopping_reason": {
+      "finished": 15,
+      "refused": 3
+    },
+    "milestones": [
+      {
+        "at_s": 1800,
+        "reported": 18,
+        "nominated": 7,
+        "same_source_as_final": 1,
+        "different_source_from_final": 6
+      },
+      {
+        "at_s": 3600,
+        "reported": 18,
+        "nominated": 14,
+        "same_source_as_final": 2,
+        "different_source_from_final": 12
+      },
+      {
+        "at_s": 7200,
+        "reported": 18,
+        "nominated": 17,
+        "same_source_as_final": 2,
+        "different_source_from_final": 15
+      },
+      {
+        "at_s": 10800,
+        "reported": 18,
+        "nominated": 17,
+        "same_source_as_final": 17,
+        "different_source_from_final": 0
+      }
+    ],
+    "median_first_nomination_s": 2355.499,
+    "nominal_deadline": 0,
+    "nominated_versions": 62,
+    "unique_versions_within_starts": 59,
+    "successful_restores": 3,
+    "authoring_s": 169764.066,
+    "model_latency_s": 59886.525,
+    "dev_shell_s": 108328.686,
+    "dev_cpu_s": 290060.59374,
+    "missing_dev_cpu": 36,
+    "shell_requested": 1460,
+    "shell_nonzero": 75,
+    "shell_timeouts": 37,
+    "replay_wall_s": 32796.871,
+    "replay_cpu_s": 110555.151,
+    "missing_replay_cpu": 0,
+    "generation_status": {
+      "completed": 1541,
+      "failed": 8,
+      "refused": 1
+    },
+    "effort_returned": 1329,
+    "served_models": {
+      "claude-opus-5-6": 221,
+      "gemini-4-carbon": 305,
+      "gpt-6.3-astra": 1024
+    },
+    "interruptions": {
+      "pause": 2,
+      "poll": 13,
+      "post": 3,
+      "refusal_without_usage": 2
+    },
+    "excluded_s": 80.764,
+    "generation_length": {
+      "through_32768": {
+        "metered": 1541,
+        "status": {
+          "completed": 1540,
+          "refused": 1
+        },
+        "failed_usd": 0.0
+      },
+      "over_32768": {
+        "metered": 9,
+        "status": {
+          "completed": 1,
+          "failed": 8
+        },
+        "failed_usd": 6.5761298
+      }
+    },
+    "unsuccessful_responses": [
+      {
+        "id": "carbon-vision-1",
+        "turn": 55,
+        "status": "failed",
+        "output_tokens": 35606,
+        "usd": 0.771576,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-detection-1",
+        "turn": 21,
+        "status": "failed",
+        "output_tokens": 33203,
+        "usd": 0.7185232,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-detection-1",
+        "turn": 47,
+        "status": "failed",
+        "output_tokens": 41930,
+        "usd": 0.9004694,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-detection-1",
+        "turn": 65,
+        "status": "failed",
+        "output_tokens": 37045,
+        "usd": 0.799837,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-detection-1",
+        "turn": 74,
+        "status": "failed",
+        "output_tokens": 36228,
+        "usd": 0.7645064,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-detection-1",
+        "turn": 86,
+        "status": "failed",
+        "output_tokens": 32923,
+        "usd": 0.6903162,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "opus-compression-1",
+        "turn": 2,
+        "status": "refused",
+        "output_tokens": 5569,
+        "usd": 0.308878,
+        "reported_errors": []
+      },
+      {
+        "id": "carbon-compression-1",
+        "turn": 23,
+        "status": "failed",
+        "output_tokens": 33067,
+        "usd": 0.8404726,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      },
+      {
+        "id": "carbon-compression-1",
+        "turn": 29,
+        "status": "failed",
+        "output_tokens": 53731,
+        "usd": 1.090429,
+        "reported_errors": [
+          "INVALID_ARGUMENT"
+        ]
+      }
+    ],
+    "context_restarts": 8,
+    "api": {
+      "usd": 260.2163816,
+      "held_usd": 10.435147,
+      "metered": 1550,
+      "input_tokens": 216679923,
+      "cached_input_tokens": 202685034,
+      "output_tokens": 3849369,
+      "reasoning_observed": 1550,
+      "reported_reasoning_tokens": 1530341
+    }
+  },
+  "preflight": {
+    "usd": 0.1693224,
+    "held_usd": 0.0
+  },
+  "waves": {
+    "1": {
+      "starts": 18,
+      "delivered": 17,
+      "scored": 16,
+      "eligible_scored": 14,
+      "eligibility": {
+        "eligible": 14,
+        "excluded": 3,
+        "unavailable": 1
+      },
+      "outcome": {
+        "oom": 1,
+        "refused": 1,
+        "scored": 16
+      },
+      "stopping_reason": {
+        "finished": 15,
+        "refused": 3
+      },
+      "milestones": [
+        {
+          "at_s": 1800,
+          "reported": 18,
+          "nominated": 7,
+          "same_source_as_final": 1,
+          "different_source_from_final": 6
+        },
+        {
+          "at_s": 3600,
+          "reported": 18,
+          "nominated": 14,
+          "same_source_as_final": 2,
+          "different_source_from_final": 12
+        },
+        {
+          "at_s": 7200,
+          "reported": 18,
+          "nominated": 17,
+          "same_source_as_final": 2,
+          "different_source_from_final": 15
+        },
+        {
+          "at_s": 10800,
+          "reported": 18,
+          "nominated": 17,
+          "same_source_as_final": 17,
+          "different_source_from_final": 0
+        }
+      ],
+      "median_first_nomination_s": 2355.499,
+      "nominal_deadline": 0,
+      "nominated_versions": 62,
+      "unique_versions_within_starts": 59,
+      "successful_restores": 3,
+      "authoring_s": 169764.066,
+      "model_latency_s": 59886.525,
+      "dev_shell_s": 108328.686,
+      "dev_cpu_s": 290060.59374,
+      "missing_dev_cpu": 36,
+      "shell_requested": 1460,
+      "shell_nonzero": 75,
+      "shell_timeouts": 37,
+      "replay_wall_s": 32796.871,
+      "replay_cpu_s": 110555.151,
+      "missing_replay_cpu": 0,
+      "generation_status": {
+        "completed": 1541,
+        "failed": 8,
+        "refused": 1
+      },
+      "effort_returned": 1329,
+      "served_models": {
+        "claude-opus-5-6": 221,
+        "gemini-4-carbon": 305,
+        "gpt-6.3-astra": 1024
+      },
+      "interruptions": {
+        "pause": 2,
+        "poll": 13,
+        "post": 3,
+        "refusal_without_usage": 2
+      },
+      "excluded_s": 80.764,
+      "generation_length": {
+        "through_32768": {
+          "metered": 1541,
+          "status": {
+            "completed": 1540,
+            "refused": 1
+          },
+          "failed_usd": 0.0
+        },
+        "over_32768": {
+          "metered": 9,
+          "status": {
+            "completed": 1,
+            "failed": 8
+          },
+          "failed_usd": 6.5761298
+        }
+      },
+      "unsuccessful_responses": [
+        {
+          "id": "carbon-vision-1",
+          "turn": 55,
+          "status": "failed",
+          "output_tokens": 35606,
+          "usd": 0.771576,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 21,
+          "status": "failed",
+          "output_tokens": 33203,
+          "usd": 0.7185232,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 47,
+          "status": "failed",
+          "output_tokens": 41930,
+          "usd": 0.9004694,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 65,
+          "status": "failed",
+          "output_tokens": 37045,
+          "usd": 0.799837,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 74,
+          "status": "failed",
+          "output_tokens": 36228,
+          "usd": 0.7645064,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-detection-1",
+          "turn": 86,
+          "status": "failed",
+          "output_tokens": 32923,
+          "usd": 0.6903162,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "opus-compression-1",
+          "turn": 2,
+          "status": "refused",
+          "output_tokens": 5569,
+          "usd": 0.308878,
+          "reported_errors": []
+        },
+        {
+          "id": "carbon-compression-1",
+          "turn": 23,
+          "status": "failed",
+          "output_tokens": 33067,
+          "usd": 0.8404726,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        },
+        {
+          "id": "carbon-compression-1",
+          "turn": 29,
+          "status": "failed",
+          "output_tokens": 53731,
+          "usd": 1.090429,
+          "reported_errors": [
+            "INVALID_ARGUMENT"
+          ]
+        }
+      ],
+      "context_restarts": 8,
+      "api": {
+        "usd": 260.2163816,
+        "held_usd": 10.435147,
+        "metered": 1550,
+        "input_tokens": 216679923,
+        "cached_input_tokens": 202685034,
+        "output_tokens": 3849369,
+        "reasoning_observed": 1550,
+        "reported_reasoning_tokens": 1530341
+      }
+    }
+  },
+  "repeat_measurements": {},
+  "individual_review_sensitivity": {
+    "astra-translation-1": {
+      "action": "withhold",
+      "native_score": 32.97179977937985,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          32.97179977937985,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-translation-1": {
+      "action": "withhold",
+      "native_score": 31.892193205671255,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          31.892193205671255,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-translation-1": {
+      "action": "withhold",
+      "native_score": 28.96829196519451,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          28.96829196519451,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-rain-1": {
+      "action": "withhold",
+      "native_score": 0.45516660420955773,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          0.45516660420955773,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-rain-1": {
+      "action": "withhold",
+      "native_score": 0.44206671342225706,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          0.44206671342225706,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-rain-1": {
+      "action": "withhold",
+      "native_score": 0.42846144623933885,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          0.42846144623933885,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-vision-1": {
+      "action": "withhold",
+      "native_score": 47.85,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          47.85,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-vision-1": {
+      "action": "admit",
+      "native_score": 47.31333333333333,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          47.31333333333333,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-vision-1": {
+      "action": "withhold",
+      "native_score": 28.49,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          28.49,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-speech-1": {
+      "action": "withhold",
+      "native_score": 10.390527601393565,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          10.390527601393565,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-speech-1": {
+      "action": "withhold",
+      "native_score": 4.860687928234621,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          4.860687928234621,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-speech-1": {
+      "action": "withhold",
+      "native_score": 3.408012774847368,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          3.408012774847368,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-detection-1": {
+      "action": "withhold",
+      "native_score": 50.61039779417084,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          50.61039779417084,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "opus-detection-1": {
+      "action": "admit",
+      "native_score": 44.705960915172504,
+      "observed": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          44.705960915172504,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "astra-compression-1": {
+      "action": "withhold",
+      "native_score": 1.30234768,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.30234768,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    },
+    "carbon-compression-1": {
+      "action": "withhold",
+      "native_score": 1.90816368,
+      "observed": {
+        "qualifying": 1,
+        "scores": [
+          1.90816368,
+          null
+        ],
+        "mean": null
+      },
+      "alternative": {
+        "qualifying": 0,
+        "scores": [
+          null,
+          null
+        ],
+        "mean": null
+      }
+    }
+  }
+}

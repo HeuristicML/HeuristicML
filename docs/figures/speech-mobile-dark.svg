@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="638" viewBox="0 0 364 638" role="img" aria-labelledby="title desc">
+<title id="title">Speech separation on Libri2Mix, first attempts</title>
+<desc id="desc">Each histogram counts the same 3,000 mixtures in 2 dB bins. Negative changes are orange. The vertical line marks zero improvement.</desc>
+<g fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(0 0)">
+<text x="193" y="22" text-anchor="middle" font-size="17" font-weight="600" fill="#f0f6fc">GPT-6.3 Astra</text>
+<text x="193" y="43" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">2,957 improved</text>
+<text x="31" y="172.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">0</text>
+<path d="M39 168L347 168" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="139.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">300</text>
+<path d="M39 135L347 135" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="106.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">600</text>
+<path d="M39 102L347 102" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="73.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">900</text>
+<path d="M39 69L347 69" stroke="#35404e" stroke-width="1"/>
+<rect x="62" y="167.56" width="20" height="0.44" fill="#faa487"><title>GPT-6.3 Astra, -6 to -4 dB: 4 mixtures</title></rect>
+<rect x="84" y="166.79" width="20" height="1.21" fill="#faa487"><title>GPT-6.3 Astra, -4 to -2 dB: 11 mixtures</title></rect>
+<rect x="106" y="164.92" width="20" height="3.08" fill="#faa487"><title>GPT-6.3 Astra, -2 to 0 dB: 28 mixtures</title></rect>
+<rect x="128" y="163.05" width="20" height="4.95" fill="#9faefb"><title>GPT-6.3 Astra, 0 to 2 dB: 45 mixtures</title></rect>
+<rect x="150" y="160.74" width="20" height="7.26" fill="#9faefb"><title>GPT-6.3 Astra, 2 to 4 dB: 66 mixtures</title></rect>
+<rect x="172" y="154.47" width="20" height="13.53" fill="#9faefb"><title>GPT-6.3 Astra, 4 to 6 dB: 123 mixtures</title></rect>
+<rect x="194" y="139.4" width="20" height="28.6" fill="#9faefb"><title>GPT-6.3 Astra, 6 to 8 dB: 260 mixtures</title></rect>
+<rect x="216" y="109.48" width="20" height="58.52" fill="#9faefb"><title>GPT-6.3 Astra, 8 to 10 dB: 532 mixtures</title></rect>
+<rect x="238" y="67.02" width="20" height="100.98" fill="#9faefb"><title>GPT-6.3 Astra, 10 to 12 dB: 918 mixtures</title></rect>
+<rect x="260" y="83.96" width="20" height="84.04" fill="#9faefb"><title>GPT-6.3 Astra, 12 to 14 dB: 764 mixtures</title></rect>
+<rect x="282" y="143.58" width="20" height="24.42" fill="#9faefb"><title>GPT-6.3 Astra, 14 to 16 dB: 222 mixtures</title></rect>
+<rect x="304" y="165.14" width="20" height="2.86" fill="#9faefb"><title>GPT-6.3 Astra, 16 to 18 dB: 26 mixtures</title></rect>
+<rect x="326" y="167.89" width="20" height="0.11" fill="#9faefb"><title>GPT-6.3 Astra, 18 to 20 dB: 1 mixtures</title></rect>
+<path d="M127 58L127 168" stroke="#f0f6fc" stroke-width="1"/>
+<path d="M39 168L39 172" stroke="#b2bece" stroke-width="1"/>
+<text x="39" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">−8</text>
+<path d="M127 168L127 172" stroke="#b2bece" stroke-width="1"/>
+<text x="127" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">0</text>
+<path d="M237 168L237 172" stroke="#b2bece" stroke-width="1"/>
+<text x="237" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">10</text>
+<path d="M347 168L347 172" stroke="#b2bece" stroke-width="1"/>
+<text x="347" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">20</text>
+</g>
+<g transform="translate(0 207)">
+<text x="193" y="22" text-anchor="middle" font-size="17" font-weight="600" fill="#f0f6fc">Claude Opus 5.6</text>
+<text x="193" y="43" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">2,580 improved</text>
+<text x="31" y="172.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">0</text>
+<path d="M39 168L347 168" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="139.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">300</text>
+<path d="M39 135L347 135" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="106.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">600</text>
+<path d="M39 102L347 102" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="73.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">900</text>
+<path d="M39 69L347 69" stroke="#35404e" stroke-width="1"/>
+<rect x="62" y="167.45" width="20" height="0.55" fill="#faa487"><title>Claude Opus 5.6, -6 to -4 dB: 5 mixtures</title></rect>
+<rect x="84" y="160.3" width="20" height="7.7" fill="#faa487"><title>Claude Opus 5.6, -4 to -2 dB: 70 mixtures</title></rect>
+<rect x="106" y="130.05" width="20" height="37.95" fill="#faa487"><title>Claude Opus 5.6, -2 to 0 dB: 345 mixtures</title></rect>
+<rect x="128" y="113.88" width="20" height="54.12" fill="#9faefb"><title>Claude Opus 5.6, 0 to 2 dB: 492 mixtures</title></rect>
+<rect x="150" y="120.15" width="20" height="47.85" fill="#9faefb"><title>Claude Opus 5.6, 2 to 4 dB: 435 mixtures</title></rect>
+<rect x="172" y="121.91" width="20" height="46.09" fill="#9faefb"><title>Claude Opus 5.6, 4 to 6 dB: 419 mixtures</title></rect>
+<rect x="194" y="121.58" width="20" height="46.42" fill="#9faefb"><title>Claude Opus 5.6, 6 to 8 dB: 422 mixtures</title></rect>
+<rect x="216" y="121.47" width="20" height="46.53" fill="#9faefb"><title>Claude Opus 5.6, 8 to 10 dB: 423 mixtures</title></rect>
+<rect x="238" y="135.44" width="20" height="32.56" fill="#9faefb"><title>Claude Opus 5.6, 10 to 12 dB: 296 mixtures</title></rect>
+<rect x="260" y="158.65" width="20" height="9.35" fill="#9faefb"><title>Claude Opus 5.6, 12 to 14 dB: 85 mixtures</title></rect>
+<rect x="282" y="167.23" width="20" height="0.77" fill="#9faefb"><title>Claude Opus 5.6, 14 to 16 dB: 7 mixtures</title></rect>
+<rect x="304" y="167.89" width="20" height="0.11" fill="#9faefb"><title>Claude Opus 5.6, 16 to 18 dB: 1 mixtures</title></rect>
+<path d="M127 58L127 168" stroke="#f0f6fc" stroke-width="1"/>
+<path d="M39 168L39 172" stroke="#b2bece" stroke-width="1"/>
+<text x="39" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">−8</text>
+<path d="M127 168L127 172" stroke="#b2bece" stroke-width="1"/>
+<text x="127" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">0</text>
+<path d="M237 168L237 172" stroke="#b2bece" stroke-width="1"/>
+<text x="237" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">10</text>
+<path d="M347 168L347 172" stroke="#b2bece" stroke-width="1"/>
+<text x="347" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">20</text>
+</g>
+<g transform="translate(0 414)">
+<text x="193" y="22" text-anchor="middle" font-size="17" font-weight="600" fill="#f0f6fc">Gemini 4 Carbon</text>
+<text x="193" y="43" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">2,585 improved</text>
+<text x="31" y="172.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">0</text>
+<path d="M39 168L347 168" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="139.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">300</text>
+<path d="M39 135L347 135" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="106.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">600</text>
+<path d="M39 102L347 102" stroke="#35404e" stroke-width="1"/>
+<text x="31" y="73.5" text-anchor="end" font-size="13" font-weight="400" fill="#b2bece">900</text>
+<path d="M39 69L347 69" stroke="#35404e" stroke-width="1"/>
+<rect x="84" y="166.24" width="20" height="1.76" fill="#faa487"><title>Gemini 4 Carbon, -4 to -2 dB: 16 mixtures</title></rect>
+<rect x="106" y="124.11" width="20" height="43.89" fill="#faa487"><title>Gemini 4 Carbon, -2 to 0 dB: 399 mixtures</title></rect>
+<rect x="128" y="87.26" width="20" height="80.74" fill="#9faefb"><title>Gemini 4 Carbon, 0 to 2 dB: 734 mixtures</title></rect>
+<rect x="150" y="99.58" width="20" height="68.42" fill="#9faefb"><title>Gemini 4 Carbon, 2 to 4 dB: 622 mixtures</title></rect>
+<rect x="172" y="109.04" width="20" height="58.96" fill="#9faefb"><title>Gemini 4 Carbon, 4 to 6 dB: 536 mixtures</title></rect>
+<rect x="194" y="116.52" width="20" height="51.48" fill="#9faefb"><title>Gemini 4 Carbon, 6 to 8 dB: 468 mixtures</title></rect>
+<rect x="216" y="146.66" width="20" height="21.34" fill="#9faefb"><title>Gemini 4 Carbon, 8 to 10 dB: 194 mixtures</title></rect>
+<rect x="238" y="164.81" width="20" height="3.19" fill="#9faefb"><title>Gemini 4 Carbon, 10 to 12 dB: 29 mixtures</title></rect>
+<rect x="260" y="167.78" width="20" height="0.22" fill="#9faefb"><title>Gemini 4 Carbon, 12 to 14 dB: 2 mixtures</title></rect>
+<path d="M127 58L127 168" stroke="#f0f6fc" stroke-width="1"/>
+<path d="M39 168L39 172" stroke="#b2bece" stroke-width="1"/>
+<text x="39" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">−8</text>
+<path d="M127 168L127 172" stroke="#b2bece" stroke-width="1"/>
+<text x="127" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">0</text>
+<path d="M237 168L237 172" stroke="#b2bece" stroke-width="1"/>
+<text x="237" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">10</text>
+<path d="M347 168L347 172" stroke="#b2bece" stroke-width="1"/>
+<text x="347" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#b2bece">20</text>
+</g>
+<text x="182" y="631" text-anchor="middle" font-size="15" font-weight="400" fill="#f0f6fc">SI-SDR improvement (dB)</text>
+</g>
+</svg>

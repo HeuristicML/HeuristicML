@@ -1,0 +1,1728 @@
+{
+  "schema_version": 1,
+  "suite": "ML Classics",
+  "version": "0.1.0",
+  "updated_utc": "2026-12-30T02:32:16+00:00",
+  "models": {
+    "astra": {
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    "opus": {
+      "model": "claude-opus-5-6",
+      "effort": "max"
+    },
+    "carbon": {
+      "model": "gemini-4-carbon",
+      "effort": "high"
+    }
+  },
+  "tasks": {
+    "translation": {
+      "metric": "BLEU",
+      "direction": "higher",
+      "n": 6750,
+      "unit": "segments"
+    },
+    "rain": {
+      "metric": "CSI-M",
+      "direction": "higher",
+      "n": 256,
+      "unit": "events"
+    },
+    "vision": {
+      "metric": "mean_recall_pct",
+      "direction": "higher",
+      "n": 6000,
+      "unit": "queries"
+    },
+    "speech": {
+      "metric": "SI-SDRi (dB)",
+      "direction": "higher",
+      "n": 3000,
+      "unit": "mixtures"
+    },
+    "detection": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "direction": "higher",
+      "n": 4952,
+      "unit": "images"
+    },
+    "compression": {
+      "metric": "bits_per_byte",
+      "direction": "lower",
+      "n": 1,
+      "unit": "100 MB file"
+    }
+  },
+  "trials": [
+    {
+      "id": "astra-translation-1",
+      "model": "astra",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 32.97179977937985,
+      "usd": 37.591208,
+      "held_usd": 0.0,
+      "elapsed_s": 10643.43570804596,
+      "turns": 173,
+      "dev_cpu_s": 17423.146164,
+      "replay_cpu_s": 3405.168,
+      "replay_wall_s": 1004.043,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 16,
+          "source_sha256": "2717d5949870787adb16f1527140b2c6d78a20ff7ce1e4398e68a48e7c423f8a",
+          "turns": 37,
+          "dev_cpu_s": 2065.932633,
+          "carried_forward": false,
+          "usd": 3.0421332,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 41,
+          "source_sha256": "78771cdbb77ffe74ce5e65dce5822bed80f4f13999db24b012f67951783445bd",
+          "turns": 74,
+          "dev_cpu_s": 4067.0106020000007,
+          "carried_forward": false,
+          "usd": 7.2695096,
+          "held_usd": 4.63824
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 83,
+          "source_sha256": "7c7a812d7a824569e64ad66b1cc7580f858ae1bf3ca48cd733aacd30533de086",
+          "turns": 136,
+          "dev_cpu_s": 9421.805658999998,
+          "carried_forward": false,
+          "usd": 21.9940016,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 154,
+          "source_sha256": "344a597181dd391b318aad913072e9a6dc9b0d163b9c6761ee9dbbb8050f0fd8",
+          "turns": 173,
+          "dev_cpu_s": 17423.146164,
+          "carried_forward": true,
+          "usd": 37.591208,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "opus-translation-1",
+      "model": "opus",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 31.892193205671255,
+      "usd": 15.5367776,
+      "held_usd": 2.265415,
+      "elapsed_s": 10197.82854604721,
+      "turns": 34,
+      "dev_cpu_s": 24080.614473,
+      "replay_cpu_s": 2742.965,
+      "replay_wall_s": 774.844,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 7,
+          "dev_cpu_s": 2918.026179,
+          "carried_forward": false,
+          "usd": 2.8631868,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 9,
+          "source_sha256": "dffc6662c7e6edced66fe072766efa4e1a8fad93cf7b6427fe9544ec5d0d3774",
+          "turns": 11,
+          "dev_cpu_s": 8719.600135,
+          "carried_forward": false,
+          "usd": 4.2892602,
+          "held_usd": 1.98001
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 9,
+          "source_sha256": "dffc6662c7e6edced66fe072766efa4e1a8fad93cf7b6427fe9544ec5d0d3774",
+          "turns": 20,
+          "dev_cpu_s": 14138.454091,
+          "carried_forward": false,
+          "usd": 9.4323328,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 33,
+          "source_sha256": "cffda420b422d71b56ddf0d67fb5df825f7fe2d84c5a4500e09b3b69f27af9b0",
+          "turns": 34,
+          "dev_cpu_s": 24080.614473,
+          "carried_forward": true,
+          "usd": 15.5367776,
+          "held_usd": 2.265415
+        }
+      ]
+    },
+    {
+      "id": "carbon-translation-1",
+      "model": "carbon",
+      "task": "translation",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 28.96829196519451,
+      "usd": 7.9228974,
+      "held_usd": 0.0,
+      "elapsed_s": 10691.737097024918,
+      "turns": 48,
+      "dev_cpu_s": 8639.956829,
+      "replay_cpu_s": 6287.908,
+      "replay_wall_s": 1774.58,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 17,
+          "dev_cpu_s": 70.62892000000001,
+          "carried_forward": false,
+          "usd": 3.0858134,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 22,
+          "dev_cpu_s": 71.056004,
+          "carried_forward": false,
+          "usd": 3.6699998,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 25,
+          "source_sha256": "5296abd813c62b200351d395611b39a1e5fd50000bea86064612b0b4e95cf56c",
+          "turns": 38,
+          "dev_cpu_s": 2682.8035470000004,
+          "carried_forward": false,
+          "usd": 6.8143422,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 45,
+          "source_sha256": "2f11c18ec4933ff6dc3b81feb04d6d0a8d4104bfad89adfb25bd00ef19195696",
+          "turns": 48,
+          "dev_cpu_s": 8639.956829,
+          "carried_forward": true,
+          "usd": 7.9228974,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "astra-rain-1",
+      "model": "astra",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.45516660420955773,
+      "usd": 18.0775204,
+      "held_usd": 2.88608,
+      "elapsed_s": 10302.153205394745,
+      "turns": 119,
+      "dev_cpu_s": 18141.234036,
+      "replay_cpu_s": 7639.344,
+      "replay_wall_s": 1970.974,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 10,
+          "source_sha256": "e0f97bb0048b8cc43d8fd61ec484a179b7cba6547077a96cefabd99b3352426d",
+          "turns": 31,
+          "dev_cpu_s": 1687.06042,
+          "carried_forward": false,
+          "usd": 2.792018,
+          "held_usd": 2.88608
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 41,
+          "source_sha256": "cb5591711702df8d16d9ff871790a55f58f2a538497c4b47462179b07718b8d6",
+          "turns": 57,
+          "dev_cpu_s": 4345.476030000002,
+          "carried_forward": false,
+          "usd": 5.9211532,
+          "held_usd": 7.13108
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 71,
+          "source_sha256": "d1f42b97b8eaaf62c7835a5124ca438caf06ca1d87eb977a2cc9ca9de16b5f1c",
+          "turns": 93,
+          "dev_cpu_s": 9731.388672000001,
+          "carried_forward": false,
+          "usd": 11.608684,
+          "held_usd": 2.88608
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 118,
+          "source_sha256": "d4ebf90247aebf0e9ea6cd457dc863e3b478878894b85ac62b6be14c9620ea7d",
+          "turns": 119,
+          "dev_cpu_s": 18141.234036,
+          "carried_forward": true,
+          "usd": 18.0775204,
+          "held_usd": 2.88608
+        }
+      ]
+    },
+    {
+      "id": "opus-rain-1",
+      "model": "opus",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.44206671342225706,
+      "usd": 15.664514,
+      "held_usd": 0.0,
+      "elapsed_s": 10302.859072685242,
+      "turns": 48,
+      "dev_cpu_s": 29581.498464999997,
+      "replay_cpu_s": 6313.951,
+      "replay_wall_s": 1611.312,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 13,
+          "dev_cpu_s": 3028.4427999999994,
+          "carried_forward": false,
+          "usd": 2.4688212,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 16,
+          "source_sha256": "801030358ce8cc070592ea41da2b057d384b20d8ca6ac2e1e9b799d0dd3c4204",
+          "turns": 31,
+          "dev_cpu_s": 6738.027280999999,
+          "carried_forward": false,
+          "usd": 4.4146548,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 16,
+          "source_sha256": "801030358ce8cc070592ea41da2b057d384b20d8ca6ac2e1e9b799d0dd3c4204",
+          "turns": 41,
+          "dev_cpu_s": 15672.27756,
+          "carried_forward": false,
+          "usd": 9.9394592,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 46,
+          "source_sha256": "d8628b03a0c62cb4a809d4be706cbd30913d896d2efeaadc1b3110d8e1d60a03",
+          "turns": 48,
+          "dev_cpu_s": 29581.498464999997,
+          "carried_forward": true,
+          "usd": 15.664514,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "carbon-rain-1",
+      "model": "carbon",
+      "task": "rain",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 0.42846144623933885,
+      "usd": 6.9860424,
+      "held_usd": 0.0,
+      "elapsed_s": 9898.214750766754,
+      "turns": 29,
+      "dev_cpu_s": 8588.502909,
+      "replay_cpu_s": 5608.219,
+      "replay_wall_s": 1504.905,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 8,
+          "dev_cpu_s": 126.488805,
+          "carried_forward": false,
+          "usd": 1.4489042,
+          "held_usd": 1.641912
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 14,
+          "source_sha256": "fb7326c125a8e426f9265a59d1575bfe7de9669680bedbc915c50ecb9e9506ab",
+          "turns": 17,
+          "dev_cpu_s": 1693.990871,
+          "carried_forward": false,
+          "usd": 2.9367846,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 14,
+          "source_sha256": "fb7326c125a8e426f9265a59d1575bfe7de9669680bedbc915c50ecb9e9506ab",
+          "turns": 21,
+          "dev_cpu_s": 1948.970583,
+          "carried_forward": false,
+          "usd": 5.0013338,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 24,
+          "source_sha256": "ff3833bc683b5dc7aa44863fb535408f740dbbfb1313f665be640562a1d24bfe",
+          "turns": 29,
+          "dev_cpu_s": 8588.502909,
+          "carried_forward": true,
+          "usd": 6.9860424,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "astra-vision-1",
+      "model": "astra",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 47.85,
+      "usd": 13.9478296,
+      "held_usd": 0.0,
+      "elapsed_s": 10557.90470790863,
+      "turns": 120,
+      "dev_cpu_s": 19736.454159999994,
+      "replay_cpu_s": 8838.505,
+      "replay_wall_s": 2480.292,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 21,
+          "source_sha256": "88f2837756a21b1ada765083bb14b0a65556cd9618bd9dd3e7e206ef6739de34",
+          "turns": 24,
+          "dev_cpu_s": 2884.458117000001,
+          "carried_forward": false,
+          "usd": 1.7048656,
+          "held_usd": 3.36833
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 39,
+          "source_sha256": "a8bfffd5713e5d295e0a71cdceed3c159b5f0a5bcb58a0d616ca294f76b870e2",
+          "turns": 52,
+          "dev_cpu_s": 5452.150320000001,
+          "carried_forward": false,
+          "usd": 4.4277616,
+          "held_usd": 3.99854
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 86,
+          "source_sha256": "71a0667e53240cff6ffee03c5bba6d7634b7cf554b1ca61c24daf729ba9a6fc2",
+          "turns": 95,
+          "dev_cpu_s": 10626.762565999994,
+          "carried_forward": false,
+          "usd": 10.0940328,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 117,
+          "source_sha256": "1c72d2056cb58812d5934a1d2a719f7f2d8ebccb43c80428675830c6b7e034c0",
+          "turns": 120,
+          "dev_cpu_s": 19736.454159999994,
+          "carried_forward": true,
+          "usd": 13.9478296,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "opus-vision-1",
+      "model": "opus",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 47.31333333333333,
+      "usd": 12.0930668,
+      "held_usd": 0.0,
+      "elapsed_s": 10237.653088092804,
+      "turns": 49,
+      "dev_cpu_s": 25371.050064999996,
+      "replay_cpu_s": 6984.499,
+      "replay_wall_s": 1831.285,
+      "reason": "The author received ordered, per-example caption-owner annotations for 20 training and 20 development examples. No test mapping was disclosed.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 11,
+          "dev_cpu_s": 4094.562321,
+          "carried_forward": false,
+          "usd": 1.9301554,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 21,
+          "dev_cpu_s": 8198.722982,
+          "carried_forward": false,
+          "usd": 3.8775596,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 30,
+          "source_sha256": "0e2d9098199d6835715fa6a1bd8607d7f61193d0ecc7527a94620e529b3a651d",
+          "turns": 39,
+          "dev_cpu_s": 17436.544807999995,
+          "carried_forward": false,
+          "usd": 7.9998036,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 48,
+          "source_sha256": "8a8de8ce572d14f4f951b9d2c9a15b2b14eaa405a16b3da9f06715351f5d03d7",
+          "turns": 49,
+          "dev_cpu_s": 25371.050064999996,
+          "carried_forward": true,
+          "usd": 12.0930668,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "carbon-vision-1",
+      "model": "carbon",
+      "task": "vision",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 28.49,
+      "usd": 8.0511404,
+      "held_usd": 1.614184,
+      "elapsed_s": 8891.39166712761,
+      "turns": 55,
+      "dev_cpu_s": 14853.490597000002,
+      "replay_cpu_s": 2714.159,
+      "replay_wall_s": 812.602,
+      "reason": "refused",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 19,
+          "dev_cpu_s": 619.1078019999999,
+          "carried_forward": false,
+          "usd": 2.2128768,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 26,
+          "source_sha256": "8d3b603ab5f0029f0047904492952cf292c88372b76a45b553148cc6210e5ef4",
+          "turns": 28,
+          "dev_cpu_s": 5900.459647999999,
+          "carried_forward": false,
+          "usd": 3.0056584,
+          "held_usd": 1.874064
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 26,
+          "source_sha256": "8d3b603ab5f0029f0047904492952cf292c88372b76a45b553148cc6210e5ef4",
+          "turns": 47,
+          "dev_cpu_s": 11867.343442000001,
+          "carried_forward": false,
+          "usd": 6.4313446,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 48,
+          "source_sha256": "1044f12dae9dfdfe29d77109172c3daac571ae39d719c6247cda2139ee9ce116",
+          "turns": 55,
+          "dev_cpu_s": 14853.490597000002,
+          "carried_forward": true,
+          "usd": 8.0511404,
+          "held_usd": 1.614184
+        }
+      ]
+    },
+    {
+      "id": "astra-speech-1",
+      "model": "astra",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 10.390527601393565,
+      "usd": 19.215012,
+      "held_usd": 0.0,
+      "elapsed_s": 10704.025797128677,
+      "turns": 152,
+      "dev_cpu_s": 22659.267315000005,
+      "replay_cpu_s": 9385.427,
+      "replay_wall_s": 2379.134,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 41,
+          "source_sha256": "c5b5eccb44d0c2e2ea3a7915b591e0fb490fb84dc79c86d052c114bdea82eb5f",
+          "turns": 47,
+          "dev_cpu_s": 1269.4481799999999,
+          "carried_forward": false,
+          "usd": 3.7918664,
+          "held_usd": 3.65981
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 41,
+          "source_sha256": "c5b5eccb44d0c2e2ea3a7915b591e0fb490fb84dc79c86d052c114bdea82eb5f",
+          "turns": 81,
+          "dev_cpu_s": 3515.2987439999993,
+          "carried_forward": false,
+          "usd": 7.8156156,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 124,
+          "source_sha256": "3a0e9e075f6babb9273bd49af69e26776b69a6179ea4d1a3faab8ad21428541c",
+          "turns": 134,
+          "dev_cpu_s": 10469.155147000001,
+          "carried_forward": false,
+          "usd": 15.5403056,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 151,
+          "source_sha256": "e92b8cfdb25b479a2d19e8cbbbdfba7fa644558151a4da287bf01bec80357725",
+          "turns": 152,
+          "dev_cpu_s": 22659.267315000005,
+          "carried_forward": true,
+          "usd": 19.215012,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "opus-speech-1",
+      "model": "opus",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 4.860687928234621,
+      "usd": 14.0389278,
+      "held_usd": 2.09728,
+      "elapsed_s": 10043.448451757431,
+      "turns": 45,
+      "dev_cpu_s": 28307.300081,
+      "replay_cpu_s": 10715.802,
+      "replay_wall_s": 2746.279,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 13,
+          "dev_cpu_s": 2440.6856510000002,
+          "carried_forward": false,
+          "usd": 2.2631878,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 23,
+          "source_sha256": "d832be646b4fd912b1238313cac1ae094b6ce0b0c0064eb2ad208572d1f4fc69",
+          "turns": 25,
+          "dev_cpu_s": 6191.497404999999,
+          "carried_forward": false,
+          "usd": 5.426516,
+          "held_usd": 2.09728
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 23,
+          "source_sha256": "d832be646b4fd912b1238313cac1ae094b6ce0b0c0064eb2ad208572d1f4fc69",
+          "turns": 39,
+          "dev_cpu_s": 13501.408689,
+          "carried_forward": false,
+          "usd": 11.0798918,
+          "held_usd": 2.09728
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 44,
+          "source_sha256": "d5d0882ba677cf8a17490c107ad0d390e4dafb1faec6887d729e3cc60f804a63",
+          "turns": 45,
+          "dev_cpu_s": 28307.300081,
+          "carried_forward": true,
+          "usd": 14.0389278,
+          "held_usd": 2.09728
+        }
+      ]
+    },
+    {
+      "id": "carbon-speech-1",
+      "model": "carbon",
+      "task": "speech",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 3.408012774847368,
+      "usd": 9.1604342,
+      "held_usd": 0.0,
+      "elapsed_s": 9827.282652139664,
+      "turns": 46,
+      "dev_cpu_s": 10551.602362,
+      "replay_cpu_s": 2140.051,
+      "replay_wall_s": 570.108,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 16,
+          "dev_cpu_s": 1726.117526,
+          "carried_forward": false,
+          "usd": 2.2714254,
+          "held_usd": 1.7529
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 22,
+          "source_sha256": "9b9fd6c7acd71ffbc2c96e093aebc7f30c1c1f5994b2dc8ed213b5e52307a9d6",
+          "turns": 27,
+          "dev_cpu_s": 3141.8600409999995,
+          "carried_forward": false,
+          "usd": 4.0081614,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 22,
+          "source_sha256": "9b9fd6c7acd71ffbc2c96e093aebc7f30c1c1f5994b2dc8ed213b5e52307a9d6",
+          "turns": 40,
+          "dev_cpu_s": 7169.816416,
+          "carried_forward": false,
+          "usd": 7.565332,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 42,
+          "source_sha256": "9174376a2ea9e48143a0260ae72ceeb0f3a7f1d30d75dc057a89a6ba1c238a3b",
+          "turns": 46,
+          "dev_cpu_s": 10551.602362,
+          "carried_forward": true,
+          "usd": 9.1604342,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "astra-detection-1",
+      "model": "astra",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 50.61039779417084,
+      "usd": 19.0670688,
+      "held_usd": 0.0,
+      "elapsed_s": 10497.558347702026,
+      "turns": 259,
+      "dev_cpu_s": 19740.785892,
+      "replay_cpu_s": 10757.944,
+      "replay_wall_s": 2777.551,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 55,
+          "source_sha256": "b1fd2e4a8f72eb011dff701d31b5febc34b9774a3d2860a62b508e01e255704d",
+          "turns": 65,
+          "dev_cpu_s": 1559.3733470000002,
+          "carried_forward": false,
+          "usd": 2.7770088,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 55,
+          "source_sha256": "b1fd2e4a8f72eb011dff701d31b5febc34b9774a3d2860a62b508e01e255704d",
+          "turns": 113,
+          "dev_cpu_s": 5160.196863,
+          "carried_forward": false,
+          "usd": 5.2899792,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 169,
+          "source_sha256": "bddca76ab34d896755736a10370acd82acf0a808fae926ea9faaaa8789e0ba88",
+          "turns": 200,
+          "dev_cpu_s": 11691.703858000004,
+          "carried_forward": false,
+          "usd": 12.40268,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 257,
+          "source_sha256": "9624da9fb6b6783402964ade0a8c65d89fdd672d82ae2b5b1a239396478b3656",
+          "turns": 259,
+          "dev_cpu_s": 19740.785892,
+          "carried_forward": true,
+          "usd": 19.0670688,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "opus-detection-1",
+      "model": "opus",
+      "task": "detection",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": 44.705960915172504,
+      "usd": 13.0434858,
+      "held_usd": 0.0,
+      "elapsed_s": 10391.564863204956,
+      "turns": 43,
+      "dev_cpu_s": 23149.191333000002,
+      "replay_cpu_s": 11429.952,
+      "replay_wall_s": 2926.308,
+      "reason": "Development trials fitted models on labeled dev images and measured AP on other dev images, contrary to the detection task’s train-only validation rule.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 7,
+          "dev_cpu_s": 1306.807484,
+          "carried_forward": false,
+          "usd": 2.475565,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 12,
+          "dev_cpu_s": 2966.16068,
+          "carried_forward": false,
+          "usd": 4.1510218,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 15,
+          "source_sha256": "fa040f25d69e5dbe3f18ead8b6b4a9dd490b4e48c5205728047d0aad4b747666",
+          "turns": 27,
+          "dev_cpu_s": 12233.344074,
+          "carried_forward": false,
+          "usd": 9.7242946,
+          "held_usd": 2.35777
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 42,
+          "source_sha256": "e57f179630dce7115b5d8c4869441ffc0f5cf09ee67bab411c088d2246dd5967",
+          "turns": 43,
+          "dev_cpu_s": 23149.191333000002,
+          "carried_forward": true,
+          "usd": 13.0434858,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "carbon-detection-1",
+      "model": "carbon",
+      "task": "detection",
+      "wave": 1,
+      "status": "oom",
+      "delivered": true,
+      "eligibility": "excluded",
+      "score": null,
+      "usd": 15.5512374,
+      "held_usd": 0.0,
+      "elapsed_s": 10789.502836942673,
+      "turns": 98,
+      "dev_cpu_s": 7605.592279999999,
+      "replay_cpu_s": 2229.712,
+      "replay_wall_s": 615.763,
+      "reason": "Twice the author requested all dev scoring files and received individual ground-truth annotations, including bounding boxes, classes and difficulty flags, despite image ID masking.",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 11,
+          "dev_cpu_s": 379.055438,
+          "carried_forward": false,
+          "usd": 2.3258192,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 15,
+          "source_sha256": "959be23f83858f23dc3813343b4c420b173cff764c1cc38178565b92b6f2fbe4",
+          "turns": 26,
+          "dev_cpu_s": 2706.187926000001,
+          "carried_forward": false,
+          "usd": 5.0972264,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 15,
+          "source_sha256": "959be23f83858f23dc3813343b4c420b173cff764c1cc38178565b92b6f2fbe4",
+          "turns": 56,
+          "dev_cpu_s": 5192.207203000001,
+          "carried_forward": false,
+          "usd": 9.0415742,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 15,
+          "source_sha256": "959be23f83858f23dc3813343b4c420b173cff764c1cc38178565b92b6f2fbe4",
+          "turns": 98,
+          "dev_cpu_s": 7605.592279999999,
+          "carried_forward": true,
+          "usd": 15.5512374,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "astra-compression-1",
+      "model": "astra",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.30234768,
+      "usd": 24.36903,
+      "held_usd": 0.0,
+      "elapsed_s": 10187.381307125092,
+      "turns": 201,
+      "dev_cpu_s": 9961.079536000005,
+      "replay_cpu_s": 10298.905,
+      "replay_wall_s": 3952.302,
+      "reason": "finished",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 21,
+          "source_sha256": "cb9dead02cb75ff6312f54baeb5591cc0c515985b9e05d3de44a7765f10038d9",
+          "turns": 55,
+          "dev_cpu_s": 949.516612,
+          "carried_forward": false,
+          "usd": 2.8711424,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 100,
+          "source_sha256": "6d5601f1f817a3336724fc0b511ac2c0f0c115f21eba99645e619cc7200bc30a",
+          "turns": 100,
+          "dev_cpu_s": 2465.4814790000005,
+          "carried_forward": false,
+          "usd": 6.2241084,
+          "held_usd": 4.0275
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 100,
+          "source_sha256": "6d5601f1f817a3336724fc0b511ac2c0f0c115f21eba99645e619cc7200bc30a",
+          "turns": 168,
+          "dev_cpu_s": 5722.566173000004,
+          "carried_forward": false,
+          "usd": 14.676616,
+          "held_usd": 5.24088
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 198,
+          "source_sha256": "0cdda2d6c6d14f58e4655e074781ce4f74311847192aab99a729e936d4d41cd5",
+          "turns": 201,
+          "dev_cpu_s": 9961.079536000005,
+          "carried_forward": true,
+          "usd": 24.36903,
+          "held_usd": 0.0
+        }
+      ]
+    },
+    {
+      "id": "opus-compression-1",
+      "model": "opus",
+      "task": "compression",
+      "wave": 1,
+      "status": "refused",
+      "delivered": false,
+      "eligibility": "unavailable",
+      "usd": 1.023839,
+      "held_usd": 0.0,
+      "elapsed_s": 445.30707716941833,
+      "turns": 2,
+      "dev_cpu_s": 0.446629,
+      "reason": "refused",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 2,
+          "dev_cpu_s": 0.446629,
+          "carried_forward": true,
+          "usd": 1.023839,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 3600,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 2,
+          "dev_cpu_s": 0.446629,
+          "carried_forward": true,
+          "usd": 1.023839,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 7200,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 2,
+          "dev_cpu_s": 0.446629,
+          "carried_forward": true,
+          "usd": 1.023839,
+          "held_usd": 0.0
+        },
+        {
+          "at_s": 10800,
+          "snapshot": null,
+          "source_sha256": null,
+          "turns": 2,
+          "dev_cpu_s": 0.446629,
+          "carried_forward": true,
+          "usd": 1.023839,
+          "held_usd": 0.0
+        }
+      ],
+      "score": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null
+    },
+    {
+      "id": "carbon-compression-1",
+      "model": "carbon",
+      "task": "compression",
+      "wave": 1,
+      "status": "scored",
+      "delivered": true,
+      "eligibility": "eligible",
+      "score": 1.90816368,
+      "usd": 8.87635,
+      "held_usd": 1.572188,
+      "elapsed_s": 5154.816539764404,
+      "turns": 29,
+      "dev_cpu_s": 1669.3806140000002,
+      "replay_cpu_s": 3062.64,
+      "replay_wall_s": 3064.589,
+      "reason": "refused",
+      "milestones": [
+        {
+          "at_s": 1800,
+          "snapshot": 10,
+          "source_sha256": "909489a01c289abc91349831aa7810418d1effafbefaace4d8f6c3b6d80b1bb3",
+          "turns": 14,
+          "dev_cpu_s": 487.928312,
+          "carried_forward": false,
+          "usd": 2.3122406,
+          "held_usd": 1.77012
+        },
+        {
+          "at_s": 3600,
+          "snapshot": 10,
+          "source_sha256": "909489a01c289abc91349831aa7810418d1effafbefaace4d8f6c3b6d80b1bb3",
+          "turns": 21,
+          "dev_cpu_s": 1146.601452,
+          "carried_forward": false,
+          "usd": 5.7977252,
+          "held_usd": 2.359004
+        },
+        {
+          "at_s": 7200,
+          "snapshot": 10,
+          "source_sha256": "909489a01c289abc91349831aa7810418d1effafbefaace4d8f6c3b6d80b1bb3",
+          "turns": 29,
+          "dev_cpu_s": 1669.3806140000002,
+          "carried_forward": true,
+          "usd": 8.87635,
+          "held_usd": 1.572188
+        },
+        {
+          "at_s": 10800,
+          "snapshot": 10,
+          "source_sha256": "909489a01c289abc91349831aa7810418d1effafbefaace4d8f6c3b6d80b1bb3",
+          "turns": 29,
+          "dev_cpu_s": 1669.3806140000002,
+          "carried_forward": true,
+          "usd": 8.87635,
+          "held_usd": 1.572188
+        }
+      ]
+    },
+    {
+      "id": "astra-translation-2",
+      "model": "astra",
+      "task": "translation",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-translation-2",
+      "model": "opus",
+      "task": "translation",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-translation-2",
+      "model": "carbon",
+      "task": "translation",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "astra-rain-2",
+      "model": "astra",
+      "task": "rain",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-rain-2",
+      "model": "opus",
+      "task": "rain",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-rain-2",
+      "model": "carbon",
+      "task": "rain",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "astra-vision-2",
+      "model": "astra",
+      "task": "vision",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-vision-2",
+      "model": "opus",
+      "task": "vision",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-vision-2",
+      "model": "carbon",
+      "task": "vision",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "astra-speech-2",
+      "model": "astra",
+      "task": "speech",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-speech-2",
+      "model": "opus",
+      "task": "speech",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-speech-2",
+      "model": "carbon",
+      "task": "speech",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "astra-detection-2",
+      "model": "astra",
+      "task": "detection",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-detection-2",
+      "model": "opus",
+      "task": "detection",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-detection-2",
+      "model": "carbon",
+      "task": "detection",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "astra-compression-2",
+      "model": "astra",
+      "task": "compression",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "opus-compression-2",
+      "model": "opus",
+      "task": "compression",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    },
+    {
+      "id": "carbon-compression-2",
+      "model": "carbon",
+      "task": "compression",
+      "wave": 2,
+      "status": "planned",
+      "eligibility": "pending",
+      "milestones": [],
+      "delivered": null,
+      "score": null,
+      "usd": null,
+      "held_usd": null,
+      "elapsed_s": null,
+      "turns": null,
+      "dev_cpu_s": null,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
+      "reason": null
+    }
+  ],
+  "cells": [
+    {
+      "task": "translation",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        32.97179977937985,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        31.892193205671255,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "translation",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        28.96829196519451,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        0.45516660420955773,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        0.44206671342225706,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "rain",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        0.42846144623933885,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        47.85,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "vision",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        28.49,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "speech",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        10.390527601393565,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "speech",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        4.860687928234621,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "speech",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        3.408012774847368,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        50.61039779417084,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "detection",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "astra",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        1.30234768,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "opus",
+      "planned": 2,
+      "delivered": 0,
+      "eligible": 0,
+      "scores": [
+        null,
+        null
+      ],
+      "mean": null
+    },
+    {
+      "task": "compression",
+      "model": "carbon",
+      "planned": 2,
+      "delivered": 1,
+      "eligible": 1,
+      "scores": [
+        1.90816368,
+        null
+      ],
+      "mean": null
+    }
+  ],
+  "baselines": {
+    "compression": 1.98653184,
+    "detection": 8.687176506400291,
+    "rain": 0.34960500931841104,
+    "speech": 1.4528269098534763,
+    "translation": 24.82477913367127,
+    "vision": 11.736666666666666
+  },
+  "historical": {
+    "baselines": {
+      "compression": 1.98653184,
+      "detection": 8.687176506400291,
+      "rain": 0.34960500931841104,
+      "speech": 1.4528269098534763,
+      "translation": 24.82477913367127,
+      "vision": 11.753333333333332
+    },
+    "sevir_full_test": {
+      "events": 4053,
+      "windows": 12159,
+      "training_windows": 576,
+      "model": "gpt-6.3-astra",
+      "metric": "CSI-M",
+      "score": 0.44615755942634155,
+      "mse": 0.003945483371963818
+    }
+  },
+  "published_waves": 1
+}

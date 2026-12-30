@@ -1,0 +1,483 @@
+{
+  "astra": {
+    "usd": 0.051832,
+    "held_usd": 0.0,
+    "requests": 10,
+    "metered": 10,
+    "calls": [
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.00244,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 195,
+          "output_tokens": 22,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max"
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.00244,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 195,
+          "output_tokens": 22,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max"
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.003824,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 313,
+          "output_tokens": 33,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 5.673
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.006712,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 474,
+          "output_tokens": 73,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 6.1
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.005992,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 664,
+          "output_tokens": 17,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 5.464
+      },
+      {
+        "turn": 4,
+        "status": "completed",
+        "usd": 0.006904,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 798,
+          "output_tokens": 13,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 5.585
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.003776,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 322,
+          "output_tokens": 30,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 6.607
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.00664,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 480,
+          "output_tokens": 70,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 5.826
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.006016,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 667,
+          "output_tokens": 17,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 6.068
+      },
+      {
+        "turn": 4,
+        "status": "completed",
+        "usd": 0.007088,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 801,
+          "output_tokens": 17,
+          "reasoning_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "model": "gpt-6.3-astra",
+        "effort": "max",
+        "api_s": 6.251
+      }
+    ]
+  },
+  "opus": {
+    "usd": 0.0836944,
+    "held_usd": 0.0,
+    "requests": 14,
+    "metered": 14,
+    "calls": [
+      {
+        "turn": 0,
+        "status": "completed",
+        "usd": 0.009006,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1522,
+          "output_tokens": 70,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1518
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max"
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.011981,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1561,
+          "output_tokens": 209,
+          "reasoning_tokens": 138,
+          "cached_tokens": 0,
+          "cache_write_tokens": 1557
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max"
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0080594,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1791,
+          "output_tokens": 329,
+          "reasoning_tokens": 325,
+          "cached_tokens": 1557,
+          "cache_write_tokens": 232
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max"
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.0026138,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 2133,
+          "output_tokens": 27,
+          "reasoning_tokens": 23,
+          "cached_tokens": 1789,
+          "cache_write_tokens": 340
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max"
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.009816,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 900,
+          "output_tokens": 266,
+          "reasoning_tokens": 180,
+          "cached_tokens": 0,
+          "cache_write_tokens": 896
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 4.198
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0071322,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1343,
+          "output_tokens": 236,
+          "reasoning_tokens": 0,
+          "cached_tokens": 896,
+          "cache_write_tokens": 445
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 3.883
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.0031562,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1731,
+          "output_tokens": 47,
+          "reasoning_tokens": 0,
+          "cached_tokens": 1341,
+          "cache_write_tokens": 388
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 2.401
+      },
+      {
+        "turn": 4,
+        "status": "failed",
+        "usd": 0.0017988,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1928,
+          "output_tokens": 23,
+          "reasoning_tokens": 0,
+          "cached_tokens": 1729,
+          "cache_write_tokens": 197
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 1.918
+      },
+      {
+        "turn": 5,
+        "status": "failed",
+        "usd": 0.0039462,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 2039,
+          "output_tokens": 150,
+          "reasoning_tokens": 126,
+          "cached_tokens": 1926,
+          "cache_write_tokens": 109
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 3.14
+      },
+      {
+        "turn": 6,
+        "status": "failed",
+        "usd": 0.003303,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 2147,
+          "output_tokens": 117,
+          "reasoning_tokens": 93,
+          "cached_tokens": 2035,
+          "cache_write_tokens": 108
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 2.953
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.009411,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 927,
+          "output_tokens": 239,
+          "reasoning_tokens": 153,
+          "cached_tokens": 0,
+          "cache_write_tokens": 923
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 3.787
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.0078226,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1343,
+          "output_tokens": 277,
+          "reasoning_tokens": 31,
+          "cached_tokens": 923,
+          "cache_write_tokens": 418
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 4.114
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.0033612,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1772,
+          "output_tokens": 47,
+          "reasoning_tokens": 0,
+          "cached_tokens": 1341,
+          "cache_write_tokens": 429
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 2.211
+      },
+      {
+        "turn": 4,
+        "status": "completed",
+        "usd": 0.002287,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1969,
+          "output_tokens": 47,
+          "reasoning_tokens": 0,
+          "cached_tokens": 1770,
+          "cache_write_tokens": 197
+        },
+        "model": "claude-opus-5-6",
+        "effort": "max",
+        "api_s": 2.245
+      }
+    ]
+  },
+  "carbon": {
+    "usd": 0.033796,
+    "held_usd": 0.0,
+    "requests": 6,
+    "metered": 4,
+    "calls": [
+      {
+        "turn": 0,
+        "status": "reject_http_429",
+        "usd": 0.0,
+        "held_usd": 0
+      },
+      {
+        "turn": 1,
+        "status": "reject_http_429",
+        "usd": 0.0,
+        "held_usd": 0
+      },
+      {
+        "turn": 1,
+        "status": "completed",
+        "usd": 0.00958,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 420,
+          "output_tokens": 395,
+          "reasoning_tokens": 364,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 815
+        },
+        "model": "gemini-4-carbon",
+        "effort": "high",
+        "api_s": 10.135
+      },
+      {
+        "turn": 2,
+        "status": "completed",
+        "usd": 0.008788,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 982,
+          "output_tokens": 243,
+          "reasoning_tokens": 148,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 1225
+        },
+        "model": "gemini-4-carbon",
+        "effort": "high",
+        "api_s": 10.192
+      },
+      {
+        "turn": 3,
+        "status": "completed",
+        "usd": 0.00712,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1395,
+          "output_tokens": 77,
+          "reasoning_tokens": 62,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 1472
+        },
+        "model": "gemini-4-carbon",
+        "effort": "high",
+        "api_s": 7.051
+      },
+      {
+        "turn": 4,
+        "status": "completed",
+        "usd": 0.008308,
+        "held_usd": 0,
+        "usage": {
+          "input_tokens": 1642,
+          "output_tokens": 87,
+          "reasoning_tokens": 72,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "context_tokens": 1729
+        },
+        "model": "gemini-4-carbon",
+        "effort": "high",
+        "api_s": 7.371
+      }
+    ]
+  }
+}

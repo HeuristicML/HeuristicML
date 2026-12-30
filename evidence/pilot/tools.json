@@ -1,0 +1,61 @@
+[
+  {
+    "description": "Run Bash in your development container. Choose timeout in seconds (1–900).",
+    "name": "shell",
+    "parameters": {
+      "additionalProperties": false,
+      "properties": {
+        "command": {
+          "type": "string"
+        },
+        "seconds": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "command",
+        "seconds"
+      ],
+      "type": "object"
+    },
+    "strict": true,
+    "type": "function"
+  },
+  {
+    "description": "Freeze a working standalone submission for blind evaluation.",
+    "name": "submit",
+    "parameters": {
+      "additionalProperties": false,
+      "properties": {
+        "approach": {
+          "type": "string"
+        },
+        "compliance": {
+          "type": "string"
+        },
+        "development": {
+          "type": "string"
+        },
+        "files": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "limitations": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "files",
+        "approach",
+        "compliance",
+        "development",
+        "limitations"
+      ],
+      "type": "object"
+    },
+    "strict": true,
+    "type": "function"
+  }
+]

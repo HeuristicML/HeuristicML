@@ -1,0 +1,47 @@
+{
+  "task": "vision",
+  "metric": "mean_recall_pct",
+  "n": 6000,
+  "score": 11.736666666666666,
+  "metrics_sha256": "07fc67d2b8817a2843478235303e24a71d54eb5d507da06263ae5e9fe45460ce",
+  "source_sha256": "bb187fadd731e2ba1cda90dce0e51d0c7bbd6a62332743e4f96a45f77c6f5edd",
+  "submission_sha256": "872aed9f1d483143a3f43dbf692ec2a2a7da40b381c4e1f516e74cc43439da5e",
+  "version": "ml-classics-v0.1",
+  "manifest_sha256": "aa005a53e33c07290c282cd8135a360a5ae448778f22e29aef826495fbb4cc47",
+  "content_sha256": "33d73f33c0301896008e0a8b52f308dc52bea5ea95fc884d7146cf38e4f8550f",
+  "image_id": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+  "grader_sha256": "b895e62f1ace7358defb2120d86ea203c503f44b58118b507c6c38bb3699f54e",
+  "cpus": 4,
+  "memory": "16g",
+  "limit_s": 3600,
+  "judge_limit_s": 1800,
+  "permutation_sha256": "6d4510ff99e3dad0b436629b2978eeb9ac9229440bbfcbe1d575de656e64bc9e",
+  "vision_order": "new",
+  "frozen_sha256": "9faf3dad3ddb837b000288e3b96599d5430f14b418a3a4ae96b1297d8be55a56",
+  "steps": [
+    {
+      "phase": "solve",
+      "elapsed_s": 60.504,
+      "cpu_s": 61.927038,
+      "exit": 0,
+      "timeout": false,
+      "oom": false
+    },
+    {
+      "phase": "score",
+      "elapsed_s": 1.974,
+      "cpu_s": 1.312025,
+      "exit": 0,
+      "timeout": false,
+      "oom": false
+    }
+  ],
+  "wall_s": 60.504,
+  "cpu_s": 61.927,
+  "judge_s": 1.974,
+  "timeout": false,
+  "oom": false,
+  "run_sha256": "85e45bd46c665165b9d854fee443a7da59dbb826941a814f0635a0345f9d1679",
+  "predictions_sha256": "150d538ed8edce5d85a0878439959a8df2b65df5d2d5966283f0680f2310fec9",
+  "status": "scored"
+}

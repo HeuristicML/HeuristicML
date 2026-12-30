@@ -1,0 +1,97 @@
+{
+  "config": "0fc86c0f1533b7fe6a8a5e597f38c7933d37ba343249c86c50a49ae14534e7d9",
+  "architecture": "672206cf0d5daa3847a401846da6aadf88309c290684c8a24ec63d3deb7c67b7",
+  "program": "e64140f35501a33712bf4adb6493d61136a8af7fc28bc0bdaef7e571d9ce3eb0",
+  "counts": {
+    "v1": {
+      "total": 8659677,
+      "groups": {
+        "dec_final_proj": 17,
+        "dec_pos_embed": 11264,
+        "decoder.cross_blocks.0": 198084,
+        "decoder.cross_blocks.1": 789188,
+        "decoder.self_blocks.0": 594268,
+        "decoder.upsample_layers": 295040,
+        "enc_pos_embed": 9856,
+        "encoder.blocks.0": 1086940,
+        "encoder.blocks.1": 4335708,
+        "encoder.down_layer_global_proj": 33024,
+        "encoder.down_layers": 132096,
+        "final_decoder": 750368,
+        "init_global_vectors": 1024,
+        "initial_encoder": 357008,
+        "z_proj": 65792
+      },
+      "tensors": 275,
+      "shapes_sha256": "9fb3117941c407c2cfafcc5f264251dd4e0ca9fc6009627c9abe23c87a2ad00b"
+    },
+    "joint": {
+      "total": 8659779,
+      "groups": {
+        "dec_final_proj": 119,
+        "dec_pos_embed": 11264,
+        "decoder.cross_blocks.0": 198084,
+        "decoder.cross_blocks.1": 789188,
+        "decoder.self_blocks.0": 594268,
+        "decoder.upsample_layers": 295040,
+        "enc_pos_embed": 9856,
+        "encoder.blocks.0": 1086940,
+        "encoder.blocks.1": 4335708,
+        "encoder.down_layer_global_proj": 33024,
+        "encoder.down_layers": 132096,
+        "final_decoder": 750368,
+        "init_global_vectors": 1024,
+        "initial_encoder": 357008,
+        "z_proj": 65792
+      },
+      "tensors": 275,
+      "shapes_sha256": "4e2d9e7c135d0200b91ebbb086f84311a7f9f506d256fb53e74223efefd8833f"
+    },
+    "depth2": {
+      "total": 18031189,
+      "groups": {
+        "dec_final_proj": 17,
+        "dec_pos_embed": 11264,
+        "decoder.cross_blocks.0": 396168,
+        "decoder.cross_blocks.1": 1578376,
+        "decoder.self_blocks.0": 1188536,
+        "decoder.self_blocks.1": 2367324,
+        "decoder.upsample_layers": 295040,
+        "enc_pos_embed": 9856,
+        "encoder.blocks.0": 2173880,
+        "encoder.blocks.1": 8671416,
+        "encoder.down_layer_global_proj": 33024,
+        "encoder.down_layers": 132096,
+        "final_decoder": 750368,
+        "init_global_vectors": 1024,
+        "initial_encoder": 357008,
+        "z_proj": 65792
+      },
+      "tensors": 505,
+      "shapes_sha256": "3bc6a0875b1974caf53ed18f17efe8d0ca7bc4900817d6a1fec63b099be5266b"
+    },
+    "depth2_first_self": {
+      "total": 20398513,
+      "groups": {
+        "dec_final_proj": 17,
+        "dec_pos_embed": 11264,
+        "decoder.cross_blocks.0": 396168,
+        "decoder.cross_blocks.1": 1578376,
+        "decoder.self_blocks.0": 1188536,
+        "decoder.self_blocks.1": 4734648,
+        "decoder.upsample_layers": 295040,
+        "enc_pos_embed": 9856,
+        "encoder.blocks.0": 2173880,
+        "encoder.blocks.1": 8671416,
+        "encoder.down_layer_global_proj": 33024,
+        "encoder.down_layers": 132096,
+        "final_decoder": 750368,
+        "init_global_vectors": 1024,
+        "initial_encoder": 357008,
+        "z_proj": 65792
+      },
+      "tensors": 541,
+      "shapes_sha256": "2c54ff3c6bd35da70f45c039120c0e22fb544e680400be3cb4fe3baf222dfaca"
+    }
+  }
+}

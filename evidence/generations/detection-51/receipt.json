@@ -1,0 +1,227 @@
+{
+  "effort": "high",
+  "eligibility": "eligible",
+  "max_output_per_response": 16000,
+  "model": "gpt-5.1-2025-11-13",
+  "name": "detection-51",
+  "parent": null,
+  "prompt_sha256": "a965a506a7020cb0c90056b41203daaa445fe19ab6aa869ce4f80eda00249a5b",
+  "replay": {
+    "framework_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "__main__.py": "12a0f2f03a540616f97a7084798f99b532726e47707b13c4bb9de2c9ba917d04",
+      "agent.py": "9a427455e63dd317a587258c933201418f1f945116c2fa4ab4069dfc7029f8d9",
+      "api.py": "5acb97d316dd52bc9391209c8a8a89949d58cf26908aeeae03117c93ca133478",
+      "box.py": "3dc1c407a7c0808934a2ec3089f2a2816436a107ed0c34bb65934e05aa3bd53d",
+      "evaluate.py": "5f93ceeae6230e75bc8f9998f61cd1b96530e5961394dad1938c2324768bfb5b",
+      "examples.py": "0fe8b215b07dfb8fbcc6df09deb640b6db49725989dc51def78f090caf66c8a9",
+      "external.py": "8878bcdb0057bc77d7376facdf626a61ff44ec8a865360a04b71c91058153070",
+      "report.py": "51bf5e547c97d38c1b6c2678ef5636882dfefc98dfe58007233d5fce37d89082"
+    },
+    "judge_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "manifest_sha256": "897759fec9202b8a5dc73cf53c11bbebaa3d96c91f8ef0cd0c9e7fd408ea2e55",
+    "metrics": {
+      "metric": "VOC2007 mAP@0.5 (%)",
+      "n": 4952,
+      "per_class": {
+        "aeroplane": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 285,
+          "tp": 0
+        },
+        "bicycle": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 337,
+          "tp": 0
+        },
+        "bird": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 459,
+          "tp": 0
+        },
+        "boat": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 263,
+          "tp": 0
+        },
+        "bottle": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 469,
+          "tp": 0
+        },
+        "bus": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 213,
+          "tp": 0
+        },
+        "car": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 1201,
+          "tp": 0
+        },
+        "cat": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 358,
+          "tp": 0
+        },
+        "chair": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 756,
+          "tp": 0
+        },
+        "cow": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 244,
+          "tp": 0
+        },
+        "diningtable": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 206,
+          "tp": 0
+        },
+        "dog": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 489,
+          "tp": 0
+        },
+        "horse": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 348,
+          "tp": 0
+        },
+        "motorbike": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 325,
+          "tp": 0
+        },
+        "person": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 4528,
+          "tp": 0
+        },
+        "pottedplant": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 480,
+          "tp": 0
+        },
+        "sheep": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 242,
+          "tp": 0
+        },
+        "sofa": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 239,
+          "tp": 0
+        },
+        "train": {
+          "ap": 0.0,
+          "fp": 0,
+          "ignored": 0,
+          "positives": 282,
+          "tp": 0
+        },
+        "tvmonitor": {
+          "ap": 3.409090909090909,
+          "fp": 8,
+          "ignored": 0,
+          "positives": 308,
+          "tp": 3
+        }
+      },
+      "score": 0.17045454545454547
+    },
+    "prediction_index_sha256": null,
+    "score_py_sha256": "69de7eaab0a3f9a127396e55cdc12332453028a57825d8b1716c4051bde9d987",
+    "solver_image": "sha256:1f8e7ca9745a3361c95bb2c97f01bb946c10db2c94aecc763c70b2b4b479f036",
+    "source_bytes": 15780,
+    "source_sha256": {
+      "main.py": "b7c7b1208da102d57e0b37fb10272497417678645481f0b958b8f3edb5919620",
+      "run.sh": "9f3e0c40afe31cc844ef422371145d12cc13a83eb1caf41e5c3b661755c541e7"
+    },
+    "stage": "scored",
+    "steps": [
+      {
+        "cpu_s": 1678.260526,
+        "cpus": 4,
+        "elapsed_s": 951.15,
+        "exit": 0,
+        "limit_s": 3600,
+        "memory": "16g",
+        "oom": false,
+        "phase": "solve",
+        "timeout": false
+      },
+      {
+        "cpu_s": 1.133227,
+        "cpus": 4,
+        "elapsed_s": 2.458,
+        "exit": 0,
+        "limit_s": 1800,
+        "memory": "16g",
+        "oom": false,
+        "phase": "score",
+        "timeout": false
+      }
+    ],
+    "task": "detection"
+  },
+  "review": "Included in the historical strict comparison.",
+  "task": "detection",
+  "turn_cap": 34,
+  "turn_submitted": 34,
+  "usage": {
+    "api_seconds": 659.72,
+    "charge": 0.8591132,
+    "dev_cpu_missing": 2,
+    "dev_shell": 33,
+    "dev_shell_cpu_seconds": 2277.65,
+    "dev_shell_failed": 5,
+    "dev_shell_seconds": 3842.72,
+    "dev_timeouts": 2,
+    "incomplete": 0,
+    "input_tokens": 1372324,
+    "output_tokens": 45094,
+    "reasoning_tokens": 17751,
+    "requests": 34,
+    "reserve": 0
+  },
+  "usd_cap": 30.0,
+  "version": "51"
+}

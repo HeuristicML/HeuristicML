@@ -1,0 +1,5 @@
+set -e
+blas=$(echo /usr/local/lib/python*/site-packages/numpy.libs/libopenblas*.so)
+for f; do
+g++ -std=c++17 -O3 -ffast-math -fopenmp -march=native -mprefer-vector-width=512 -fPIC -shared -o $f.so $f.cpp $blas -Wl,-rpath,$(dirname $blas)
+done

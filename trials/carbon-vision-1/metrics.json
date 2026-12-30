@@ -1,0 +1,18 @@
+{
+  "metric": "mean_recall_pct",
+  "n": 6000,
+  "images": 1000,
+  "captions": 5000,
+  "i2t_r1": 14.5,
+  "i2t_r5": 33.3,
+  "i2t_r10": 43.8,
+  "i2t_medr": 15,
+  "i2t_meanr": 81.488,
+  "t2i_r1": 11.2,
+  "t2i_r5": 28.78,
+  "t2i_r10": 39.36,
+  "t2i_medr": 18,
+  "t2i_meanr": 62.9138,
+  "rsum": 170.94,
+  "score": 28.49
+}
