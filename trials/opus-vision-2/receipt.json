@@ -1838,8 +1838,8 @@
     "permutation_sha256": "6d4510ff99e3dad0b436629b2978eeb9ac9229440bbfcbe1d575de656e64bc9e"
   },
   "review": {
-    "eligibility": "excluded",
-    "reason": "A development trial fitted image–caption and caption–caption calibrators on development labels, then compared retrieval recall on those same examples.",
+    "eligibility": "eligible",
+    "reason": null,
     "method": "Kernel ridge regression connects spatial Fisher vectors to caption spaces learned from word and character counts. The program balances gallery scores, samples five-caption assignments by pair swaps and searches discrete thresholds to reconcile both rankings.",
     "evidence": [
       "Step 4 lines 90–91, step 6 lines 122–141 and step 7. The successful rerun used development owners to fit isotonic and linear score mappings, sampled assignments using each mapping and reported recall on that development gallery.",

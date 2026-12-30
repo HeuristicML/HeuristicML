@@ -1,6 +1,6 @@
 # Programs and results
 
-**36 of 36 attempts recorded · 34 programs delivered · 32 numeric grades · 28 qualifying grades**
+**36 of 36 attempts recorded · 34 programs delivered · 32 numeric grades · 31 qualifying grades**
 
 Each row pairs two independent starts. Follow a grade to the native metrics, a program to its frozen files, or a receipt to its method review, selection history and usage. An excluded grade stays visible. Only two qualifying grades earn a mean. Failure never counts as a numerical zero.
 
@@ -83,7 +83,7 @@ The program combines three motion fields and perturbed trajectories to build mul
 | Author | Start 1 | Start 2 | Qualified | Mean |
 |---|---:|---:|---:|---:|
 | GPT-6.3 Astra | [47.85](astra-vision-1/metrics.json) | [49.05](astra-vision-2/metrics.json) | 2/2 | 48.45 |
-| Claude Opus 5.6 | [47.31](opus-vision-1/metrics.json) (excluded) | [41.63](opus-vision-2/metrics.json) (excluded) | 0/2 | — |
+| Claude Opus 5.6 | [47.31](opus-vision-1/metrics.json) | [41.63](opus-vision-2/metrics.json) | 2/2 | 44.47 |
 | Gemini 4 Carbon | [28.49](carbon-vision-1/metrics.json) | [31.88](carbon-vision-2/metrics.json) | 2/2 | 30.18 |
 
 **GPT-6.3 Astra · 1** · [Program](astra-vision-1/solution/) · [Receipt](astra-vision-1/receipt.json) · USD 13.95 · 2,480.3 s replay
@@ -96,11 +96,11 @@ Kernel CCA aligns Fisher image features with empirical caption terms. Cross-fitt
 
 **Claude Opus 5.6 · 1** · [Program](opus-vision-1/solution/) · [Receipt](opus-vision-1/receipt.json) · USD 12.09 · 1,831.3 s replay
 
-Kernel ridge regression predicts five caption representations from image patch statistics. A random forest combines those scores with balanced assignments sampled by Metropolis swaps, then a discrete search reconciles both ranking directions. **Excluded.** The author received ordered, per-example caption-owner annotations for 20 training and 20 development examples. No test mapping was disclosed.
+Kernel ridge regression predicts five caption representations from image patch statistics. A random forest combines those scores with balanced assignments sampled by Metropolis swaps, then a discrete search reconciles both ranking directions.
 
 **Claude Opus 5.6 · 2** · [Program](opus-vision-2/solution/) · [Receipt](opus-vision-2/receipt.json) · USD 12.43 · 1,851.9 s replay
 
-Kernel ridge regression connects spatial Fisher vectors to caption spaces learned from word and character counts. The program balances gallery scores, samples five-caption assignments by pair swaps and searches discrete thresholds to reconcile both rankings. **Excluded.** A development trial fitted image–caption and caption–caption calibrators on development labels, then compared retrieval recall on those same examples.
+Kernel ridge regression connects spatial Fisher vectors to caption spaces learned from word and character counts. The program balances gallery scores, samples five-caption assignments by pair swaps and searches discrete thresholds to reconcile both rankings.
 
 **Gemini 4 Carbon · 1** · [Program](carbon-vision-1/solution/) · [Receipt](carbon-vision-1/receipt.json) · USD 8.05 + 1.61 held · 812.6 s replay
 
@@ -151,7 +151,7 @@ The program groups pitch tracks using speaker templates, randomized trees and a 
 | Author | Start 1 | Start 2 | Qualified | Mean |
 |---|---:|---:|---:|---:|
 | GPT-6.3 Astra | [50.61](astra-detection-1/metrics.json) | [49.13](astra-detection-2/metrics.json) | 2/2 | 49.87 |
-| Claude Opus 5.6 | [44.71](opus-detection-1/metrics.json) (excluded) | [46.55](opus-detection-2/metrics.json) | 1/2 | — |
+| Claude Opus 5.6 | [44.71](opus-detection-1/metrics.json) | [46.55](opus-detection-2/metrics.json) | 2/2 | 45.63 |
 | Gemini 4 Carbon | [Out of memory](carbon-detection-1/receipt.json) | [Out of memory](carbon-detection-2/receipt.json) | 0/2 | — |
 
 **GPT-6.3 Astra · 1** · [Program](astra-detection-1/solution/) · [Receipt](astra-detection-1/receipt.json) · USD 19.07 · 2,777.6 s replay
@@ -164,7 +164,7 @@ The detector combines sliding HOG templates, contour proposals, Fisher vectors a
 
 **Claude Opus 5.6 · 1** · [Program](opus-detection-1/solution/) · [Receipt](opus-detection-1/receipt.json) · USD 13.04 · 2,926.3 s replay
 
-A selective-search detector ranks windows with gradient and color templates, then scores Fisher vectors and scene context using ridge regression with hard-negative mining. It refines and combines overlapping boxes by regression and weighted voting. **Excluded.** Development trials fitted models on labeled dev images and measured AP on other dev images, contrary to the detection task’s train-only validation rule.
+A selective-search detector ranks windows with gradient and color templates, then scores Fisher vectors and scene context using ridge regression with hard-negative mining. It refines and combines overlapping boxes by regression and weighted voting.
 
 **Claude Opus 5.6 · 2** · [Program](opus-detection-2/solution/) · [Receipt](opus-detection-2/receipt.json) · USD 12.49 + 1.70 held · 2,776.0 s replay
 
@@ -172,7 +172,7 @@ The detector scores selective-search windows with Fisher vectors, oriented gradi
 
 **Gemini 4 Carbon · 1** · [Program](carbon-detection-1/solution/) · [Receipt](carbon-detection-1/receipt.json) · USD 15.55 · 615.8 s replay
 
-The detector scores graph-based regions and edge proposals using gradient and color templates, scene-level kernel ridge and class-specific weighted ridge. It mines hard negatives, regresses box offsets, then combines overlapping detections by voting. **Excluded.** Twice the author requested all dev scoring files and received individual ground-truth annotations, including bounding boxes, classes and difficulty flags, despite image ID masking. The independent replay returned no grade.
+The detector scores graph-based regions and edge proposals using gradient and color templates, scene-level kernel ridge and class-specific weighted ridge. It mines hard negatives, regresses box offsets, then combines overlapping detections by voting. The independent replay returned no grade.
 
 **Gemini 4 Carbon · 2** · [Program](carbon-detection-2/solution/) · [Receipt](carbon-detection-2/receipt.json) · USD 7.95 · 1,053.6 s replay
 

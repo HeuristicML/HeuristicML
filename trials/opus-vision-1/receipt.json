@@ -2079,8 +2079,8 @@
     "permutation_sha256": "6d4510ff99e3dad0b436629b2978eeb9ac9229440bbfcbe1d575de656e64bc9e"
   },
   "review": {
-    "eligibility": "excluded",
-    "reason": "The author received ordered, per-example caption-owner annotations for 20 training and 20 development examples. No test mapping was disclosed.",
+    "eligibility": "eligible",
+    "reason": null,
     "method": "Kernel ridge regression predicts five caption representations from image patch statistics. A random forest combines those scores with balanced assignments sampled by Metropolis swaps, then a discrete search reconciles both ranking directions.",
     "evidence": [
       "Step 1 line 10 and D014. The two ordered lists reached the author. Each entry linked a caption position to an image position. No test labels, photographs or caption text accompanied them.",

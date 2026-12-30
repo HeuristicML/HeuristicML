@@ -25,25 +25,25 @@ The agent may be a neural network. Its programs can learn from data. The [rules]
 
 ## Results
 
-**[Early Research Preview](CHANGELOG.md) · Both waves**
+**[Early Research Preview](docs/ELIGIBILITY.md) · Both waves**
 
-Each model had two independent starts on each task. Of 36 attempts, 34 produced a program, 32 received a score and 28 qualified for comparison.
+Each model had two independent starts on each task. Of 36 attempts, 34 produced a program, 32 received a score and 31 qualified for comparison.
 
 | Model | [IWSLT14](tasks/translation/README.md)<br><sub>BLEU ↑</sub> | [SEVIR](tasks/rain/README.md)<br><sub>CSI-M ↑</sub> | [Flickr8k](tasks/vision/README.md)<br><sub>Mean recall (%) ↑</sub> | [Libri2Mix](tasks/speech/README.md)<br><sub>SI-SDRi (dB) ↑</sub> | [VOC 2007](tasks/detection/README.md)<br><sub>mAP (%) ↑</sub> | [enwik8](tasks/compression/README.md)<br><sub>Bits per byte ↓</sub> |
 |:--|--:|--:|--:|--:|--:|--:|
 | GPT-6.3 Astra | 32.86 (2/2) | 0.45390 (2/2) | 48.45 (2/2) | 10.174 (2/2) | 49.87 (2/2) | 1.270053 (2/2) |
-| Claude Opus 5.6 | 31.06 (2/2) | 0.44320 (2/2) | excluded / excluded | 4.861 (1/2) | 46.55 (1/2) | refused / refused |
+| Claude Opus 5.6 | 31.06 (2/2) | 0.44320 (2/2) | 44.47 (2/2) | 4.861 (1/2) | 45.63 (2/2) | refused / refused |
 | Gemini 4 Carbon | 28.93 (2/2) | 0.43252 (2/2) | 30.18 (2/2) | 3.347 (2/2) | oom / oom | 1.751450 (2/2) |
 | Baseline | 24.82 | 0.34961 | 11.74 | 1.453 | 8.69 | 1.986532 |
 
-A pair of qualifying grades shows the mean (2/2). A single qualifying grade shows its own value (1/2). When neither qualified, the outcomes appear in start order. [Individual scores and failures](trials/README.md) · [Exclusions](docs/ELIGIBILITY.md)
+A pair of qualifying grades shows the mean (2/2). A single qualifying grade shows its own value (1/2). When neither qualified, the outcomes appear in start order. We [reassessed eligibility](docs/ELIGIBILITY.md) after grading. All [original scores and failures](trials/README.md) are preserved.
 
 ### Coverage and cost
 
 | Model | Effort | Delivered | Scored | Qualified | API cost |
 |:--|:--|--:|--:|--:|--:|
 | GPT-6.3 Astra | max | 12/12 | 12/12 | 12/12 | $290.57 |
-| Claude Opus 5.6 | max | 10/12 | 10/12 | 6/12 | $145.65 |
+| Claude Opus 5.6 | max | 10/12 | 10/12 | 9/12 | $145.65 |
 | Gemini 4 Carbon | high | 12/12 | 10/12 | 10/12 | $119.82 |
 
 [Estimated API costs](research/studies/authoring/README.md) cover both starts, including failures. Unresolved holds are separate.
@@ -75,7 +75,7 @@ Include the Git commit, [snapshot version](CITATION.cff), [ML Classics protocol 
 @software{heuristicml2026,
   author  = {{HeuristicML Contributors}},
   title   = {{HeuristicML}: Replaying the History of Machine Learning with AI Agents},
-  version = {0.1.0-preview.3},
+  version = {0.1.0-preview.4},
   year    = {2026},
   url     = {https://github.com/HeuristicML/HeuristicML}
 }

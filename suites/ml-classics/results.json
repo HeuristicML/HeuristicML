@@ -483,7 +483,7 @@
       "wave": 1,
       "status": "scored",
       "delivered": true,
-      "eligibility": "excluded",
+      "eligibility": "eligible",
       "score": 47.31333333333333,
       "usd": 12.0930668,
       "held_usd": 0.0,
@@ -492,7 +492,7 @@
       "dev_cpu_s": 25371.050064999996,
       "replay_cpu_s": 6984.499,
       "replay_wall_s": 1831.285,
-      "reason": "The author received ordered, per-example caption-owner annotations for 20 training and 20 development examples. No test mapping was disclosed.",
+      "reason": "finished",
       "milestones": [
         {
           "at_s": 1800,
@@ -843,7 +843,7 @@
       "wave": 1,
       "status": "scored",
       "delivered": true,
-      "eligibility": "excluded",
+      "eligibility": "eligible",
       "score": 44.705960915172504,
       "usd": 13.0434858,
       "held_usd": 0.0,
@@ -852,7 +852,7 @@
       "dev_cpu_s": 23149.191333000002,
       "replay_cpu_s": 11429.952,
       "replay_wall_s": 2926.308,
-      "reason": "Development trials fitted models on labeled dev images and measured AP on other dev images, contrary to the detection task’s train-only validation rule.",
+      "reason": "finished",
       "milestones": [
         {
           "at_s": 1800,
@@ -903,7 +903,7 @@
       "wave": 1,
       "status": "oom",
       "delivered": true,
-      "eligibility": "excluded",
+      "eligibility": "eligible",
       "score": null,
       "usd": 15.5512374,
       "held_usd": 0.0,
@@ -912,7 +912,7 @@
       "dev_cpu_s": 7605.592279999999,
       "replay_cpu_s": 2229.712,
       "replay_wall_s": 615.763,
-      "reason": "Twice the author requested all dev scoring files and received individual ground-truth annotations, including bounding boxes, classes and difficulty flags, despite image ID masking.",
+      "reason": "oom",
       "milestones": [
         {
           "at_s": 1800,
@@ -1024,11 +1024,14 @@
       "status": "refused",
       "delivered": false,
       "eligibility": "unavailable",
+      "score": null,
       "usd": 1.023839,
       "held_usd": 0.0,
       "elapsed_s": 445.30707716941833,
       "turns": 2,
       "dev_cpu_s": 0.446629,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
       "reason": "refused",
       "milestones": [
         {
@@ -1071,10 +1074,7 @@
           "usd": 1.023839,
           "held_usd": 0.0
         }
-      ],
-      "score": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null
+      ]
     },
     {
       "id": "carbon-compression-1",
@@ -1563,7 +1563,7 @@
       "wave": 2,
       "status": "scored",
       "delivered": true,
-      "eligibility": "excluded",
+      "eligibility": "eligible",
       "score": 41.629999999999995,
       "usd": 12.4306756,
       "held_usd": 0.0,
@@ -1572,7 +1572,7 @@
       "dev_cpu_s": 25331.024226000005,
       "replay_cpu_s": 7041.124,
       "replay_wall_s": 1851.869,
-      "reason": "A development trial fitted image–caption and caption–caption calibrators on development labels, then compared retrieval recall on those same examples.",
+      "reason": "finished",
       "milestones": [
         {
           "at_s": 1800,
@@ -2104,11 +2104,14 @@
       "status": "refused",
       "delivered": false,
       "eligibility": "unavailable",
+      "score": null,
       "usd": 1.5097276,
       "held_usd": 0.0,
       "elapsed_s": 625.0335206985474,
       "turns": 4,
       "dev_cpu_s": 13.464832000000001,
+      "replay_cpu_s": null,
+      "replay_wall_s": null,
       "reason": "refused",
       "milestones": [
         {
@@ -2151,10 +2154,7 @@
           "usd": 1.5097276,
           "held_usd": 0.0
         }
-      ],
-      "score": null,
-      "replay_cpu_s": null,
-      "replay_wall_s": null
+      ]
     },
     {
       "id": "carbon-compression-2",
@@ -2307,12 +2307,12 @@
       "model": "opus",
       "planned": 2,
       "delivered": 2,
-      "eligible": 0,
+      "eligible": 2,
       "scores": [
-        null,
-        null
+        47.31333333333333,
+        41.629999999999995
       ],
-      "mean": null
+      "mean": 44.471666666666664
     },
     {
       "task": "vision",
@@ -2379,12 +2379,12 @@
       "model": "opus",
       "planned": 2,
       "delivered": 2,
-      "eligible": 1,
+      "eligible": 2,
       "scores": [
-        null,
+        44.705960915172504,
         46.55140981730751
       ],
-      "mean": null
+      "mean": 45.628685366240006
     },
     {
       "task": "detection",

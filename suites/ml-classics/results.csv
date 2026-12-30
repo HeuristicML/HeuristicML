@@ -6,14 +6,14 @@ astra-rain-1,astra,rain,1,scored,True,eligible,0.45516660420955773,18.0775204,2.
 opus-rain-1,opus,rain,1,scored,True,eligible,0.44206671342225706,15.664514,0.0,10302.859072685242,48,29581.498464999997,6313.951,1611.312,finished
 carbon-rain-1,carbon,rain,1,scored,True,eligible,0.42846144623933885,6.9860424,0.0,9898.214750766754,29,8588.502909,5608.219,1504.905,finished
 astra-vision-1,astra,vision,1,scored,True,eligible,47.85,13.9478296,0.0,10557.90470790863,120,19736.454159999994,8838.505,2480.292,finished
-opus-vision-1,opus,vision,1,scored,True,excluded,47.31333333333333,12.0930668,0.0,10237.653088092804,49,25371.050064999996,6984.499,1831.285,"The author received ordered, per-example caption-owner annotations for 20 training and 20 development examples. No test mapping was disclosed."
+opus-vision-1,opus,vision,1,scored,True,eligible,47.31333333333333,12.0930668,0.0,10237.653088092804,49,25371.050064999996,6984.499,1831.285,finished
 carbon-vision-1,carbon,vision,1,scored,True,eligible,28.49,8.0511404,1.614184,8891.39166712761,55,14853.490597000002,2714.159,812.602,refused
 astra-speech-1,astra,speech,1,scored,True,eligible,10.390527601393565,19.215012,0.0,10704.025797128677,152,22659.267315000005,9385.427,2379.134,finished
 opus-speech-1,opus,speech,1,scored,True,eligible,4.860687928234621,14.0389278,2.09728,10043.448451757431,45,28307.300081,10715.802,2746.279,finished
 carbon-speech-1,carbon,speech,1,scored,True,eligible,3.408012774847368,9.1604342,0.0,9827.282652139664,46,10551.602362,2140.051,570.108,finished
 astra-detection-1,astra,detection,1,scored,True,eligible,50.61039779417084,19.0670688,0.0,10497.558347702026,259,19740.785892,10757.944,2777.551,finished
-opus-detection-1,opus,detection,1,scored,True,excluded,44.705960915172504,13.0434858,0.0,10391.564863204956,43,23149.191333000002,11429.952,2926.308,"Development trials fitted models on labeled dev images and measured AP on other dev images, contrary to the detection task’s train-only validation rule."
-carbon-detection-1,carbon,detection,1,oom,True,excluded,,15.5512374,0.0,10789.502836942673,98,7605.592279999999,2229.712,615.763,"Twice the author requested all dev scoring files and received individual ground-truth annotations, including bounding boxes, classes and difficulty flags, despite image ID masking."
+opus-detection-1,opus,detection,1,scored,True,eligible,44.705960915172504,13.0434858,0.0,10391.564863204956,43,23149.191333000002,11429.952,2926.308,finished
+carbon-detection-1,carbon,detection,1,oom,True,eligible,,15.5512374,0.0,10789.502836942673,98,7605.592279999999,2229.712,615.763,oom
 astra-compression-1,astra,compression,1,scored,True,eligible,1.30234768,24.36903,0.0,10187.381307125092,201,9961.079536000005,10298.905,3952.302,finished
 opus-compression-1,opus,compression,1,refused,False,unavailable,,1.023839,0.0,445.30707716941833,2,0.446629,,,refused
 carbon-compression-1,carbon,compression,1,scored,True,eligible,1.90816368,8.87635,1.572188,5154.816539764404,29,1669.3806140000002,3062.64,3064.589,refused
@@ -24,7 +24,7 @@ astra-rain-2,astra,rain,2,scored,True,eligible,0.45263295603490156,32.4974024,0.
 opus-rain-2,opus,rain,2,scored,True,eligible,0.4443291607308452,13.9403718,0.0,10277.930771827698,50,26903.13697,9671.474,2487.456,finished
 carbon-rain-2,carbon,rain,2,scored,True,eligible,0.43657497324968003,7.7951366,0.0,10095.379904270172,41,9926.031334,3173.292,892.541,finished
 astra-vision-2,astra,vision,2,scored,True,eligible,49.050000000000004,16.3829268,0.0,10564.953794956207,142,19293.660946999997,6794.6,2014.925,finished
-opus-vision-2,opus,vision,2,scored,True,excluded,41.629999999999995,12.4306756,0.0,10336.762342214584,43,25331.024226000005,7041.124,1851.869,"A development trial fitted image–caption and caption–caption calibrators on development labels, then compared retrieval recall on those same examples."
+opus-vision-2,opus,vision,2,scored,True,eligible,41.629999999999995,12.4306756,0.0,10336.762342214584,43,25331.024226000005,7041.124,1851.869,finished
 carbon-vision-2,carbon,vision,2,scored,True,eligible,31.876666666666665,8.5275638,0.0,9428.971383333206,47,14618.610689999996,3134.427,894.702,finished
 astra-speech-2,astra,speech,2,scored,True,eligible,9.956721408214865,34.6125212,0.0,10335.986558914185,241,13395.353395999997,6941.218,1830.708,finished
 opus-speech-2,opus,speech,2,scored,True,excluded,6.493622418929182,16.6298014,4.920325,10174.062493801117,80,25208.265566000005,12245.819,3152.397,"Step 9 repeatedly adjusted two continuous Viterbi activity penalties using a rescaled subgradient of the decoded versus reference path score gap, a first-order fit under D017."

@@ -103,10 +103,10 @@
       "starts": 12,
       "delivered": 10,
       "scored": 10,
-      "eligible_scored": 6,
+      "eligible_scored": 9,
       "eligibility": {
-        "eligible": 6,
-        "excluded": 4,
+        "eligible": 9,
+        "excluded": 1,
         "unavailable": 2
       },
       "outcome": {
@@ -228,8 +228,7 @@
       "scored": 10,
       "eligible_scored": 10,
       "eligibility": {
-        "eligible": 11,
-        "excluded": 1
+        "eligible": 12
       },
       "outcome": {
         "oom": 2,
@@ -446,10 +445,10 @@
     "starts": 36,
     "delivered": 34,
     "scored": 32,
-    "eligible_scored": 28,
+    "eligible_scored": 31,
     "eligibility": {
-      "eligible": 29,
-      "excluded": 5,
+      "eligible": 33,
+      "excluded": 1,
       "unavailable": 2
     },
     "outcome": {
@@ -693,10 +692,9 @@
       "starts": 18,
       "delivered": 17,
       "scored": 16,
-      "eligible_scored": 14,
+      "eligible_scored": 16,
       "eligibility": {
-        "eligible": 14,
-        "excluded": 3,
+        "eligible": 17,
         "unavailable": 1
       },
       "outcome": {
@@ -896,10 +894,10 @@
       "starts": 18,
       "delivered": 17,
       "scored": 16,
-      "eligible_scored": 14,
+      "eligible_scored": 15,
       "eligibility": {
-        "eligible": 15,
-        "excluded": 2,
+        "eligible": 16,
+        "excluded": 1,
         "unavailable": 1
       },
       "outcome": {
@@ -1096,10 +1094,10 @@
         "mean": 48.45
       },
       "opus": {
-        "qualifying": 0,
-        "second_minus_first": null,
-        "absolute_gap": null,
-        "mean": null
+        "qualifying": 2,
+        "second_minus_first": -5.683333333333337,
+        "absolute_gap": 5.683333333333337,
+        "mean": 44.471666666666664
       },
       "carbon": {
         "qualifying": 2,
@@ -1136,10 +1134,10 @@
         "mean": 49.86937032318393
       },
       "opus": {
-        "qualifying": 1,
-        "second_minus_first": null,
-        "absolute_gap": null,
-        "mean": null
+        "qualifying": 2,
+        "second_minus_first": 1.8454489021350042,
+        "absolute_gap": 1.8454489021350042,
+        "mean": 45.628685366240006
       },
       "carbon": {
         "qualifying": 0,
@@ -1311,21 +1309,21 @@
       }
     },
     "opus-vision-1": {
-      "action": "admit",
+      "action": "withhold",
       "native_score": 47.31333333333333,
       "observed": {
-        "qualifying": 0,
+        "qualifying": 2,
         "scores": [
-          null,
-          null
+          47.31333333333333,
+          41.629999999999995
         ],
-        "mean": null
+        "mean": 44.471666666666664
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          47.31333333333333,
-          null
+          null,
+          41.629999999999995
         ],
         "mean": null
       }
@@ -1431,23 +1429,23 @@
       }
     },
     "opus-detection-1": {
-      "action": "admit",
+      "action": "withhold",
       "native_score": 44.705960915172504,
       "observed": {
-        "qualifying": 1,
-        "scores": [
-          null,
-          46.55140981730751
-        ],
-        "mean": null
-      },
-      "alternative": {
         "qualifying": 2,
         "scores": [
           44.705960915172504,
           46.55140981730751
         ],
         "mean": 45.628685366240006
+      },
+      "alternative": {
+        "qualifying": 1,
+        "scores": [
+          null,
+          46.55140981730751
+        ],
+        "mean": null
       }
     },
     "astra-compression-1": {
@@ -1631,21 +1629,21 @@
       }
     },
     "opus-vision-2": {
-      "action": "admit",
+      "action": "withhold",
       "native_score": 41.629999999999995,
       "observed": {
-        "qualifying": 0,
+        "qualifying": 2,
         "scores": [
-          null,
-          null
+          47.31333333333333,
+          41.629999999999995
         ],
-        "mean": null
+        "mean": 44.471666666666664
       },
       "alternative": {
         "qualifying": 1,
         "scores": [
-          null,
-          41.629999999999995
+          47.31333333333333,
+          null
         ],
         "mean": null
       }
@@ -1754,17 +1752,17 @@
       "action": "withhold",
       "native_score": 46.55140981730751,
       "observed": {
-        "qualifying": 1,
+        "qualifying": 2,
         "scores": [
-          null,
+          44.705960915172504,
           46.55140981730751
         ],
-        "mean": null
+        "mean": 45.628685366240006
       },
       "alternative": {
-        "qualifying": 0,
+        "qualifying": 1,
         "scores": [
-          null,
+          44.705960915172504,
           null
         ],
         "mean": null

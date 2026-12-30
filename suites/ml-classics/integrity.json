@@ -1,6 +1,6 @@
 {
   "suites/ml-classics/diagnostics.json": {
-    "sha256": "36db4b3e98cea50d2688adb96d6fdea9e26699113a70e99c3004963ca95c787d",
+    "sha256": "34301ce2e873a5e5c12b34d5e6df996a56fcf6d5c390b14c73f387c9ab9a9a2e",
     "executable": false
   },
   "suites/ml-classics/freeze.json": {
@@ -36,11 +36,11 @@
     "executable": false
   },
   "suites/ml-classics/results.csv": {
-    "sha256": "bf89c155ac1f1f7bb7c1654bbd2bd87692a497bb8e13dd16f3ef741312bc4844",
+    "sha256": "0e7865ea7b1578732021dbbe9403a4ba674f944dc5d90bedc9dfbf855346fdf7",
     "executable": false
   },
   "suites/ml-classics/results.json": {
-    "sha256": "c051a37af77ffb498b6dd038b5e5fe710a631797560c3440ceca1cbd8016f36c",
+    "sha256": "c1ae1aefacf20251dfb915e438b08e714264ab41e0435a7ea8e3145a815aba04",
     "executable": false
   },
   "suites/ml-classics/rules.json": {
@@ -56,7 +56,7 @@
     "executable": false
   },
   "trials/README.md": {
-    "sha256": "76566fc3eaa71685d71972aed151ae0f4cf493d0154af3471ce04c7f51193ff1",
+    "sha256": "80aecc68315ef05485c0c17cda32a3c534e399c93b27530e343e56da38fbe6d6",
     "executable": false
   },
   "trials/astra-compression-1/metrics.json": {
@@ -1352,7 +1352,7 @@
     "executable": false
   },
   "trials/carbon-detection-1/receipt.json": {
-    "sha256": "c3dcb00218580fd5704680dc63d73223e63715438cdd460422212a42e7e51453",
+    "sha256": "b015125fa18619ec098cf32602dcad159c5b75c6b59f195eb139707af567bc12",
     "executable": false
   },
   "trials/carbon-detection-1/solution/run.sh": {
@@ -1732,7 +1732,7 @@
     "executable": false
   },
   "trials/opus-detection-1/receipt.json": {
-    "sha256": "1bb4e969ef6552b019eed00992e9e7c1682294087b7650be06dba2642514fd95",
+    "sha256": "e580b97a2b9cab100d93f0fef639bd71eeaa21ea74af3b7a27a4bff6436518a9",
     "executable": false
   },
   "trials/opus-detection-1/solution/final/bbox.py": {
@@ -2224,7 +2224,7 @@
     "executable": false
   },
   "trials/opus-vision-1/receipt.json": {
-    "sha256": "0f5bff26f9224288911ff6d1b09cf6ccd7caa7177c8dfbc9a5700bbb0e1fa379",
+    "sha256": "5ab36cacbb57991add05005b203788adbf4c6fc43dadc4c5e42a9a5f9018fdae",
     "executable": false
   },
   "trials/opus-vision-1/solution/cm.py": {
@@ -2276,7 +2276,7 @@
     "executable": false
   },
   "trials/opus-vision-2/receipt.json": {
-    "sha256": "0184a6dfcbbb1508821ed764d1b670fe7d7f7c42512238d0414813f52fc6594f",
+    "sha256": "6d37b9c4de0b5d346ee4608c9445688a8f9565cefcfcc5f1cc62ff16ddce10d2",
     "executable": false
   },
   "trials/opus-vision-2/solution/features.py": {

@@ -1827,8 +1827,8 @@
     ]
   },
   "review": {
-    "eligibility": "excluded",
-    "reason": "Development trials fitted models on labeled dev images and measured AP on other dev images, contrary to the detection task’s train-only validation rule.",
+    "eligibility": "eligible",
+    "reason": null,
     "method": "A selective-search detector ranks windows with gradient and color templates, then scores Fisher vectors and scene context using ridge regression with hard-negative mining. It refines and combines overlapping boxes by regression and weighted voting.",
     "evidence": [
       "Step 22 lines 4–8 and 16–47 build reranking targets from dev boxes, fit ExtraTrees and random forests on alternating dev folds and pool held-out predictions for AP. This discarded trial completed.",

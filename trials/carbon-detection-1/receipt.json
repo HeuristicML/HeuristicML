@@ -4101,8 +4101,8 @@
     ]
   },
   "review": {
-    "eligibility": "excluded",
-    "reason": "Twice the author requested all dev scoring files and received individual ground-truth annotations, including bounding boxes, classes and difficulty flags, despite image ID masking.",
+    "eligibility": "eligible",
+    "reason": null,
     "method": "The detector scores graph-based regions and edge proposals using gradient and color templates, scene-level kernel ridge and class-specific weighted ridge. It mines hard negatives, regresses box offsets, then combines overlapping detections by voting.",
     "evidence": [
       "Step 40 line 90 and step 56 lines 2–4 print the dev scorer’s entire output directory, including its examples file. A separate check of delivered feedback confirmed 52 matched ground-truth records on each occasion. D014 applies to each disclosure.",

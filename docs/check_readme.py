@@ -37,7 +37,7 @@ def results(data, summary):
         return f"{score:.{digits}f} ({len(valid)}/2)"
 
     lines = [
-        "**[Early Research Preview](CHANGELOG.md) · Both waves**",
+        "**[Early Research Preview](docs/ELIGIBILITY.md) · Both waves**",
         "",
         f"Each model had two independent starts on each task. Of 36 attempts, {total['delivered']} produced a program, "
         f"{total['scored']} received a score and {total['eligible_scored']} qualified for comparison.",
@@ -58,7 +58,7 @@ def results(data, summary):
             line(["Baseline"] + [f"{data['baselines'][k]:.{d}f}" for k, (_, _, d) in TASKS.items()]),
             "",
             "A pair of qualifying grades shows the mean (2/2). A single qualifying grade shows its own value (1/2). "
-            "When neither qualified, the outcomes appear in start order. [Individual scores and failures](trials/README.md) · [Exclusions](docs/ELIGIBILITY.md)",
+            "When neither qualified, the outcomes appear in start order. We [reassessed eligibility](docs/ELIGIBILITY.md) after grading. All [original scores and failures](trials/README.md) are preserved.",
             "",
             "### Coverage and cost",
             "",
