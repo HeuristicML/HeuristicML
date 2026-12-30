@@ -1,4 +1,4 @@
-name: ML Classics preview
+name: Verify ML Classics
 
 on:
   push:
@@ -29,16 +29,11 @@ jobs:
       - name: Verify every attempt in the published waves
         run: |
           python3 -B evidence/verify.py
-          python3 -B docs/check_readme.py
+          python3 -B verify.py
+          if [ -f docs/check_readme.py ]; then python3 -B docs/check_readme.py; fi
           python3 -B research/studies/reproductions/verify.py
           python3 -B research/studies/authoring/summarize.py --check research/studies/authoring/summary.json
           python3 -B research/studies/authoring/catalogue.py --check
-      - name: Report outstanding acceptance replays
-        if: github.ref_type != 'tag' && hashFiles('research/studies/authoring/rebuilds.json') == ''
-        run: echo 'Original grades checked. Release verification awaits the separate replay record.' >> "$GITHUB_STEP_SUMMARY"
-      - name: Verify complete release including acceptance replays
-        if: github.ref_type == 'tag' || hashFiles('research/studies/authoring/rebuilds.json') != ''
-        run: python3 -B verify.py
       - name: Test release coverage and the controller
         run: |
           python3 -B -m unittest discover -s tests -v

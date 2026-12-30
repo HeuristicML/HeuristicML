@@ -2,17 +2,7 @@
 
 You can check the numerical evidence without executing any submitted program. Use a separate trusted Docker host to reproduce predictions or run a new model. Keep raw data, cases, logs and provider handles local. See [data terms](../DATA.md) and [execution precautions](../SECURITY.md).
 
-## Check the first wave
-
-This preview contains the original blind evaluations. From the repository root, run the following with Python 3.10 or newer on Linux or macOS.
-
-```sh
-python3 -B docs/check_readme.py
-```
-
-This checks the [18 attempts](../trials/README.md), submission digests, method decisions, baselines, costs and the two tables in the [README](../README.md). A second replay from a fresh checkout is still under way. The complete release verification below requires [those records](../research/studies/authoring/ACCEPTANCE.md). The original grades stand even if a second run produces different predictions.
-
-## 1. Verify a completed release offline
+## 1. Verify published records offline
 
 From the root, with Python 3.10 or newer on Linux or macOS, run
 

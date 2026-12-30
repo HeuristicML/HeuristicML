@@ -48,6 +48,8 @@ Opus received individual labels on Flickr8k and trained on validation images on 
 
 [API cost](research/studies/authoring/README.md) estimates include metered calls across all six attempts per model, including failures. Unconfirmed charges are listed separately.
 
+**[Reproduction check](research/studies/authoring/ACCEPTANCE.md#observed-outcomes).** We rebuilt and reran all 17 submitted programs. Of the 16 that scored twice, 13 matched their original scores exactly. Opus scores changed on IWSLT14, SEVIR and VOC 2007. Carbon’s detector ran out of memory both times. The tables retain the original scores and exclusions.
+
 [Interactive results](https://heuristicml.org/#/results/models) · [Programs and reviews](trials/README.md) · [Full plan CSV](suites/ml-classics/results.csv) · [Results JSON](suites/ml-classics/results.json) · [Field definitions](suites/ml-classics/INTERFACE.md)
 
 The [website CSV](https://heuristicml.org/data/trials.csv) contains the 18 first starts. The repository also lists 18 second starts as `planned`. Match the two tables by trial ID.
@@ -67,7 +69,7 @@ Expect **100 BLEU**. Use a fresh output directory for each run.
 - [Replay a submitted program](docs/VERIFY.md#3-replay-a-published-timed-trial) with the original evaluator.
 - [Run through Harbor](integrations/harbor/README.md) using the optional local adapter.
 
-[Check the first-wave records offline](docs/VERIFY.md#check-the-first-wave) with `python3 -B docs/check_readme.py`. A separate [reproduction check](research/studies/authoring/ACCEPTANCE.md) of the 17 delivered programs is in progress. It does not replace the original grades.
+[Verify the results offline](docs/VERIFY.md) with `python3 -B verify.py`.
 
 ## Citation
 
@@ -77,7 +79,7 @@ Include the Git commit, [snapshot version](CITATION.cff), [ML Classics protocol 
 @software{heuristicml2026,
   author  = {{HeuristicML Contributors}},
   title   = {{HeuristicML}: Replaying the History of Machine Learning with AI Agents},
-  version = {0.1.0-preview.1},
+  version = {0.1.0-preview.2},
   year    = {2026},
   url     = {https://github.com/HeuristicML/HeuristicML}
 }

@@ -48,15 +48,18 @@ def render(root, data):
     delivered = sum(i["delivered"] is True for i in rows.values())
     scored = sum(i["status"] == "scored" for i in rows.values())
     valid = sum(c["eligible"] for c in cells.values())
+    coverage = (
+        "Wave 1 covers all 18 model–task pairs. The qualified fraction uses the one published "
+        "start per pair. A qualifying result covers 1/2 of the planned starts."
+        if first
+        else "Each row pairs two independent starts."
+    )
     lines = [
         "# Programs and results",
         "",
         f"**{finished} of 36 attempts recorded · {delivered} programs delivered · {scored} numeric grades · {valid} qualifying grades**",
         "",
-        ("Wave 1 covers all 18 model–task pairs. The qualified fraction uses the one published "
-         "start per pair. A qualifying result covers 1/2 of the planned starts. "
-         if first else "Each row pairs two independent starts. ")
-        + "Follow a grade to the native metrics, "
+        f"{coverage} Follow a grade to the native metrics, "
         "a program to its frozen files, or a receipt to its method review, selection history and usage. "
         "An excluded grade stays visible. Only two qualifying grades earn a mean. "
         "Failure never counts as a numerical zero.",
@@ -79,7 +82,8 @@ def render(root, data):
                 f"Control {data['baselines'][task]:.{digits}f} · [Prompt](../suites/ml-classics/prompts/{task}.md)",
                 "",
                 "| Author | Start 1 | Qualified (published) |"
-                if first else "| Author | Start 1 | Start 2 | Qualified | Mean |",
+                if first
+                else "| Author | Start 1 | Start 2 | Qualified | Mean |",
                 "|---|---:|---:|" if first else "|---|---:|---:|---:|---:|",
             ]
         )
