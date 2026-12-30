@@ -2,6 +2,17 @@
 
 You can check the recorded results without downloading any datasets. To replay a program, prepare one task on a trusted host. **SEVIR is a good first run for a lab reviewing data permissions.** Its publisher lists no use restrictions. The [project license](LICENSE) covers project-owned code. Each dataset has its own terms, including when it comes from a public mirror.
 
+## Dataset citations
+
+| Dataset | What to cite |
+|---|---|
+| IWSLT14 German–English | Cettolo, Girardi and Federico (2012), [WIT³](https://aclanthology.org/2012.eamt-1.60/), for the TED transcripts and translations. Cettolo et al. (2014), [Report on the 11th IWSLT evaluation campaign](https://aclanthology.org/2014.iwslt-evaluation.1/). |
+| SEVIR | Veillette, Samsi and Mattioli (2020), [SEVIR](https://proceedings.neurips.cc/paper/2020/hash/fa78a16157fed00d7a80515818432169-Abstract.html). Include the [data source and access date](#sevir--rain). |
+| Flickr8k | Hodosh, Young and Hockenmaier (JAIR 2013), [Framing Image Description as a Ranking Task](https://doi.org/10.1613/jair.3994). |
+| Libri2Mix | Cosentino et al. (2020), [LibriMix](https://arxiv.org/abs/2005.11262), for the mixtures and Panayotov et al. (2015), [LibriSpeech](https://www.danielpovey.com/files/2015_icassp_librispeech.pdf), for the recordings. |
+| PASCAL VOC 2007 | Everingham, Van Gool, Williams, Winn and Zisserman (2007), [The PASCAL Visual Object Classes Challenge 2007 (VOC2007) Results](https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2007/workshop/index.html). |
+| enwik8 | Matt Mahoney, [Large Text Compression Benchmark](https://mattmahoney.net/dc/text.html). The [test data](https://mattmahoney.net/dc/textdata.html) come from the 3 March 2006 English Wikipedia dump by Wikipedia contributors. |
+
 ## Prepare one task
 
 After building the image in the [quickstart](README.md), run these commands from the repository root. The second command demonstrates how to reuse the cache with networking disabled in the preparation container.
@@ -46,13 +57,13 @@ Keep transcripts, references, processed text and sentence predictions local. Pre
 
 ### Flickr8k · [vision](tasks/vision/README.md)
 
-The [dataset authors](https://hockenmaier.cs.illinois.edu/Framing_Image_Description/KCCA.html) offer the data for noncommercial research or education and direct users to the [Flickr terms](https://www.flickr.com/help/terms). Photographers retain rights. Check individual image permissions, which can include [different Creative Commons licenses](https://www.flickr.com/creativecommons/). Cite [Hodosh, Young and Hockenmaier, JAIR 2013](https://doi.org/10.1613/jair.3994).
+The [dataset authors](https://hockenmaier.cs.illinois.edu/Framing_Image_Description/KCCA.html) offer the data for noncommercial research or education and direct users to the [Flickr terms](https://www.flickr.com/help/terms). Photographers retain rights. Check individual image permissions, which can include [different Creative Commons licenses](https://www.flickr.com/creativecommons/).
 
 The [preparer](tasks/vision/prepare.py) checks `Flickr8k_Dataset.zip` and `Flickr8k_text.zip`. It downloads missing archives from a [third-party mirror](https://github.com/jbrownlee/Datasets/releases/tag/Flickr8k). To use your own authorized copies, place both in the task cache and pass `--offline`. Keep images, captions and the new `private/orders.json` local. Reuse the same prepared root across participants in a comparison. An archived order reveals the old assignment.
 
 ### PASCAL VOC 2007 · [detection](tasks/detection/README.md)
 
-Use Oxford's [VOC2007 release and database rights notice](https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2007/). The notice points to [Flickr terms](https://www.flickr.com/help/terms) for applicable photos. Consult the original annotations for contributor information. The [preparer](tasks/detection/prepare.py) strips owner and Flickr ID fields and replaces filenames in the working copy. This does not change image rights. Keep images, annotations, masks and original ID maps local. Cite Everingham, Van Gool, Williams, Winn and Zisserman, *The PASCAL Visual Object Classes Challenge 2007 (VOC2007) Results*.
+Use Oxford's [VOC2007 release and database rights notice](https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2007/). The notice points to [Flickr terms](https://www.flickr.com/help/terms) for applicable photos. Consult the original annotations for contributor information. The [preparer](tasks/detection/prepare.py) strips owner and Flickr ID fields and replaces filenames in the working copy. This does not change image rights. Keep images, annotations, masks and original ID maps local.
 
 ### Libri2Mix · [speech](tasks/speech/README.md)
 

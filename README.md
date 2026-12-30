@@ -71,7 +71,7 @@ Expect **100 BLEU**. Use a fresh output directory for each run.
 
 ## Citation
 
-When reporting a score, include the Git commit, [snapshot version](CITATION.cff), [ML Classics protocol 0.1.0](suites/ml-classics/rules.json), task and trial ID.
+Include the Git commit, [snapshot version](CITATION.cff), [ML Classics protocol 0.1.0](suites/ml-classics/rules.json), task and trial ID. When reporting results on individual tasks, please also cite the [original datasets](DATA.md#dataset-citations).
 
 ```bibtex
 @software{heuristicml2026,
