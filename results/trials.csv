@@ -1,6 +1,6 @@
 suite,version,id,model,effort,task,wave,metric,direction,test_n,unit,status,delivered,eligibility,score,included,usd,held_usd,elapsed_s,turns,dev_cpu_s,replay_wall_s,replay_cpu_s
-ML Classics,0.1.0,astra-translation-1,gpt-6.3-astra,max,translation,1,BLEU,higher,6750,segments,scored,True,excluded,32.97179977937985,False,37.591208,0.0,10643.43570804596,173,17423.146164,1004.043,3405.168
-ML Classics,0.1.0,opus-translation-1,claude-opus-5-6,max,translation,1,BLEU,higher,6750,segments,scored,True,excluded,31.892193205671255,False,15.5367776,2.265415,10197.82854604721,34,24080.614473,774.844,2742.965
+ML Classics,0.1.0,astra-translation-1,gpt-6.3-astra,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,32.97179977937985,True,37.591208,0.0,10643.43570804596,173,17423.146164,1004.043,3405.168
+ML Classics,0.1.0,opus-translation-1,claude-opus-5-6,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,31.892193205671255,True,15.5367776,2.265415,10197.82854604721,34,24080.614473,774.844,2742.965
 ML Classics,0.1.0,carbon-translation-1,gemini-4-carbon,high,translation,1,BLEU,higher,6750,segments,scored,True,eligible,28.96829196519451,True,7.9228974,0.0,10691.737097024918,48,8639.956829,1774.58,6287.908
 ML Classics,0.1.0,astra-rain-1,gpt-6.3-astra,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.45516660420955773,True,18.0775204,2.88608,10302.153205394745,119,18141.234036,1970.974,7639.344
 ML Classics,0.1.0,opus-rain-1,claude-opus-5-6,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.44206671342225706,True,15.664514,0.0,10302.859072685242,48,29581.498464999997,1611.312,6313.951
@@ -17,8 +17,8 @@ ML Classics,0.1.0,carbon-detection-1,gemini-4-carbon,high,detection,1,VOC2007 mA
 ML Classics,0.1.0,astra-compression-1,gpt-6.3-astra,max,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.30234768,True,24.36903,0.0,10187.381307125092,201,9961.079536000005,3952.302,10298.905
 ML Classics,0.1.0,opus-compression-1,claude-opus-5-6,max,compression,1,bits_per_byte,lower,1,100 MB file,refused,False,unavailable,,False,1.023839,0.0,445.30707716941833,2,0.446629,,
 ML Classics,0.1.0,carbon-compression-1,gemini-4-carbon,high,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.90816368,True,8.87635,1.572188,5154.816539764404,29,1669.3806140000002,3064.589,3062.64
-ML Classics,0.1.0,astra-translation-2,gpt-6.3-astra,max,translation,2,BLEU,higher,6750,segments,scored,True,disputed,32.74203976384765,False,24.3509068,0.0,9670.374368906021,124,11375.171252999995,638.441,2023.029
-ML Classics,0.1.0,opus-translation-2,claude-opus-5-6,max,translation,2,BLEU,higher,6750,segments,scored,True,excluded,30.22268650853913,False,17.2475408,0.0,10252.366781949997,37,26759.398297000003,958.625,3212.815
+ML Classics,0.1.0,astra-translation-2,gpt-6.3-astra,max,translation,2,BLEU,higher,6750,segments,scored,True,eligible,32.74203976384765,True,24.3509068,0.0,9670.374368906021,124,11375.171252999995,638.441,2023.029
+ML Classics,0.1.0,opus-translation-2,claude-opus-5-6,max,translation,2,BLEU,higher,6750,segments,scored,True,eligible,30.22268650853913,True,17.2475408,0.0,10252.366781949997,37,26759.398297000003,958.625,3212.815
 ML Classics,0.1.0,carbon-translation-2,gemini-4-carbon,high,translation,2,BLEU,higher,6750,segments,scored,True,eligible,28.88806415879522,True,11.3250216,0.0,10590.000369787216,63,14749.062027,1225.192,4483.161
 ML Classics,0.1.0,astra-rain-2,gpt-6.3-astra,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.45263295603490156,True,32.4974024,0.0,9996.315009117126,191,19377.759427,1512.893,5776.331
 ML Classics,0.1.0,opus-rain-2,claude-opus-5-6,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.4443291607308452,True,13.9403718,0.0,10277.930771827698,50,26903.13697,2487.456,9671.474
@@ -36,10 +36,10 @@ ML Classics,0.1.0,astra-compression-2,gpt-6.3-astra,max,compression,2,bits_per_b
 ML Classics,0.1.0,opus-compression-2,claude-opus-5-6,max,compression,2,bits_per_byte,lower,1,100 MB file,refused,False,unavailable,,False,1.5097276,0.0,625.0335206985474,4,13.464832000000001,,
 ML Classics,0.1.0,carbon-compression-2,gemini-4-carbon,high,compression,2,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.59473656,True,15.612278,1.616192,6523.5887060165405,48,1510.0474779999997,4832.412,4830.243
 ML Classics,0.2.0,luna-translation-1,gpt-6-luna,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,20.14659702101573,True,0.0535452,0.0,10473.489310979843,30,9807.390800000001,458.157,457.431
-ML Classics,0.2.0,flash-translation-1,deepseek-flash,max,translation,1,BLEU,higher,6750,segments,scored,True,excluded,23.289514813492527,False,0.6496738,0.0,10034.350840091705,161,10658.706985,135.732,169.713
-ML Classics,0.2.0,haiku-translation-1,claude-haiku-5-5,max,translation,1,BLEU,higher,6750,segments,scored,True,excluded,26.70873388491778,False,1.7815435,0.0,7465.969156265259,55,17297.597051000004,267.778,875.194
+ML Classics,0.2.0,flash-translation-1,deepseek-flash,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,23.289514813492527,True,0.6496738,0.0,10034.350840091705,161,10658.706985,135.732,169.713
+ML Classics,0.2.0,haiku-translation-1,claude-haiku-5-5,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,26.70873388491778,True,1.7815435,0.0,7465.969156265259,55,17297.597051000004,267.778,875.194
 ML Classics,0.2.0,m4-translation-1,MiniMax-M4,max,translation,1,BLEU,higher,6750,segments,scored,True,eligible,15.615909870451198,True,1.8065142,0.4427936,9379.490490913391,100,12819.359056000001,195.559,629.913
-ML Classics,0.2.0,qwen-translation-1,qwen4-max,xhigh,translation,1,BLEU,higher,6750,segments,scored,True,excluded,22.99892215709603,False,2.8635976,0.0,10699.542115926743,50,15814.437578,1270.875,1269.787
+ML Classics,0.2.0,qwen-translation-1,qwen4-max,xhigh,translation,1,BLEU,higher,6750,segments,scored,True,eligible,22.99892215709603,True,2.8635976,0.0,10699.542115926743,50,15814.437578,1270.875,1269.787
 ML Classics,0.2.0,helium-translation-1,gemini-helium,xhigh,translation,1,BLEU,higher,6750,segments,scored,True,eligible,29.614747707853876,True,4.5071974,0.7128645,10324.321969032288,67,18575.068799000008,2582.483,6467.964
 ML Classics,0.2.0,luna-rain-1,gpt-6-luna,max,rain,1,CSI-M,higher,256,events,scored,True,excluded,0.36691212543957313,False,0.0940178,0.0,8124.8553121089935,45,12867.472099000002,1164.04,2792.842
 ML Classics,0.2.0,flash-rain-1,deepseek-flash,max,rain,1,CSI-M,higher,256,events,scored,True,eligible,0.37635512001049953,True,0.2671742,0.096922,7914.504711866379,97,14552.559736000003,512.406,1997.094
@@ -72,11 +72,11 @@ ML Classics,0.2.0,m4-compression-1,MiniMax-M4,max,compression,1,bits_per_byte,lo
 ML Classics,0.2.0,qwen-compression-1,qwen4-max,xhigh,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,2.0013824,True,3.0408267,0.0,10155.37191104889,54,8924.358743999997,4233.222,4230.987
 ML Classics,0.2.0,helium-compression-1,gemini-helium,xhigh,compression,1,bits_per_byte,lower,1,100 MB file,scored,True,eligible,1.52712784,True,8.7170012,0.0,10294.605098962784,71,8059.053624,3997.915,3996.096
 ML Classics,0.2.0,luna-translation-2,gpt-6-luna,max,translation,2,BLEU,higher,6750,segments,solver_error,True,eligible,,False,0.0718812,0.0,10675.465950965881,35,10003.658425000001,6.651,6.053
-ML Classics,0.2.0,flash-translation-2,deepseek-flash,max,translation,2,BLEU,higher,6750,segments,scored,True,excluded,22.701237599542495,False,0.2732735,0.3540382,9724.004796266556,109,24804.150825999994,397.148,1375.123
-ML Classics,0.2.0,haiku-translation-2,claude-haiku-5-5,max,translation,2,BLEU,higher,6750,segments,scored,True,excluded,25.878280725788816,False,1.9578935,0.0,7764.0692138671875,41,17630.180261999998,851.121,2793.643
-ML Classics,0.2.0,m4-translation-2,MiniMax-M4,max,translation,2,BLEU,higher,6750,segments,scored,True,excluded,17.034874803919823,False,1.0976603,0.2385256,10229.884895086288,62,8143.638641,484.966,519.447
-ML Classics,0.2.0,qwen-translation-2,qwen4-max,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,excluded,23.057196839092576,False,2.5257527,0.0,10397.820203065872,51,25053.379642999997,141.456,296.201
-ML Classics,0.2.0,helium-translation-2,gemini-helium,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,excluded,30.09381394374697,False,3.4395365,0.722178,9996.94718003273,61,22928.897331999997,1844.496,4508.476
+ML Classics,0.2.0,flash-translation-2,deepseek-flash,max,translation,2,BLEU,higher,6750,segments,scored,True,eligible,22.701237599542495,True,0.2732735,0.3540382,9724.004796266556,109,24804.150825999994,397.148,1375.123
+ML Classics,0.2.0,haiku-translation-2,claude-haiku-5-5,max,translation,2,BLEU,higher,6750,segments,scored,True,eligible,25.878280725788816,True,1.9578935,0.0,7764.0692138671875,41,17630.180261999998,851.121,2793.643
+ML Classics,0.2.0,m4-translation-2,MiniMax-M4,max,translation,2,BLEU,higher,6750,segments,scored,True,eligible,17.034874803919823,True,1.0976603,0.2385256,10229.884895086288,62,8143.638641,484.966,519.447
+ML Classics,0.2.0,qwen-translation-2,qwen4-max,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,eligible,23.057196839092576,True,2.5257527,0.0,10397.820203065872,51,25053.379642999997,141.456,296.201
+ML Classics,0.2.0,helium-translation-2,gemini-helium,xhigh,translation,2,BLEU,higher,6750,segments,scored,True,eligible,30.09381394374697,True,3.4395365,0.722178,9996.94718003273,61,22928.897331999997,1844.496,4508.476
 ML Classics,0.2.0,luna-rain-2,gpt-6-luna,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.3646395213463347,True,0.0645786,0.0388382,10112.951432704926,30,21921.860935000004,2287.924,6676.826
 ML Classics,0.2.0,flash-rain-2,deepseek-flash,max,rain,2,CSI-M,higher,256,events,scored,True,excluded,0.39246893825831725,False,0.1327845,0.0,8939.581804990768,69,15958.989408000001,929.524,3058.547
 ML Classics,0.2.0,haiku-rain-2,claude-haiku-5-5,max,rain,2,CSI-M,higher,256,events,scored,True,eligible,0.3973135141089046,True,0.8424575,0.0,7425.337565898895,34,22107.426551,1665.452,5025.083

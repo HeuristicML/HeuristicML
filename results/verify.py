@@ -846,6 +846,20 @@ def verified(repo: Path) -> tuple[dict, str, dict]:
         require(same(grouped(view), data) and csv_export(view) == csv_text,
                 "Single-table conversion changed the reviewed records")
         data = view
+    # Preserve the two native reviews above. Replay only the reviewed public
+    # inclusion decisions against their original dispositions and grades.
+    changes = payload.get("changes")
+    require(digest(changes) == "bc5c1d75399167bf45d9aaf1f26b697efb0a2ddf350d640b69c52fd889a5015c",
+            "Unexpected public review record")
+    rows = {r["id"]: r for r in data["trials"]}
+    for change in changes:
+        row = rows[change["id"]]
+        require(change["field"] == "eligibility" and row["status"] == "scored"
+                and row["eligibility"] == change["before"] and change["after"] == "eligible",
+                "Review does not match the original trial")
+        row.update(eligibility=change["after"], reason=change["reason"])
+    data["changes"] = changes
+    csv_text = csv_export(data)
     for filename, text in (("results.json", encode(data)), ("trials.csv", csv_text)):
         require(content(root / "results" / filename) == text.encode("utf-8"), f"Changed combined {filename}")
     return data, csv_text, totals

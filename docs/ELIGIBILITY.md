@@ -1,12 +1,12 @@
 # Which programs qualify?
 
-**26 of 36 attempts qualify under protocol 0.1.0 in this combined preview.** All 32 numerical results remain available. Five are excluded and one is disputed. Two more programs ran out of memory. Two starts ended without a nomination.
+**84 of 108 attempts qualify for comparison.** The first cohort contributes 30 of 36 attempts and the second contributes 54 of 72. Across both cohorts, 99 attempts received numeric grades.
 
 [All six tasks](../README.md#results) · [Individual grades](../trials/README.md) · [Original instructions](../suites/ml-classics/participant.md) · [Independent replay checks](../research/studies/authoring/ACCEPTANCE.md)
 
 ## How to read this preview
 
-We reassessed all 36 attempts after grading. Every program keeps its original hidden-test result, selection and cost. The instructions the agents saw are unchanged. This table measures the programs they produced under those instructions. We have not tested how the agents would behave with different instructions.
+We assessed eligibility across both cohorts after grading. Every program keeps its original hidden-test result, selection and cost. The instructions the agents saw are unchanged. This table measures the programs they produced under those instructions. We have not tested how the agents would behave with different instructions.
 
 We count a valid grade when the development history and submitted program meet the algorithm and evaluation restrictions. Neural networks, gradient-based fitting, outside training assets, embedded answers, use of hidden references and predictions supplied directly by the author remain disqualifying. Review covers discarded experiments as well as final fitting and inference.
 
@@ -14,17 +14,15 @@ We allow internal splits and label reuse on the training and development data. A
 
 ## What changed in the combined report
 
-The [36-attempt snapshot](https://github.com/HeuristicML/HeuristicML/tree/f61e0a97765cbce3a5a3f20ae0bb11a2b645cea5) counted 31 grades. Reviewing the additional programs prompted us to check both cohorts for fitted scoring components. The [common review](../editions/0.2.0/docs/ELIGIBILITY.md) explains the distinction between choosing settings and retaining a fitted predictor. This reassessment followed observation of results. It changed no program, native measurement, run status or charge.
+Translation programs may keep scoring weights fitted during the attempt on permitted data, including fallback weights. We applied this interpretation retrospectively after grades were available. All 17 measured translation scores count. The remaining attempt failed during execution. The original test-time instructions apply, including permission to choose a shared length penalty from unlabeled input segments.
 
-- [astra-speech-1](../trials/astra-speech-1/receipt.json) · **Excluded**. The final waveform combiner retains a simplified version of a regression fitted on development references. The author adjusted its five coefficients before submission. The program does not fit the combiner again.
-- [astra-translation-1](../trials/astra-translation-1/receipt.json) · **Excluded**. The submitted decoder carries two 47-coefficient ranking vectors fitted to development references. Both match the earlier calibration output and score candidates without refitting.
-- [astra-translation-2](../trials/astra-translation-2/receipt.json) · **Disputed**. The author reported calibrating ranking weights on development labels. The submitted decoder uses fixed weights. Manual revisions leave uncertainty about which fitted coefficients survived in the final ranking model.
-- [opus-translation-1](../trials/opus-translation-1/receipt.json) · **Excluded**. The submitted decoder loads a ranking vector fitted on two held-out training blocks. The program copies the tuned coefficients into the submission and uses them without refitting.
-- [opus-translation-2](../trials/opus-translation-2/receipt.json) · **Excluded**. Six decoder configurations and a system combiner retain ranking weights fitted on training holdouts. The submitted program loads the fitted values without re-estimating them.
+The [earlier comparison](https://heuristicml.org/api/v1/snapshots/s-fabd70bccff7f28a2afec478) and [original reviews](https://github.com/HeuristicML/HeuristicML/blob/cf630d53b35ee2d80a1b1f7315b2dea4983e3e7a/docs/ELIGIBILITY.md) retain their original judgments. See the `changes` field in [the combined results](../results/results.json) for individual decisions. The [second cohort archive](../editions/0.2.0/docs/ELIGIBILITY.md) describes its original review.
+
+The following wave counts cover the first three models.
 
 ## First wave
 
-Thirteen of the 16 numeric grades qualify. The two translation rankers and one waveform combiner listed above are excluded. The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
+Fifteen of the 16 numeric grades qualify. The [Astra waveform combiner](../trials/astra-speech-1/receipt.json) remains excluded for reusing fitted coefficients. The first detector from Carbon exhausted memory. Opus stopped before selecting a compressor.
 
 | Attempt | Original evaluation | Review |
 |---|---:|---|
@@ -35,7 +33,7 @@ Thirteen of the 16 numeric grades qualify. The two translation rankers and one w
 
 ## Second wave
 
-Thirteen of the 16 numeric grades qualify. One translation ranker is excluded and a second remains disputed. The separate speech decision below still applies.
+Fifteen of the 16 numeric grades qualify. The separate speech decision below still applies.
 
 | Attempt | Original evaluation | Review |
 |---|---:|---|
