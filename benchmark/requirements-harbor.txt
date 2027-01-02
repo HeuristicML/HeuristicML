@@ -1,0 +1,2 @@
+# Trusted controller only. Never install this in the solver image.
+harbor==0.32.0

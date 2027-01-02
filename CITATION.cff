@@ -4,7 +4,7 @@ type: software
 title: "HeuristicML: Replaying the History of Machine Learning with AI Agents"
 authors:
   - name: "HeuristicML Contributors"
-version: "0.2.0-preview.1"
+version: "0.4.0-preview.1"
 repository-code: "https://github.com/HeuristicML/HeuristicML"
 url: "https://heuristicml.org/"
 license: Apache-2.0

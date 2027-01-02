@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "example/absolute-error"
+version = "1.0.0"
+description = "A three-row fixture for checking task contributions."
+
+[metadata.heuristicml]
+metric = "MAE"
+direction = "lower"
+unit = "rows"
+n = 3
+minimum = 0
+entrypoints = ["run.sh"]
+
+[environment]
+docker_image = "heuristicml:lean"
+cpus = 16
+memory_mb = 32768
+
+[agent]
+timeout_sec = 10800
+
+[[artifacts]]
+source = "/delivery"
+service = "collector"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 10800
+
+[[verifier.collect]]
+service = "collector"
+command = "python -m hlbench.collect"
+timeout_sec = 7200
+
+[verifier.environment]
+docker_image = "heuristicml:lean"
+cpus = 16
+memory_mb = 32768

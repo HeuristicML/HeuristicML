@@ -1,5 +1,13 @@
 # Release history
 
+## HeuristicML v0.4.0-preview.1
+
+**ML Classics 0.4.0 Research Preview** · [Quickstart](README.md#quickstart) · [Task guide](benchmark/TASKS.md)
+
+Run any of the six tasks directly with a Harbor agent. Submit source code and optional fitted parameters for independent evaluation. See the [protocol](benchmark/suites/ml-classics/METHODS.md) for scoring and resource limits.
+
+The [December results](docs/RESULTS.md) now include the first DeepSeek Flash speech score after method review. All original measurements are preserved. The [previous release](https://github.com/HeuristicML/HeuristicML/tree/306c13bb06342f02768a09af347f1cd9cbcd80b1) retains the earlier README.
+
 ## HeuristicML v0.2.0-preview.1
 
 **Early Research Preview** · [Results](README.md#results) · [CSV](results/trials.csv) · [JSON](results/results.json)

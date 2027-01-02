@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "heuristicml/speech"
+version = "0.4.0"
+description = "ML Classics · Speech"
+
+[metadata.heuristicml]
+metric = "SI-SDRi (dB)"
+direction = "higher"
+n = 3000
+unit = "mixtures"
+entrypoints = ["run.sh"]
+
+[metadata.heuristicml.feedback]
+ids = "(?<!\\d)\\d+-\\d+-\\d{4}(?!\\d)|(?<!\\d)\\d{6}(?=\\.(?:wav|f32)\\b)|(?<![\\w.])0\\d{5}(?![\\w.])"
+
+[environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768
+
+[agent]
+timeout_sec = 10800
+
+[[artifacts]]
+source = "/delivery"
+service = "collector"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 10800
+
+[[verifier.collect]]
+service = "collector"
+command = "python -m hlbench.collect"
+timeout_sec = 7200
+
+[verifier.environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768

@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!Dockerfile
+!requirements.lock
+!hlbench/method_guard.py
+!deployment/Dockerfile
+!deployment/Agent.Dockerfile

@@ -1,0 +1,20 @@
+services:
+  main:
+    extends:
+      file: ${HML_ROOT:?}/deployment/compose.yaml
+      service: ${HML_PROFILE:-public}-author
+  collector:
+    extends:
+      file: ${HML_ROOT:?}/deployment/compose.yaml
+      service: ${HML_PROFILE:-public}-collector
+    command: ["sleep", "infinity"]
+    cpus: 1
+    mem_limit: 512m
+    memswap_limit: 512m
+
+volumes:
+  code: {external: true, name: "${HML_VOLUME:?}-code"}
+  study: {external: true, name: "${HML_VOLUME:?}-study"}
+  definition: {external: true, name: "${HML_VOLUME:?}-translation-definition"}
+  inputs: {external: true, name: "${HML_VOLUME:?}-translation-inputs"}
+  delivery:

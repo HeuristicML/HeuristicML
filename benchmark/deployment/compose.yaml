@@ -1,0 +1,98 @@
+# Services extend only the roles they need. The deployment supplies the named
+# volumes. The data visible inside each participant root is explicit.
+services:
+  runtime:
+    extends:
+      file: ${HML_HOME:?}/images/${HML_VOLUME:?}/${PREBUILT_IMAGE_NAME:?}.json
+      service: pinned
+    stop_grace_period: 1s
+    network_mode: none
+    pull_policy: never
+    memswap_limit: ${HML_MEMORY_MB:-32768}m
+    pids_limit: 256
+    security_opt: ["no-new-privileges:true"]
+    # Each chroot needs private POSIX semaphores. Both charge the shared memory limit.
+    tmpfs:
+      - /sandbox/dev/shm:size=512m,mode=1777,nosuid,nodev
+      - /background/dev/shm:size=512m,mode=1777,nosuid,nodev
+    devices:
+      - /dev/null:/sandbox/dev/null
+      - /dev/urandom:/sandbox/dev/urandom:r
+      - /dev/zero:/sandbox/dev/zero:r
+    volumes:
+      - definition:/definition:ro
+      - {type: volume, source: code, target: /opt/benchmark/hlbench, read_only: true, volume: {subpath: hlbench}}
+      - {type: volume, source: code, target: /opt/benchmark/suites, read_only: true, volume: {subpath: suites}}
+  public-author:
+    extends:
+      file: ${HML_HOME:?}/images/${HML_VOLUME:?}/${PREBUILT_IMAGE_NAME:?}.json
+      service: author
+    network_mode: none
+    pull_policy: never
+    stop_grace_period: 1s
+    working_dir: /work
+    memswap_limit: ${HML_MEMORY_MB:-32768}m
+    command: ["sh", "-ec", "mkdir -p /output && exec flock --no-fork /submission sleep infinity"]
+    volumes:
+      - delivery:/submission
+      - {type: volume, source: inputs, target: /data/train, read_only: true, volume: {subpath: train}}
+      - {type: volume, source: inputs, target: /data/dev, read_only: true, volume: {subpath: dev}}
+      - {type: volume, source: code, target: /rules, read_only: true, volume: {subpath: suites/ml-classics}}
+  study-author:
+    extends: runtime
+    command: ["flock", "--no-fork", "/delivery", "sleep", "infinity"]
+    devices:
+      - /dev/null:/background/dev/null
+      - /dev/urandom:/background/dev/urandom:r
+      - /dev/zero:/background/dev/zero:r
+    volumes:
+      - delivery:/delivery
+      - {type: volume, source: study, target: /sessions, volume: {subpath: sessions}}
+      - {type: volume, source: inputs, target: /sandbox/data/train, read_only: true, volume: {subpath: train}}
+      - {type: volume, source: inputs, target: /sandbox/data/dev, read_only: true, volume: {subpath: dev}}
+      - {type: volume, source: inputs, target: /background/data/train, read_only: true, volume: {subpath: train}}
+      - {type: volume, source: inputs, target: /background/data/dev, read_only: true, volume: {subpath: dev}}
+  public-collector:
+    extends: runtime
+    environment: {HML_PROFILE: public}
+    volumes:
+      - delivery:/submission:ro
+      - {type: volume, source: study, target: /inputs, read_only: true, volume: {subpath: inputs}}
+  study-collector:
+    extends: runtime
+    environment: {HML_PROFILE: study}
+    volumes:
+      - delivery:/delivery:ro
+  judge:
+    extends: runtime
+    volumes:
+      - {type: volume, source: definition, target: /tests, read_only: true, volume: {subpath: tests}}
+      - inputs:/reference:ro
+  public-verifier:
+    extends: judge
+    environment: {HML_PROFILE: public}
+    volumes:
+      - {type: volume, source: study, target: /inputs, read_only: true, volume: {subpath: inputs}}
+  study-verifier:
+    extends: judge
+    environment: {HML_PROFILE: study}
+    volumes:
+      # Harbor supplies this trial path to both collection and separate verification.
+      - {type: bind, source: "${HOST_VERIFIER_LOGS_PATH:-/not-a-study/verifier}/../config.json", target: /current-trial.json, read_only: true, bind: {create_host_path: false}}
+      - {type: bind, source: "${HOST_VERIFIER_LOGS_PATH:-/not-a-study/verifier}/../measurement", target: /measurement}
+      - {type: volume, source: study, target: /records, read_only: true, volume: {subpath: records}}
+      - {type: volume, source: study, target: /jobs, read_only: true, volume: {subpath: jobs}}
+  public-encoder:
+    extends: public-verifier
+    volumes:
+      - delivery:/submission:ro
+  study-encoder:
+    extends: study-verifier
+    volumes:
+      - delivery:/delivery:ro
+  prediction:
+    extends: ${HML_PROFILE:-public}-verifier
+    volumes:
+      - {type: volume, source: inputs, target: /sandbox/data/train, read_only: true, volume: {subpath: train}}
+      - {type: volume, source: inputs, target: /sandbox/data/dev, read_only: true, volume: {subpath: dev}}
+      - {type: volume, source: inputs, target: /sandbox/data/test, read_only: true, volume: {subpath: test}}

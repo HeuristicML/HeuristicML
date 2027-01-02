@@ -1,0 +1,46 @@
+schema_version = "1.4"
+
+[task]
+name = "heuristicml/detection"
+version = "0.4.0"
+description = "ML Classics · Detection"
+
+[metadata.heuristicml]
+metric = "VOC2007 mAP@0.5 (%)"
+direction = "higher"
+n = 4952
+unit = "images"
+entrypoints = ["run.sh"]
+minimum = 0
+maximum = 100
+
+[metadata.heuristicml.feedback]
+xml = true
+annotations = true
+ids = "(?<![\\da-f])[\\da-f]{20}(?![\\da-f])"
+
+[environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768
+
+[agent]
+timeout_sec = 10800
+
+[[artifacts]]
+source = "/delivery"
+service = "collector"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 10800
+
+[[verifier.collect]]
+service = "collector"
+command = "python -m hlbench.collect"
+timeout_sec = 7200
+
+[verifier.environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768

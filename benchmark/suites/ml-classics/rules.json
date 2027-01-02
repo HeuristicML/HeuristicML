@@ -1,0 +1,89 @@
+{
+  "suite": "ML Classics",
+  "version": "0.4.0",
+  "runner": {
+    "name": "harbor",
+    "version": "0.32.0"
+  },
+  "time_s": 10800,
+  "turn_limit": 1000,
+  "generation_limit": 65536,
+  "development_jobs": {
+    "protocol": "background-v1",
+    "max_background": 1,
+    "completion_bytes": 2000
+  },
+  "rollover_tokens": 800000,
+  "compaction": {
+    "summary_tokens": 16384,
+    "recent_tokens": 20000,
+    "safety_tokens": 16384,
+    "default_window": 1000000
+  },
+  "milestones_s": [
+    1800,
+    3600,
+    7200,
+    10800
+  ],
+  "entry_point_s": 3600,
+  "default_command_s": 900,
+  "max_command_s": 3600,
+  "judge_limit_s": 1800,
+  "vcpus": 16,
+  "cpu_policy": "guarantee",
+  "memory_gib": 32,
+  "max_files": 200,
+  "max_submission_bytes": 4294967296,
+  "attempts_per_cell": 5,
+  "models": {
+    "luna": {
+      "context_window": 1050000,
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "lab": "OpenAI",
+      "name": "GPT-6 Luna",
+      "short": "Luna"
+    },
+    "flash": {
+      "context_window": 1048576,
+      "model": "deepseek-flash",
+      "effort": "max",
+      "lab": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "short": "V4.1 Flash"
+    },
+    "haiku": {
+      "context_window": 1000000,
+      "model": "claude-haiku-5-5",
+      "effort": "max",
+      "lab": "Anthropic",
+      "name": "Claude Haiku 5.5",
+      "short": "Haiku 5.5"
+    },
+    "m4": {
+      "context_window": 1000000,
+      "model": "MiniMax-M4",
+      "effort": "max",
+      "lab": "MiniMax",
+      "name": "MiniMax M4",
+      "short": "M4"
+    },
+    "qwen": {
+      "context_window": 1000000,
+      "model": "qwen4-max",
+      "effort": "xhigh",
+      "lab": "Alibaba",
+      "name": "Qwen4-Max",
+      "short": "Qwen4-Max"
+    },
+    "helium": {
+      "context_window": 1048576,
+      "model": "gemini-helium",
+      "effort": "xhigh",
+      "lab": "Google DeepMind",
+      "name": "Gemini Helium",
+      "short": "Helium"
+    }
+  }
+}

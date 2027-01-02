@@ -1,0 +1,8 @@
+# Supply a fixed directory via Docker's local volume driver. Use only with Nop.
+volumes:
+  delivery:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind,ro
+      device: ${HML_PROGRAM:?}

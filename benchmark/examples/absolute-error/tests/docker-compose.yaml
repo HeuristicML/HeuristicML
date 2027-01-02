@@ -1,0 +1,11 @@
+services:
+  main:
+    extends:
+      file: ${HML_ROOT:?}/deployment/compose.yaml
+      service: prediction
+
+volumes:
+  code: {external: true, name: "${HML_VOLUME:?}-code"}
+  study: {external: true, name: "${HML_VOLUME:?}-study"}
+  definition: {external: true, name: "${HML_VOLUME:?}-absolute-error-definition"}
+  inputs: {external: true, name: "${HML_VOLUME:?}-absolute-error-inputs"}

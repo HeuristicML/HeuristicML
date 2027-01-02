@@ -1,0 +1,1 @@
+Lean base Python image with standard library and C/C++ toolchain. No scientific Python wheels.

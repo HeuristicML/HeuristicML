@@ -8,6 +8,9 @@ import runpy
 
 
 VERSION = "0.2.0-preview.1"
+RELEASE = "0.4.0-preview.1"
+SNAPSHOT = "s-894ea56b63bd6af5c773a91e"
+DOWNLOADS = f"results/snapshots/{SNAPSHOT}"
 TASKS = {
     "translation": ("IWSLT14", "BLEU", 2),
     "rain": ("SEVIR", "CSI-M", 5),
@@ -194,50 +197,74 @@ def fields(root, data, replay):
 
 def validate(root, documents, expected):
     readme, change, citation = (documents[k] for k in ("README.md", "CHANGELOG.md", "CITATION.cff"))
+    details = documents["docs/RESULTS.md"]
     for key, value in expected.items():
         if key == "version":
             continue
-        target = change if key == "change" else readme
+        if key in ("methods", "costs", "fields_note", "exceptions", "replays"):
+            target, value = details, value.replace("](", "](../")
+        else:
+            target = change if key == "change" else readme
         if target.count(value) != 1:
             raise ValueError(f"Reader field differs: {key}")
-    if re.findall(r"^ *\|.*$", readme, re.M) != [
-        row
-        for k in ("scores", "costs")
-        for row in expected[k].splitlines()
-        if row.startswith("|")
-    ]:
-        raise ValueError("Unexpected or reordered README table")
-    for link in ("results/trials.csv", "results/results.json", "trials/README.md", "editions/0.2.0/trials/README.md"):
-        if readme.count(f"]({link})") != 1:
+    for page, table in ((readme, "scores"), (details, "costs")):
+        if re.findall(r"^ *\|.*$", page, re.M) != expected[table].splitlines():
+            raise ValueError(f"Unexpected or reordered {table} table")
+    for link in ("trials.csv", "results.json"):
+        if readme.count(f"]({DOWNLOADS}/{link})") != 1:
+            raise ValueError(f"Missing snapshot download: {link}")
+    for link in ("trials/README.md", "editions/0.2.0/trials/README.md"):
+        if details.count(f"](../{link})") != 1:
             raise ValueError(f"Expected a link to {link}")
+    if (f"api/v1/snapshots/{SNAPSHOT})" not in readme
+            or "docs/RESULTS.md#study-conditions" not in readme
+            or "93 of 108 attempts" not in documents["docs/ELIGIBILITY.md"]):
+        raise ValueError("Check the preview scope, eligibility and snapshot links")
     if (
-        f"version = {{{VERSION}}}" not in readme
-        or f'\nversion: "{VERSION}"\n' not in citation
+        f"version = {{{RELEASE}}}" not in readme
+        or f'\nversion: "{RELEASE}"\n' not in citation
         or "author  = {{HeuristicML Contributors}}" not in readme
         or 'authors:\n  - name: "HeuristicML Contributors"\nversion:' not in citation
         or "affiliation" in citation.lower()
-        or not change.startswith(f"# Release history\n\n## HeuristicML v{VERSION}\n")
+        or not change.startswith(f"# Release history\n\n## HeuristicML v{RELEASE}\n")
+        or f"## HeuristicML v{VERSION}" not in change
         or "## HeuristicML v0.1.0-preview.3" not in change
         or "## HeuristicML v0.1.0-preview.2" not in change
         or "https://github.com/HeuristicML/HeuristicML/tree/f61e0a97765cbce3a5a3f20ae0bb11a2b645cea5" not in change
     ):
         raise ValueError("Check the release version, history and attribution")
-    for text in (readme, change):
+    for text, parent in ((readme, root), (change, root), (details, root / "docs")):
         for link in re.findall(r'(?:\]\(|(?:href|src|srcset)=")([^)"\s]+)', text):
             if link.startswith(("https://", "#")):
                 continue
-            path = root / link.split("#", 1)[0]
+            path = parent / link.split("#", 1)[0]
             if not path.exists() or not path.resolve().is_relative_to(root):
                 raise ValueError(f"Missing or external reader target: {link}")
 
 
 def check():
     root = Path(__file__).resolve().parents[1]
-    verify = runpy.run_path(str(root / "results/verify.py"))["verified"]
-    data, _, replay = verify(root)
+    verifier = runpy.run_path(str(root / "results/verify.py"))
+    data, _, replay = verifier["verified"](root)
+    # Reproduce the one subsequent inclusion from the checked historical export.
+    folder = root / DOWNLOADS
+    correction = dict(
+        id="flash-speech-1", field="eligibility", before="excluded", after="eligible",
+        reason="The speech experiments used greedy matching pursuit on a fixed dictionary. "
+               "Residual projection is permitted under the revised method interpretation.",
+    )
+    row, = (r for r in data["trials"] if r["id"] == correction["id"])
+    if row["status"] != "scored" or row["eligibility"] != correction["before"]:
+        raise ValueError("Mismatched original speech result")
+    row.update(eligibility=correction["after"], reason=correction["reason"])
+    data["changes"].append(correction)
+    for name, expected in (("results.json", verifier["encode"](data)),
+                           ("trials.csv", verifier["csv_export"](data))):
+        if (folder / name).read_bytes() != expected.encode():
+            raise ValueError(f"Changed December snapshot: {name}")
     documents = {
         k: (root / k).read_text(encoding="utf-8")
-        for k in ("README.md", "CHANGELOG.md", "CITATION.cff")
+        for k in ("README.md", "CHANGELOG.md", "CITATION.cff", "docs/RESULTS.md", "docs/ELIGIBILITY.md")
     }
     validate(root, documents, fields(root, data, replay))
     print(

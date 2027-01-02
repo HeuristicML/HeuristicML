@@ -1,6 +1,6 @@
 # Which programs qualify?
 
-**92 of 108 attempts qualify for comparison.** The first cohort contributes 31 of 36 attempts and the second contributes 61 of 72. Across both cohorts, 99 attempts received numeric grades.
+**93 of 108 attempts qualify for comparison in the December preview.** The first cohort contributes 31 of 36 attempts and the second contributes 62 of 72. Across both cohorts, 99 attempts received numeric grades.
 
 [All six tasks](../README.md#results) · [Individual grades](../trials/README.md) · [Original instructions](../suites/ml-classics/participant.md) · [Independent replay checks](../research/studies/authoring/ACCEPTANCE.md)
 
@@ -20,7 +20,9 @@ Inference on a fixed graph can refine a gallery assignment or separate pitch tra
 
 Translation programs may also retain fallback weights. We applied this interpretation retrospectively after grades were available. All 17 measured translation scores count. The remaining attempt failed during execution. The original test-time instructions apply, including permission to choose a shared length penalty from unlabeled input segments.
 
-The [earlier comparison](https://heuristicml.org/api/v1/snapshots/s-fabd70bccff7f28a2afec478) and [original reviews](https://github.com/HeuristicML/HeuristicML/blob/cf630d53b35ee2d80a1b1f7315b2dea4983e3e7a/docs/ELIGIBILITY.md) retain their original judgments. See the `changes` field in [the combined results](../results/results.json) for individual decisions. The [second cohort archive](../editions/0.2.0/docs/ELIGIBILITY.md) describes its original review.
+The first [DeepSeek Flash speech program](../editions/0.2.0/trials/flash-speech-1/receipt.json) also qualifies after review. It used greedy matching pursuit on a fixed dictionary. Including its original 2.724 dB score brings the two-run mean to 2.937 dB. No grades changed.
+
+The [earlier comparison](https://heuristicml.org/api/v1/snapshots/s-fabd70bccff7f28a2afec478) and [original reviews](https://github.com/HeuristicML/HeuristicML/blob/cf630d53b35ee2d80a1b1f7315b2dea4983e3e7a/docs/ELIGIBILITY.md) retain their original judgments. See the `changes` field in [the combined results](../results/snapshots/s-894ea56b63bd6af5c773a91e/results.json) for individual decisions. The [second cohort archive](../editions/0.2.0/docs/ELIGIBILITY.md) describes its original review.
 
 The following wave counts cover the first three models.
 

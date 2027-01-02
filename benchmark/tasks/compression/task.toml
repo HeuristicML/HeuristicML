@@ -1,0 +1,45 @@
+schema_version = "1.4"
+
+[task]
+name = "heuristicml/compression"
+version = "0.4.0"
+description = "ML Classics · Compression"
+
+[metadata.heuristicml]
+metric = "bits_per_byte_with_submission"
+direction = "lower"
+n = 1
+unit = "100 MB file"
+entrypoints = ["encode.sh", "decode.sh"]
+digits = 5
+
+[metadata.heuristicml.feedback]
+text = ["input"]
+splits = ["dev"]
+xml = true
+
+[environment]
+docker_image = "heuristicml:lean"
+cpus = 16
+memory_mb = 32768
+
+[agent]
+timeout_sec = 10800
+
+[[artifacts]]
+source = "/sealed"
+service = "encoder"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 10800
+
+[[verifier.collect]]
+service = "encoder"
+command = "python /definition/tests/codec.py encode"
+timeout_sec = 7200
+
+[verifier.environment]
+docker_image = "heuristicml:lean"
+cpus = 16
+memory_mb = 32768

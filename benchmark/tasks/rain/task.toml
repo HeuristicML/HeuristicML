@@ -1,0 +1,45 @@
+schema_version = "1.4"
+
+[task]
+name = "heuristicml/rain"
+version = "0.4.0"
+description = "ML Classics · Rain"
+
+[metadata.heuristicml]
+metric = "CSI-M"
+direction = "higher"
+n = 256
+unit = "events"
+entrypoints = ["run.sh"]
+minimum = 0
+maximum = 1
+digits = 5
+
+[metadata.heuristicml.feedback]
+ids = "(?<![\\da-f])[\\da-f]{24}(?![\\da-f])"
+
+[environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768
+
+[agent]
+timeout_sec = 10800
+
+[[artifacts]]
+source = "/delivery"
+service = "collector"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 10800
+
+[[verifier.collect]]
+service = "collector"
+command = "python -m hlbench.collect"
+timeout_sec = 7200
+
+[verifier.environment]
+docker_image = "heuristicml:science"
+cpus = 16
+memory_mb = 32768
